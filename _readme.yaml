@@ -1,19 +1,19 @@
 navigation:
   - kind: guide
     directory: docs
-    name: Guides
+    name: ガイド
     icon: far fa-book-open
   - kind: recipes
     directory: recipes
-    name: Recipes
+    name: レシピ
     icon: far fa-flask
   - kind: reference
     directory: reference
-    name: API Reference
+    name: APIリファレンス
     icon: far fa-code-simple
   - kind: changelog
-    name: Changelog
+    name: 変更履歴
     icon: far fa-bullhorn
   - kind: discuss
-    name: Discussions
+    name: 議論
     icon: far fa-comments
