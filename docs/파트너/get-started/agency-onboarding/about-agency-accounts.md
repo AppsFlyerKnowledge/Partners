@@ -176,7 +176,7 @@ SRN과 달리, 대다수의 애드 네트워크는 어트리뷰션 목적으로 
 
 어트리뷰션 링크에 귀사의 에이전시 이름이 `af_prt`로 포함될 경우, 신규 인스톨은 귀사의 에이전시 계정으로 측정됩니다. 그렇지 않으면, 새로운 인스톨은 애드 네트워크에 직접 측정됩니다.
 
-[altagency-af-prt.pngalt](https://support.appsflyer.com/hc/article_attachments/30679568792465)
+![agency-af-prt.png](https://files.readme.io/a5db1e0c8717d71271ca80c739659d4af28a3b36987c6a833b8bc3e5e37f1730-30679568792465.png)
 
 **마케터로부터 받은 링크를 사용하지 마세요**: 잘못된 어트리뷰션을 방지하기 위해 귀사 계정에서 생성한 링크를 사용하세요.
 
