@@ -34,7 +34,7 @@ x-zendesk:
 
 첫 번째 클릭이나 노출에서부터 인스톨 또는 이벤트 어트리뷰션, 그리고 그 이후까지의 여정을 설명합니다.
 
-[altappsflyer-attribution-model-for-partners.pngalt](https://support.appsflyer.com/hc/article_attachments/51858280490129)
+![appsflyer-attribution-model-for-partners.png](https://files.readme.io/54e52a283a29a48076d7d0427e714e4bf513b4e7f5b86ceea98220c574c15f90-51858280490129.png)
 
 1. 유저가 배너나 오퍼 링크를 클릭합니다.
 2. 배너나 링크가 유저를 앱스플라이어 어트리뷰션 링크로 리디렉션합니다. 앱스플라이어 어트리뷰션 링크는 클릭 시 수집된 정보로 채워집니다.
