@@ -20,7 +20,7 @@ another single accorion
 other things
 
 <Cards>
-  <Card title="Card One" icon="fa-rocket">
+  <Card title="Case study" href="google.com" icon="fa-rocket" target="_blank">
 
   </Card>
 
