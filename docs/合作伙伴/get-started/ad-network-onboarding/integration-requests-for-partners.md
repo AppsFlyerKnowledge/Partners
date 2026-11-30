@@ -41,7 +41,7 @@ x-zendesk:
 >
 > AppsFlyer 的回调和归因 URL 结构是全球性的。这意味着这些结构中的任何更改都会影响所有应用程序的所有现有和未来活动。
 
-使用 <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/51165640234513">合作伙伴助手小部件</Anchor> 提交更改合作伙伴设置的工单：
+使用 <Anchor target="_blank" href="https://files.readme.io/e27c4b9db18a5e1b04b47fc590f49a261ad32ab43beaa2863b6d0693dcb16bee-51165640234513.gif">合作伙伴助手小部件</Anchor> 提交更改合作伙伴设置的工单：
 
 1. 在任何 AppsFlyer 页面右上角，点击帮助图标。
 2. 在小部件中选择以下选项序列：  
