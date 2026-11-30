@@ -61,7 +61,7 @@ A12345678910&af_siteid=12345&af_cost_model=CPI&af_cost_value=1.00&af_cost_curren
 
 암호화 단계:
 
-1. <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/51858309585681">파트너 어시스트 위젯</Anchor>을 사용하여 PSE 팀으로부터 **네트워크 암호화 키를 요청하세요**.
+1. <Anchor target="_blank" href="https://files.readme.io/c03e1411160d4b6546a80dd34c6fd9ac2fab89fa580eeca7e6a0be7cfbbaf4db-51858309585681.gif">파트너 어시스트 위젯</Anchor>을 사용하여 PSE 팀으로부터 **네트워크 암호화 키를 요청하세요**.
 2. 아래에 표시된 AES 암호화 방법을 사용하여 필요한 4개의 값(**네트워크 키, 비용 값, 비용 모델 및 비용 통화**)을 암호화합니다.
 3. 생성된 암호화 값을 앱스플라이어 어트리뷰션 URL에 **af\_enc\_data=** 파라미터에 추가합니다.
 
