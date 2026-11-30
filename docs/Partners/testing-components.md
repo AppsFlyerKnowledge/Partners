@@ -68,6 +68,6 @@ other things
 
 <Glossary>test</Glossary>
 
-vdvvf <Glossary>Ad</Glossary> dfgfgf
+vdvvf <Glossary>Ad</Glossary> dfgfgf&#x20;
 
-<br />
+<Help />
