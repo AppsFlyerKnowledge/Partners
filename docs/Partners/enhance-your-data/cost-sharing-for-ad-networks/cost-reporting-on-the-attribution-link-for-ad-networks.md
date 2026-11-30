@@ -61,7 +61,7 @@ Si prefieres no revelar el valor de costo real en la URL de atribución, puedes 
 
 Pasos para el cifrado:
 
-1. Solicita tu **clave de red cifrado** a tu equipo de PSE mediante el <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/36156242411537">widget partner assistant</Anchor>.
+1. Solicita tu **clave de red cifrado** a tu equipo de PSE mediante el <Anchor target="_blank" href="https://files.readme.io/91337545492b7c383e332af443f80e6d430f25978cc9826c409656bac3ea3daf-36156242411537.gif">widget partner assistant</Anchor>.
 2. Utiliza el método de cifrado AES (que se muestra a continuación) para cifrar los 4 valores necesarios (**clave de red, valor de costo, modelo de costo y divisa de costo**).
 3. Agrega el valor de cifrado generado a tu URL de atribución de AppsFlyer, en el parámetro **af\_enc\_data=**.
 
