@@ -41,7 +41,7 @@ x-zendesk:
 >
 > AppsFlyerのポストバックとアトリビューションURL構造はグローバルです。これは、これらの構造の変更がすべてのアプリにわたる既存および将来のキャンペーンに影響を与えることを意味します。
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/51444772373393">パートナーアシスタントウィジェット</Anchor>を使用して、パートナー設定を変更するためのチケットを開いてください：
+<Anchor target="_blank" href="https://files.readme.io/a1941313ee57c55e0b2cab3e1a4076f5faa431748037bb36ce1a0618cb09c6dd-51444772373393.gif">パートナーアシスタントウィジェット</Anchor>を使用して、パートナー設定を変更するためのチケットを開いてください：
 
 1. AppsFlyerの任意のページの右上から、ヘルプアイコンをクリックします。
 2. ウィジェットで次のオプションのシーケンスを選択します：  
