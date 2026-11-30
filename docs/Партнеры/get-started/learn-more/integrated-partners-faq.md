@@ -48,7 +48,7 @@ x-zendesk:
 
 Ознакомьтесь с требуемым обновлением <Anchor target="_blank" href="/partners/ru/docs/integration-requests-for-partners">здесь</Anchor> и следуйте приведенным инструкциям.
 
-Если вашего обновления нет в списке, обратитесь в AppsFlyer с помощью <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/49929625137297">виджета помощника для партнеров</Anchor>, укажите PID интеграции и опишите свой запрос.
+Если вашего обновления нет в списке, обратитесь в AppsFlyer с помощью <Anchor target="_blank" href="https://files.readme.io/3fee5a6e0eb919a691a6abb3c9e7cf6a94f17627812e23f3b446bafb04c0760d-49929625137297.gif">виджета помощника для партнеров</Anchor>, укажите PID интеграции и опишите свой запрос.
 
 </Accordion>
 
