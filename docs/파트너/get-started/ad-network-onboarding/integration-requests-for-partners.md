@@ -41,7 +41,7 @@ x-zendesk:
 >
 > AppsFlyer 포스트백 및 귀속 URL 구조는 전 세계적으로 적용됩니다. 이는 이러한 구조의 변경이 모든 앱의 기존 및 미래 캠페인에 영향을 미친다는 것을 의미합니다.
 
-<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/51858349878289">파트너 설정 변경을 위한 티켓을 열려면 파트너 어시스턴트 위젯을 사용하세요.</Anchor>
+<Anchor target="_blank" href="https://files.readme.io/a86b25bea52cfe6678dc2884c7687227c1db88d2f9a61ea0e47be69311deec46-51858349878289.gif">파트너 설정 변경을 위한 티켓을 열려면 파트너 어시스턴트 위젯을 사용하세요.</Anchor>
 
 1. 모든 AppsFlyer 페이지의 오른쪽 상단에서 도움말 아이콘을 클릭하세요.
 2. 위젯에서 다음 옵션 순서를 선택하세요:  
