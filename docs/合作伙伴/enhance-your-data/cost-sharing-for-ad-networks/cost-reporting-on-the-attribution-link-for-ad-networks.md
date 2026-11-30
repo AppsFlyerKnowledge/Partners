@@ -61,7 +61,7 @@ A12345678910&af_siteid=12345&af_cost_model=CPI&af_cost_value=1.00&af_cost_curren
 
 加密步骤:
 
-1. 通过<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/37302578554897">PSE团队</Anchor>或渠道支持微件工具，申请您的**平台专属加密密钥**（network encryption key）；
+1. 通过<Anchor target="_blank" href="https://files.readme.io/aecf58959874555dbf56b79cb6e5985c87f420fabea985f91c992b004f487ad7-37302578554897.gif">PSE团队</Anchor>或渠道支持微件工具，申请您的**平台专属加密密钥**（network encryption key）；
 2. 使用AES加密方法（如下所示）对4个值进行加密 (**network key, cost value, cost model, and cost currency**)
 3. 将生成的加密值作为**af\_enc\_data=** 参数附加到AppsFlyer归因链接。
 
