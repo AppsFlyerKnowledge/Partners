@@ -20,7 +20,19 @@ another single accorion
 other things
 
 <Cards>
-  <Card title="Case study" href="google.com" icon="fa-rocket" target="_blank">
+  <Card title="Case study" href="google.com" icon="😀" target="_blank">
+    <Columns layout="fixed">
+      <Column>
+
+
+        ![](https://files.readme.io/85b8a2eb71344f06d58de82beabbaa1284ea399f3ee47bd95a6036679245c105-2026-11-02_12-20-12.png)
+      </Column>
+
+      <Column>
+
+      </Column>
+    </Columns>
+
 
   </Card>
 
@@ -33,19 +45,11 @@ other things
   </Card>
 </Cards>
 
+<br />
+
 <Callout icon="far fa-circle-info" theme="info">
 
 </Callout>
-
-<Columns layout="fixed">
-  <Column>
-
-  </Column>
-
-  <Column>
-
-  </Column>
-</Columns>
 
 ![]()
 
