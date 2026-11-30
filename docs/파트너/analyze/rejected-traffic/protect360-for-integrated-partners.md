@@ -65,7 +65,7 @@ x-zendesk:
 
 * 애드 네트워크는 이상 대시보드에 액세스할 수 없습니다. 대행사는 액세스할 수 있지만 앱스플라이어가 사용자로부터 신뢰받는 트래픽 소스에서만 데이터를 볼 수 있어야 하며, 다른 매체 소스를 비교하기 위한 기준선을 만들어야 합니다.
 
-[altp360\_dashboard\_1.jpgalt](https://support.appsflyer.com/hc/article_attachments/30445650800913)
+![p360\_dashboard\_1.jpg](https://files.readme.io/0bb33f07507481566072b07233f9352d12f4f772dc102638409d0891373837a5-30445650800913.jpg)
 
 <div id="raw-data-reports" />
 
