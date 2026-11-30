@@ -61,7 +61,7 @@ A12345678910&af_siteid=12345&af_cost_model=CPI&af_cost_value=1.00&af_cost_curren
 
 暗号化の手順：
 
-1. あなたのPSEチームに**ネットワーク暗号化キー**をリクエストしてください<Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/51858295256977">パートナーアシスタントウィジェット</Anchor>.
+1. あなたのPSEチームに**ネットワーク暗号化キー**をリクエストしてください<Anchor target="_blank" href="https://files.readme.io/4ffee2d005a7d03c3433c983d8d5a5a2ea0f1a0d7d0266cf5625d6f593c47505-51858295256977.gif">パートナーアシスタントウィジェット</Anchor>.
 2. AES暗号化方式(以下参照)を使用して、必要な4つの値（**ネットワークキー、コスト値、コストモデル、および通貨単位**）を暗号化してください。
 3. **af\_enc\_data=** のパラメータで、生成した暗号化値をAppsFlyerの計測URLに追加してください。
 
