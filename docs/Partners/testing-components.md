@@ -65,3 +65,5 @@ other things
 </Tabs>
 
 <Recipe  />
+
+<Glossary>test</Glossary>
