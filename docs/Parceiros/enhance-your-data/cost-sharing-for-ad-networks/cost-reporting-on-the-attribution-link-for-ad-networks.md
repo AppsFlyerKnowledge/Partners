@@ -60,7 +60,7 @@ Se você preferir não revelar o valor de custo real na URL de atribuição, voc
 
 Passos para criptografia:
 
-1. Solicite sua **chave de criptografia de ad network** à sua equipe de PSE usando o <Anchor target="_blank" href="https://support.appsflyer.com/hc/article_attachments/36300175200913">widget de assistente do parceiro</Anchor>.
+1. Solicite sua **chave de criptografia de ad network** à sua equipe de PSE usando o <Anchor target="_blank" href="https://files.readme.io/87534364e5af3096f9b798c9192fb03444db7be06ee52bb49e62161ec0b2a3ba-36300175200913.gif">widget de assistente do parceiro</Anchor>.
 2. Use o método de criptografia AES (mostrado abaixo) para criptografar os 4 valores necessários (**chave da ad network, valor de custo, modelo de custo e moeda de custo**)
 3. Adicione o valor de criptografia gerado à sua URL de atribuição da AppsFlyer no parâmetro **af\_enc\_data=**.
 
