@@ -12,8 +12,8 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551209900817
 ---
-- [計測リンクの仕様：アドネットワーク向け](/docs/attribution-link-specification-for-ad-networks)
-- [確率論的モデリングの計測 - パートナー向けガイド](/docs/about-probabilistic-modeling)
-- [拡張エンゲージメントタイプガイド：アドネットワーク向け](/docs/enriched-engagement-types-guide-for-ad-networks)
+- [アドネットワーク向けアトリビューションリンクの仕様](/docs/attribution-link-specification-for-ad-networks)
+- [確率論的モデリングについて](/docs/about-probabilistic-modeling)
+- [アドネットワーク向けEnriched Engagement Typesガイド](/docs/enriched-engagement-types-guide-for-ad-networks)
 - [ユーザーをアプリストアにリダイレクトする方法](/docs/redirecting-users-to-the-app-store)
-- [クリック署名：アドネットワーク向け](/docs/click-signing-for-ad-networks)
+- [アドネットワーク向けクリック署名](/docs/click-signing-for-ad-networks)

@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551186412689
 ---
-- [SKANにおけるCV値設定の取得API：アドネットワーク向け](/docs/skan-cv-schema-api-for-ad-networks)
-- [SKAN連携ガイド：アドネットワーク向け](/docs/skan-integration-guide-for-ad-networks)
-- [高プライバシーポストバック &amp; ポストバックマクロ：アドネットワーク向け](/docs/advanced-privacy-guide-postback-macros-for-ad-networks)
+- [SKANコンバージョン値の設定ルールAPI ｜ アドネットワーク向け](/docs/skan-cv-schema-api-for-ad-networks)
+- [SKAN連携ガイド ｜ アドネットワーク向け](/docs/skan-integration-guide-for-ad-networks)
+- [高プライバシーモード（AP）のガイドとポストバックマクロ ｜ アドネットワーク向け](/docs/advanced-privacy-guide-postback-macros-for-ad-networks)

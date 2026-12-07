@@ -12,4 +12,4 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551118224657
 ---
-- [Integrating Meta campaign management partners with AppsFlyer](/docs/integrating-meta-campaign-management-partners-with-appsflyer)
+- [Metaキャンペーン管理パートナーとAppsFlyerの連携](/docs/integrating-meta-campaign-management-partners-with-appsflyer)
