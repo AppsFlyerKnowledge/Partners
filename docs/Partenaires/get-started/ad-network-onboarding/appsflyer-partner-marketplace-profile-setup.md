@@ -29,7 +29,7 @@ Le Marketplace des partenaires AppsFlyer est l'endroit où les annonceurs peuven
 
 | Profil complet du partenaire | Profil du partenaire avec infos partielles |
 | --- | --- |
-| [![](https://files.readme.io/8fd56611c3d169df98376539c34942b1dc7ca4c8d53125819a508a283bc2df9d-5730602721681.png)](https://files.readme.io/8fd56611c3d169df98376539c34942b1dc7ca4c8d53125819a508a283bc2df9d-5730602721681.png) | [![](https://files.readme.io/89b4608816f902c6179441785399d3e2eaec77970d7a2a274b3c89d2e0e4546b-5730612397969.png)](https://files.readme.io/89b4608816f902c6179441785399d3e2eaec77970d7a2a274b3c89d2e0e4546b-5730612397969.png) |
+| ![](https://files.readme.io/8fd56611c3d169df98376539c34942b1dc7ca4c8d53125819a508a283bc2df9d-5730602721681.png) | ![](https://files.readme.io/89b4608816f902c6179441785399d3e2eaec77970d7a2a274b3c89d2e0e4546b-5730612397969.png) |
 
 Pour modifier la page de votre Marketplace des partenaires : dans le tableau de bord AppsFlyer, cliquez sur le menu déroulant en haut à droite, puis sur **Configurer le partenaire**.
 
@@ -39,13 +39,9 @@ Pour modifier la page de votre Marketplace des partenaires : dans le tableau de 
 
 Dans cette section, vous pouvez ajouter et modifier les infos sur votre entreprise.
 
-<Image align="center" alt="partenaire" src="https://files.readme.io/30d89cac0f595b2202f4125b111b501a901f0883a9f241dc3ded73a01ab0ee2d-16157066059153.png" />
-
 Pour voir à quoi ressemble votre page dans le marketplace (sans possibilité de navigation), cliquez sur **Voir la page publiée**.
 
 Pour visualiser votre brouillon enregistré, cliquez sur **Aperçu du brouillon**.
-
-<div id="general" />
 
 ### Général
 
@@ -57,8 +53,6 @@ Les informations contenues dans cette section sont dynamiques et reposent sur vo
 * Catégories et sous-catégories de secteur
 * Géo de votre trafic
 
-<div id="profile" />
-
 ### Profil
 
 Ajoutez ou modifiez les détails de votre entreprise (comme le logo de l'entreprise (obligatoire), la description (obligatoire), le site web, les langues prises en charge, etc.)
@@ -69,6 +63,12 @@ La description complète s'affiche sur votre page du marketplace des partenaires
 
 Nous vous recommandons de remplir tous les champs pour fournir le plus d'informations possible et rendre votre page de marketplace des partenaires plus attrayante pour les clients.
 
+<div id="save-your-changes" />
+
+<div id="tip" />
+
+<div id="note" />
+
 ### Contacts
 
 Sélectionnez l'un des moyens suivants pour que les annonceurs puissent <Anchor target="_blank" href="/marketers/fr/docs/partner-integrations#contacter-le-partenaire">vous contacter</Anchor> via le marketplace des partenaires :
@@ -78,14 +78,10 @@ Sélectionnez l'un des moyens suivants pour que les annonceurs puissent <Anchor 
 * **Lien vers votre page d'accueil :** vous pouvez choisir d'envoyer les utilisateurs directement vers une page d'accueil. En sélectionnant cette option, les annonceurs verront le bouton **Contacter le partenaire** au lieu du bouton **Me présenter**, et en cliquant dessus, ils seront dirigés vers votre URL.  
   **Astuce :** ajoutez un paramètre UTM à votre lien pour vos propres actions de suivi.
 
-<div id="offices" />
-
 ### Bureaux
 
 La liste des établissements de votre entreprise.   
 **Remarque :** Cette information ne s'affiche pas dans le marketplace.
-
-<div id="your-offering" />
 
 ## Votre offre
 
@@ -108,8 +104,6 @@ Pour ajouter ou modifier les informations sur vos services, cliquez sur le nom d
 * Saisissez les points forts de votre service sous forme de liste à puces.
 * Fournissez une description détaillée de votre offre.
 
-<div id="characteristics" />
-
 ### Caractéristiques
 
 Donnez les informations sur vos services. Sélectionnez toutes les options qui peuvent s'appliquer (elles sont utilisées comme filtres dans le marketplace des partenaires) :
@@ -121,16 +115,12 @@ Donnez les informations sur vos services. Sélectionnez toutes les options qui p
 * Plateformes prises en charge
 * Normes de conformité.
 
-<div id="sales" />
-
 ### Ventes
 
 Saisissez les infos tarifaires du service :
 
 * Lien vers les conditions d'utilisation du service
 * Tarif minimum du service
-
-<div id="marketing-collateral" />
 
 ### Matériel marketing
 
