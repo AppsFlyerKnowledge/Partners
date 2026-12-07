@@ -25,6 +25,12 @@ x-zendesk:
 ---
 > **간단히 보기**: 요약: 귀사와 해당 서비스 및 솔루션에 대한 정보가 포함된 강력한 파트너 마켓플레이스 프로필 페이지를 만듭니다.
 
+<div id="compliance-standards" />
+
+<div id="media--links" />
+
+<div id="partner-information" />
+
 <div id="overview" />
 
 ## 개요
@@ -33,7 +39,7 @@ x-zendesk:
 
 | 전체 파트너 프로필 | 일부 정보가 포함된 파트너 프로필 |
 | --- | --- |
-| [![partner-full-details.png](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png)](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) |  |
+| ![partner-full-details.png](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) |  |
 
 **회사 세부 정보를 추가하거나 편집하려면 다음 단계를 따르세요.**
 
@@ -42,15 +48,11 @@ x-zendesk:
 
 파트너
 
-<div id="note" />
-
 > 📘 **참고사항**
 >
 > 현재 저장된 초안의 미리보기를 볼 수 있습니다.
 >
 > * 오른쪽 하단에서 **초안 미리보기**를 클릭합니다.
-
-<div id="general" />
 
 ## 일반
 
@@ -61,21 +63,15 @@ x-zendesk:
 * 트래픽의 지리적위치
 * 산업 범주 및 하위 범주
 
-<div id="profile" />
-
 ## 프로파일
 
 회사 세부 정보 추가 또는 편집(예: 회사 로고(필수), 설명(필수), 웹사이트, 지원 언어 등.)
 
 가능한 한 많은 정보를 제공하고 파트너 마켓플레이스의 페이지를 잠재 고객에게 더 매력적으로 만들기 위해 모든 세부 정보를 입력하는 것이 좋습니다.
 
-<div id="your-offering" />
-
 ## 귀하의 오퍼링
 
 제공하는 서비스에 대한 세부 정보를 추가합니다. 파트너 마켓플레이스에서 검색 가능성을 좋게 하기 위해 가능한 한 많은 정보를 추가하는 것이 좋습니다.
-
-<div id="overview-1" />
 
 ### 개요
 
@@ -84,8 +80,6 @@ x-zendesk:
 * **제공 설명 :** 제품에 대한 자세한 설명을 제공합니다.
 
 파트너 오퍼링.png
-
-<div id="characteristics" />
 
 ### 특성
 
@@ -100,16 +94,12 @@ x-zendesk:
 
 <Image align="center" alt="" src="https://files.readme.io/f1b09efb8d30971a57eccbd22bec78ead2021ee230fa34f19c643d29247dc01f-21120473538321.png" />
 
-<div id="sales" />
-
 ### 영업
 
 제안에 대한 판매 세부정보를 입력합니다.
 
 * 서비스 약관 링크
 * 서비스에 필요한 최소 예산
-
-<div id="marketing-collateral" />
 
 ### 마케팅 자료
 
@@ -120,6 +110,12 @@ x-zendesk:
 * 고객 성공 스토리
 * 비디오
 
+<div id="save-your-changes" />
+
+<div id="tip" />
+
+<div id="note" />
+
 <div id="contacts" />
 
 ## 연락처
@@ -129,8 +125,6 @@ x-zendesk:
 * 영업 담당자: 앱스플라이어가 광고주를 대신하여 보내는 소개 이메일에 대한 연락처 세부 정보(이메일 필요)를 입력합니다. 이 이메일은 광고주가 마켓플레이스 세부 정보 페이지에서 소개를 클릭할 때 전송됩니다.    
   **참고: 연락처 세부 정보가 제공되지 않으면 마켓플레이스의 소개 버튼이 회색으로 표시됩니다.**
 * 팁! 팁: 자체 추적을 하려면 링크에 UTM 파라미터를 추가하십시오.
-
-<div id="offices" />
 
 ## 사무실
 

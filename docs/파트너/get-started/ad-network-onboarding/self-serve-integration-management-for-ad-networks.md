@@ -34,6 +34,10 @@ x-zendesk:
   * TLS 버전 <Anchor target="_blank" href="/marketers/ko/docs/appsflyer-https-ssl-encryption-policy-support#outgoing-messages-appsflyer-as-client">기재된 암호 포함</Anchor> TLS 1.2 이상.
   * 포트 80, 443
 
+<div id="note" />
+
+<div id="partner-details" />
+
 <div id="accessing-integration-management" />
 
 ## 연동 관리에 액세스하기
