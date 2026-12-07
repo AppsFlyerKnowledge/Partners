@@ -29,7 +29,7 @@ AppsFlyer Partner Marketplace is where advertisers can find new ad networks, age
 
 | Full Partner profile | Partner profile with partial information |
 | --- | --- |
-| [![partner-full-details.png](https://files.readme.io/af4900bebb0e16fc3c68f3260e702fa6d06fd015ee691545180fc6bec604fd9c-21538145983249.png)](https://files.readme.io/af4900bebb0e16fc3c68f3260e702fa6d06fd015ee691545180fc6bec604fd9c-21538145983249.png) | [![partial partner profile 3](https://files.readme.io/e792dbc6ff66e628ef07220f80489bd56c8b81409b6221495b66ba0644472599-21538134031761.png)](https://files.readme.io/e792dbc6ff66e628ef07220f80489bd56c8b81409b6221495b66ba0644472599-21538134031761.png) |
+| ![partner-full-details.png](https://files.readme.io/af4900bebb0e16fc3c68f3260e702fa6d06fd015ee691545180fc6bec604fd9c-21538145983249.png) | ![partial partner profile 3](https://files.readme.io/e792dbc6ff66e628ef07220f80489bd56c8b81409b6221495b66ba0644472599-21538134031761.png) |
 
 **To add or edit your company details:**
 
