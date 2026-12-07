@@ -14,7 +14,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-03-15T10:03:41Z'
-  edited_at: '2026-08-22T00:38:06Z'
+  edited_at: '2026-12-04T01:46:29Z'
   id: 360018512658
   locale: es
   section: Ad network onboarding
@@ -42,7 +42,39 @@ x-zendesk:
 ## Acceso a la gestión de integraciones
 
 1. Inicia sesión en tu cuenta de partner de AppsFlyer.
-2. Haz clic en el menú desplegable de la parte superior derecha > **Administración de postbacks**.
+2. Haz clic en el menú desplegable de la parte superior derecha > **Gestión de integraciones**.
+3. La pestaña **Detalles del partner** se abre de forma predeterminada. A continuación aparecen las pestañas **Enlace de atribución**, **Postback predeterminado**, **Privacidad avanzada** y **SKAN**.
+
+<div id="partner-details" />
+
+## Detalles del socio
+
+Utiliza la pestaña **Detalles del partner** para gestionar el perfil de empresa que ven los anunciantes en <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#descubrir-partners">Partner Marketplace</Anchor>. Los anunciantes utilizan el marketplace para descubrir y evaluar partners. Un perfil completo resulta más atractivo para los anunciantes que lo consultan.
+
+**Para configurar los detalles del partner:**
+
+1. En la sección **Información del partner**, completa estos campos:
+   * **Nombre del partner** (obligatorio): Introduce el nombre de tu empresa o del partner. Introduce hasta 100 caracteres.
+   * **Sube el logotipo de tu empresa** como imagen PNG o JPEG de hasta 2 MB y 2.048 × 2.048 px.
+   * **Descripción breve**: Resume a qué se dedica tu empresa en un máximo de 140 caracteres. Un contador muestra cuántos caracteres has utilizado.
+   * **Descripción de la empresa**: Describe tu empresa en un máximo de 1.000 caracteres. Un contador muestra cuántos caracteres has utilizado.
+2. En la sección **Medios & enlaces**, introduce las URL que quieres que vean los anunciantes:
+   * **Sitio web de la empresa**
+   * **URL de Linkedin**
+   * **Enlace de video**
+3. En la sección **Normas de cumplimiento**, selecciona **CCPA**, **GDPR** o ambas.
+4. En la sección **Contactos**, activa el interruptor. Después, selecciona un método para que los especialistas en marketing puedan contactar contigo desde Partner Marketplace:
+
+   * **Contacto de ventas**: Introduce tu dirección de correo electrónico (obligatorio). Cuando un anunciante hace clic en **Preséntame** en tu ficha, AppsFlyer envía un correo electrónico de presentación en tu nombre.
+   * **Enlace a tu página de destino**: Introduce la URL de tu página de destino (obligatorio). Los anunciantes ven el botón **Contactar con el partner** en lugar de **Preséntame**.
+
+   > 📘 **Note**
+   >
+   > Cuando se utiliza una página de aterrizaje, AppsFlyer no envía correos electrónicos de presentación, aunque se haya indicado un contacto de ventas.
+
+5. Haz clic en **Guardar**. Para deshacer los cambios que no hayas guardado, haz clic en **Descartar cambios**.
+
+Para consultar la referencia completa de los campos, consulta <Anchor target="_blank" href="/partners/es/docs/appsflyer-partner-marketplace-profile-setup">configuración del perfil de AppsFlyer Partner Marketplace</Anchor>.
 
 <div id="attribution-link" />
 
@@ -50,7 +82,7 @@ x-zendesk:
 
 El enlace de atribución es la parte más importante de tu integración. Los enlaces de atribución se utilizan para notificar a AppsFlyer sobre el engagement del usuario con un anuncio. Los enlaces de atribución se colocan detrás de los anuncios, de modo que cuando un usuario hace clic en un anuncio, hace clic en un enlace de atribución.
 
-Es obligatorio completar la configuración del enlace de atribución.
+Es obligatorio completar las pestañas **Datos del partner** y **Enlace de atribución**.
 
 **Para configurar el enlace de atribución:**
 
@@ -161,4 +193,4 @@ Los postbacks de Privacidad avanzada y SKAN se pueden configurar solo después d
 
 Si tienes algún problema, contáctanos utilizando el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente de partners</Anchor>.
 
-<div data-zendesk-anchors="prerequisites=pr%C3%A9-requisitos h_01KZTVV00EB224GJD5F7VBP071=pr%C3%A9-requisitos accessing-integration-management=acceso-a-la-gesti%C3%B3n-de-integraciones h_01H9FCSTYR157CCJWTYSNE9JQ0=acceso-a-la-gesti%C3%B3n-de-integraciones attribution-link=enlace-de-atribuci%C3%B3n h_01H9FCSTYR6HRSF9F8KCR4B3X7=enlace-de-atribuci%C3%B3n h_01H9FCSTYR4Q1985DTHNE1M1CC=importante default-postback=postback-predeterminado h_01H9FCSTYR2WX0M0ZW3B22EKBM=postback-predeterminado h_01H9FCSTYSEP367WAAKCFHZT58=importante-1 advanced-privacy-and-skan-postbacks=postbacks-de-privacidad-avanzada-y-skan h_01H9FCSTYSRKBMYR2BYNQJJKVM=postbacks-de-privacidad-avanzada-y-skan h_01H9FCSTYSEJD59AWCFNXDZMYW=importante-2" />
+<div data-zendesk-anchors="prerequisites=pr%C3%A9-requisitos h_01KZTVV00EB224GJD5F7VBP071=pr%C3%A9-requisitos accessing-integration-management=acceso-a-la-gesti%C3%B3n-de-integraciones h_01H9FCSTYR157CCJWTYSNE9JQ0=acceso-a-la-gesti%C3%B3n-de-integraciones partner-details=detalles-del-socio h_01M8XX31P46JMTSBHJT1XQ05R1=detalles-del-socio attribution-link=enlace-de-atribuci%C3%B3n h_01H9FCSTYR6HRSF9F8KCR4B3X7=enlace-de-atribuci%C3%B3n h_01H9FCSTYR4Q1985DTHNE1M1CC=importante default-postback=postback-predeterminado h_01H9FCSTYR2WX0M0ZW3B22EKBM=postback-predeterminado h_01H9FCSTYSEP367WAAKCFHZT58=importante-1 advanced-privacy-and-skan-postbacks=postbacks-de-privacidad-avanzada-y-skan h_01H9FCSTYSRKBMYR2BYNQJJKVM=postbacks-de-privacidad-avanzada-y-skan h_01H9FCSTYSEJD59AWCFNXDZMYW=importante-2" />

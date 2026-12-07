@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-09-02T09:33:34Z'
-  edited_at: '2026-08-12T12:29:57Z'
+  edited_at: '2026-12-04T01:46:45Z'
   id: 4406549295249
   locale: es
   section: Learn more
@@ -35,7 +35,7 @@ x-zendesk:
 
 Un anunciante debe invitarte a unirte a nosotros.
 
-Comparte <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#invita-a-nuevos-partners-a-appsflyer">este procedimiento de invitación</Anchor> con el anunciante. Después de que el anunciante te invite, recibirás un correo electrónico con un formulario para rellenar.  
+Comparte <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#invitar-nuevos-partners-a-appsflyer">este procedimiento de invitación</Anchor> con el anunciante. Después de que el anunciante te invite, recibirás un correo electrónico con un formulario para rellenar.  
 Una vez rellenado el formulario, te informaremos sobre los siguientes pasos.
 
 Importante: Usa un correo electrónico que nunca antes se haya usado para crear una cuenta en AppsFlyer. Asegúrate de que el anunciante use el mismo correo electrónico en la invitación.
