@@ -35,6 +35,10 @@ x-zendesk:
   * Ports : 80, 443
 * ![AppsFlyerAdmin_us-en.png](https://files.readme.io/047d2ffa8bd5258c09f60c6f560162b285c4e9742d98b1158952a26d988ce763-18271759619089.png) Seuls les utilisateurs administrateurs peuvent accéder à cette section et la gérer.
 
+<div id="note" />
+
+<div id="partner-details" />
+
 <div id="accessing-integration-management" />
 
 ## Accès à la gestion de l’intégration
