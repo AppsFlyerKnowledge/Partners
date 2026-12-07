@@ -12,9 +12,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551235995281
 ---
-- [ブロックされたデータのポストバック](/docs/rejected-attribution-postbacks-to-integrated-partners)
-- [ポストバックマクロ：アドネットワーク向け](/docs/postback-macros-for-ad-networks)
-- [ポストバックの再送信](/docs/postback-retries)
-- [ポストバックマクロ：アナリティクスパートナー向け](/docs/postback-macros-for-analytics-partners)
-- [アドネットワークへのポストバック：トラブルシューティング](/docs/postback-troubleshooting-for-ad-networks)
-- [UA パートナー向けの ROI360](/docs/roi360-for-ua-partners)
+- [拒否されたアトリビューションのポストバック ｜ 連携パートナー向け](/docs/rejected-attribution-postbacks-to-integrated-partners)
+- [アドネットワーク向けポストバックマクロ](/docs/postback-macros-for-ad-networks)
+- [ポストバックの再送](/docs/postback-retries)
+- [分析パートナー向けポストバックマクロ](/docs/postback-macros-for-analytics-partners)
+- [アドネットワーク向けポストバックのトラブルシューティング](/docs/postback-troubleshooting-for-ad-networks)
+- [UAパートナー向けROI360ガイド](/docs/roi360-for-ua-partners)

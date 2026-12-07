@@ -1,5 +1,5 @@
 ---
-title: ポストバックの再送信
+title: ポストバックの再送
 metadata:
   keywords:
     - Advertisers
@@ -16,71 +16,71 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2018-08-06T04:59:54Z'
-  edited_at: '2026-10-14T09:25:53Z'
+  edited_at: '2026-11-12T12:04:24Z'
   id: 360001376085
   locale: ja
   section: Receive data
   section_id: 6551235995281
   url: https://support.appsflyer.com/hc/ja/articles/360001376085
 ---
-> **概要：** 概要： AppsFlyerでのポストバックの再送信の仕組みと、パートナー側でのポストバックの受け取りの仕組みをどのように構成するべきかを説明しています。
+> **概要：** AppsFlyerによるポストバックの再送の仕組みと、連携パートナー側で必要な設定について説明します。
 
 <div id="introduction" />
 
 ## はじめに
 
-各パートナーへのポストバックは、AppsFlyerとパートナーとの連携において非常に重要な機能です。どんなシステムでもレスポンスに関する一時的な問題が発生する可能性があるため、AppsFlyerでは失敗したポストバックを再送信する機能を用意しています。
+パートナーへのポストバックは、AppsFlyerとパートナーの連携を支える重要な仕組みです。どのようなシステムでも一時的に応答できなくなることがあるため、AppsFlyerでは送信に失敗したポストバックを再送できます。
 
 <div id="important-information" />
 
-## 重要な情報
+## 確認事項
 
 <div id="when-does-appsflyer-retry-a-failed-postback" />
 
-<Accordion title="失敗したポストバックをAppsFlyerが再送信するのはいつ？">
+<Accordion title="ポストバックはどのような場合に再送されますか？">
 
-受け取り側のサーバーレスポンスが5XXのエラーであった時に、ポストバックが再送信されます。
+受信側のサーバーでエラーが発生し、5XXのレスポンスが返された場合に再送されます。
 
 </Accordion>
 
 <div id="how-often-does-appsflyer-retry-a-failed-postback" />
 
-<Accordion title="失敗したポストバックをAppsFlyerが再送信する頻度は？">
+<Accordion title="ポストバックは何回、どのくらいの間隔で再送されますか？">
 
-失敗したポストバックは、15分間隔で最大4回まで再送信されるため、合計で1つのポストバックは最大5回まで送信される可能性があります。
+初回の送信に失敗すると、15分間隔で最大4回再送されます。初回の送信を含め、同じポストバックが送信される回数は最大5回です。
 
 </Accordion>
 
 <div id="can-retried-postbacks-be-identified-in-postback-reports" />
 
-<Accordion title="再送信されたポストバックであることは、ポストバックレポート内で識別可能？">
+<Accordion title="ポストバックレポートで再送されたポストバックを見分けられますか？">
 
-ローデータポストバックレポート最初に送信されたポストバックの場合には、この列の値は空欄で入力され、その後の再送信されたポストバックの場合には、この列にTRUEの値が入力されます。
+ローデータのポストバックレポートにある「ポストバックの再送（Postback Retry）」列で確認できます。初回に送信されたポストバックでは、この列は空欄です。再送されたポストバックでは、この列にTRUEが入ります。
 
 </Accordion>
 
 <div id="how-can-a-partner-identify-the-total-eventual-failed-postbacks-in-the-postback-report" />
 
-<Accordion title="最終的に失敗したポストバックの総数を、ポストバックレポート内で確認することは可能？">
+<Accordion title="最終的に送信に失敗したポストバックを、レポートで確認するにはどうすればよいですか？">
 
-"Postback Retry"の列に合計4つの"TRUE"の値があり、Postback HTTP Response Codeにエラーコードを含んでいるポストバックデータは、パートナーへの送信が完全に失敗したものになります。
+同じポストバックについて「ポストバックの再送（Postback Retry）」列がTRUEの行が4件あり、Postback HTTP Response Codeにもエラーコードが記録されている場合、そのポストバックは再送を含めてパートナーへの送信に失敗しています。
 
 </Accordion>
 
 <div id="is-there-anything-special-a-partner-should-consider-about-retried-postbacks" />
 
-<Accordion title="再送信されたポストバックに関して、パートナーが考慮しなければいけない特別な注意点は？">
+<Accordion title="再送されるポストバックについて、パートナー側で注意すべき点はありますか？">
 
-ポストバックがパートナー側のシステムに送信され正常に処理される、サーバーレスポンスの送信にエラーまたは遅延があった場合には、結果的にポストバックが失敗したとみなされ、15分後にポストバックを再送信します。これにより、パートナー側でデータの重複が発生する可能性があるため、パートナー側でも重複除外のメカニズムを実装していただく必要があります。
+パートナー側のシステムでポストバックを受信して正常に処理できていても、レスポンスの送信時にエラーや遅延が発生すると、送信失敗とみなされ、15分後に再送されます。そのため、パートナー側でデータが重複する可能性があります。パートナー側で重複を排除する仕組みを実装する必要があります。
 
 </Accordion>
 
 <div id="are-postback-retries-automatically-enabled-for-all-partners" />
 
-<Accordion title="ポストバックの再送信の機能は、自動的に有効になっている？">
+<Accordion title="ポストバックの再送は、すべてのパートナーで自動的に有効になりますか？">
 
-いいえ、ポストバックの再送信の機能を有効にしたい場合には、担当PDMに連絡してこの機能を有効にしてもらってください。
+いいえ。利用を希望する場合は、担当のPDMに有効化を依頼してください。
 
 </Accordion>
 
-<div data-zendesk-anchors="introduction=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB important-information=%E9%87%8D%E8%A6%81%E3%81%AA%E6%83%85%E5%A0%B1" />
+<div data-zendesk-anchors="introduction=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB important-information=%E7%A2%BA%E8%AA%8D%E4%BA%8B%E9%A0%85" />

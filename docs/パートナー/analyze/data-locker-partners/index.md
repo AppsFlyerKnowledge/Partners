@@ -12,9 +12,9 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551591547409-Data-Locker
 ---
-- [Data Lockerを使用したSSOTレポートの取得｜アドネットワーク向け](/docs/single-source-of-truth-ssot-data-locker-report-for-ad-networks)
-- [APIパートナー向けデータロッカーレポート](/docs/data-locker-reports-for-api-partners)
-- [Data Locker：連携済みパートナー向け](/docs/data-locker-for-partners)
-- [Data Locker - アドネットワークが利用可能なレポート](/docs/data-locker-reports-available-for-ad-networks)
-- [代理店向けのData Lockerレポート](/docs/data-locker-reports-for-agencies)
-- [広告収益のシグナルデータ：UAアドネットワーク向け](/docs/ad-revenue-signals-for-ua-ad-networks)
+- [アドネットワーク向けSSOT（Single Source of Truth）Data Lockerレポート](/docs/single-source-of-truth-ssot-data-locker-report-for-ad-networks)
+- [APIパートナー向けData Lockerレポート](/docs/data-locker-reports-for-api-partners)
+- [パートナー向けData Locker](/docs/data-locker-for-partners)
+- [Data Locker ｜ アドネットワークが利用できるレポート](/docs/data-locker-reports-available-for-ad-networks)
+- [代理店向けData Lockerレポート](/docs/data-locker-reports-for-agencies)
+- [ユーザー獲得を担うアドネットワーク向けの広告収益データ](/docs/ad-revenue-signals-for-ua-ad-networks)

@@ -12,4 +12,4 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551618728209
 ---
-- [アプリリストAPI：アドネットワーク向け](/docs/app-list-api-for-ad-networks)
+- [アドネットワーク向けアプリ一覧API](/docs/app-list-api-for-ad-networks)

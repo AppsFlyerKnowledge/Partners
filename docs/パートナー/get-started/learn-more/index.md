@@ -12,8 +12,8 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551121200017
 ---
-- [連携済みパートナー　— よくある質問](/docs/integrated-partners-faq)
-- [Protect360 - パートナー向け FAQ](/docs/protect360-faq-for-partners)
-- [Audiences—Connections FAQ for ad networks](/docs/audiences-connections-faq-for-ad-networks)
-- [代理店アカウントと媒体連携](/docs/agency-account-vs-ad-network)
-- [データ充実度スコア：アドネットワーク向け](/docs/data-richness-score-for-ad-networks)
+- [連携済みパートナー ｜ FAQ](/docs/integrated-partners-faq)
+- [Protect360 ｜ パートナー向けFAQ](/docs/protect360-faq-for-partners)
+- [Audiences ｜ アドネットワーク向け接続FAQ](/docs/audiences-connections-faq-for-ad-networks)
+- [代理店アカウントとアドネットワークの違い](/docs/agency-account-vs-ad-network)
+- [アドネットワークのデータ充実度スコア](/docs/data-richness-score-for-ad-networks)

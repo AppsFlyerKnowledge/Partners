@@ -1,5 +1,5 @@
 ---
-title: アドネットワークへのポストバック：トラブルシューティング
+title: アドネットワーク向けポストバックのトラブルシューティング
 metadata:
   keywords:
     - Postback
@@ -15,27 +15,27 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2022-07-07T15:16:00Z'
-  edited_at: '2026-10-14T09:31:53Z'
+  edited_at: '2026-11-12T12:04:26Z'
   id: 7466104144145
   locale: ja
   section: Receive data
   section_id: 6551235995281
   url: https://support.appsflyer.com/hc/ja/articles/7466104144145
 ---
-> **概要：** ポストバックの受信に問題がある場合は、以下の解決策をご確認ください。
+> **概要：** ポストバックを受信できない場合は、以下の対処方法を確認してください。
 
-| **問題** | **解決策** |
+| **問題** | **対処方法** |
 | --- | --- |
-| <span id="i-dont-see-my-advertisers-app-under-my-apps"></span>**マイアプリ**に広告主のアプリが表示されない。 | <ul><li>広告主のアプリが（トップメニューの）**マイアプリ**に表示されない場合は、広告主に連絡して、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#アドネットワークの権限">関連する権限を付与するよう依頼してください</Anchor>。</li><li>（広告主側で連携設定を有効にしていても、権限付与が行われない限りパートナーアカウント上にはアプリは表示されません。）</li></ul>**注意：** 本番環境のアプリで計測テストを行う場合は、<Anchor target="_blank" href="/marketers/ja/docs/registering-test-devices">こちら</Anchor>の手順に従ってテスト端末を広告主に登録してもらってください。 |
-| <span id="im-not-receiving-install-postbacks"></span>インストールポストバックが届かない。 | <ul><li>まず、アプリのインストールが発生していなければ、インストールポストバックも送付されません。  対象アプリでインストール計測があるかどうかを確認するには、**設定** >[**マイアプリ** > [アプリを選択] > <Anchor target="_blank" href="/partners/ja/docs/integrated-partners-dashboard">**オーバービュー**</Anchor> の順に移動してください。</li></ul> |
-| <span id="im-not-receiving-inapp-event-postbacks"></span>アプリ内イベントのポストバックが届きません | <ul><li>統合タブの**アプリ内イベントポストバック**セクションで、イベントが<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration">正しくマッピング</Anchor>されていることを確認します。</li></ul>**注意：** イベント名は大文字と小文字が区別されるため、サーバー間/SDK 経由で配信されるのと同じ名前を使用してマッピングする必要があります。 |
-| <span id="im-not-receiving-both-install-and-inapp-event-postbacks"></span>インストールとアプリ内イベントのポストバックの両方が届きません | <ul><li>まず、アプリのインストールが発生していなければ、インストールポストバックも送付されません。アプリでインストール成果が計測されているかどうかを確認するには、**設定** >[**マイアプリ** > [アプリを選択] > <Anchor target="_blank" href="/partners/ja/docs/integrated-partners-dashboard">**オーバービュー**</Anchor> の順に移動してください。</li><li>インストール / アプリ内イベントのポストバックのローデータレポートを取得し、以下の項目を確認してください：<ul><li>**Postback URL**：実際に送信されたポストバックのURLです。ポストバック受信に必要な値などが正しく送付されているかを確認してください。</li><li>**Postback HTTP Response Code**：AppsFlyer がパートナーのサーバーから受信するレスポンスコードです。HTTP レスポンスコードを確認し、2XX でない場合は自社サーバーの設定を確認してください。</li><li>**Original URL**：関係するインストール・イベントを計測するにあたって、AppsFlyer が受け取ったクリック・インプレッションのURLです。計測リンクに問題がないか確認してください。リンクに記載されていないパラメータのデータは、ポストバックでも返すことができません。</li></ul></li><li>**高プライバシーモード**の設定を確認してください：有効な場合、<Anchor target="_blank" href="/partners/ja/docs/advanced-privacy-guide-postback-macros-for-ad-networks">iOS 14.5以降のATT非同意ユーザーのユーザーレベルのデータ</Anchor>はポストバックで利用できなくなります。<ul><li>高プライバシーポストバックの連携設定が行われていないのに、広告主が高プライバシーモードを有効なままにしている場合、同意していない iOS ユーザーに関連するポストバックは送信されません。</li></ul></li><li><Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントポストバック期間">ポストバック期間</Anchor>の設定を確認してください。設定した期間が過ぎると、ポストバックは送信されません。</li><li><Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">条件付きポストバック</Anchor>が定義されているか確認してください。</li><li><Anchor target="_blank" href="/partners/ja/docs/rejected-attribution-postbacks-to-integrated-partners">トラフィックがブロック</Anchor>されていないか確認：**ブロックされたインストールポストバックレポート**をダウンロードして確認してください。</li></ul> |
+| <span id="i-dont-see-my-advertisers-app-under-my-apps"></span>**マイアプリ**に広告主のアプリが表示されない | <ul><li>上部メニューの**マイアプリ**に広告主のアプリが表示されない場合は、広告主に連絡し、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#アドネットワークの権限">必要な権限を付与</Anchor>してもらってください。</li><li><Anchor target="_blank" href="/marketers/ja/docs/partner-activation-deactivation#パートナー連携の有効化"><strong>［パートナーを有効にする］</strong>の切り替えがオンになっていることを確認してください</Anchor>。</li></ul>**注意：** 本番環境のアプリでテストする場合は、<Anchor target="_blank" href="/marketers/ja/docs/registering-test-devices">こちらの手順</Anchor>に従ってテストデバイスを登録してください。 |
+| <span id="im-not-receiving-install-postbacks"></span>インストールポストバックを受信できない | <ul><li>アプリのインストールが発生していなければ、インストールポストバックは表示されません。  アプリのインストールがアトリビューションされているか確認します。**設定** > **マイアプリ** > ［対象のアプリを選択］ > <Anchor target="_blank" href="/partners/ja/docs/integrated-partners-dashboard">**概要**</Anchor>の順に開いてください。</li></ul> |
+| <span id="im-not-receiving-inapp-event-postbacks"></span>アプリ内イベントポストバックを受信できない | <ul><li><Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration">イベントが正しくマッピングされている</Anchor>ことを、連携タブの**アプリ内イベントポストバック**セクションで確認してください。</li></ul>**注意：** イベント名は大文字と小文字が区別されます。サーバー間連携／SDKで送信されるイベント名と同じ名前でマッピングしてください。 |
+| <span id="im-not-receiving-both-install-and-inapp-event-postbacks"></span>インストールポストバックとアプリ内イベントポストバックの両方を受信できない | <ul><li>アプリのインストールが発生していなければ、インストールポストバックは表示されません。アプリのインストールがアトリビューションされているか確認してください。**設定** > **マイアプリ** > ［対象のアプリを選択］ > <Anchor target="_blank" href="/partners/ja/docs/integrated-partners-dashboard">**概要**</Anchor>の順に開きます。</li><li>インストール／アプリ内イベントのポストバックレポートで、以下のフィールドを確認してください。<ul><li>**Postback URL**：実際に送信されたポストバック。テンプレートに必要な値が欠けていないことを確認してください。</li><li>**Postback HTTP Response Code**：AppsFlyerがパートナーのサーバーから受信したレスポンスコード。 HTTPレスポンスコードを確認してください。 2XX以外の場合は、パートナー側のサーバー設定を確認してください。</li><li>**Original URL**：対象のインストール／イベントについて、AppsFlyerが受信したクリック／インプレッションのURL。アトリビューションリンクに必要な情報がすべて含まれているか確認してください。リンクに含まれていないデータは、ポストバックで返すこともできません。</li></ul></li><li><strong>高プライバシーモード（AP）</strong>の設定を確認してください。有効になっている場合、<Anchor target="_blank" href="/partners/ja/docs/advanced-privacy-guide-postback-macros-for-ad-networks">同意していないiOS 14.5以降のユーザーのユーザーレベルデータ</Anchor>は、ポストバックに含まれません。<ul><li>連携設定で高プライバシーモード（AP）用のポストバックを定義していない状態で、広告主がAPを有効にすると、同意していないiOSユーザーのポストバックは送信されません。</li></ul></li><li><Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#アプリ内イベントのポストバック期間">ポストバックウィンドウ</Anchor>の設定を確認してください。設定した期間を過ぎると、ポストバックは送信されません。</li><li><Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#条件付きアプリ内イベントポストバック">条件付きポストバック</Anchor>が設定されているか確認してください。</li><li><Anchor target="_blank" href="/partners/ja/docs/rejected-attribution-postbacks-to-integrated-partners">トラフィックがブロックされていないか</Anchor>確認します。**ブロックされたインストールのポストバック**レポートをダウンロードして確認してください。</li></ul> |
 
 <div id="see-also" />
 
-> 📄 **参照：**
+> 📄 **関連記事**
 >
-> * <Anchor target="_blank" href="/marketers/ja/docs/postback-troubleshooting-for-advertisers">広告主向け：ポストバックに関するトラブルシューティング</Anchor>
-> * <Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration">アプリ内イベントのポストバック設定</Anchor>
+> * <Anchor target="_blank" href="/marketers/ja/docs/postback-troubleshooting-for-advertisers">広告主向けポストバックのトラブルシューティング</Anchor>
+> * <Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration">アプリ内イベントポストバックの設定</Anchor>
 
-<div data-zendesk-anchors="h_01HDP4JFM42RZNBGM9TTD5SRP0=%E5%8F%82%E7%85%A7" />
+<div data-zendesk-anchors="h_01HDP4JFM42RZNBGM9TTD5SRP0=%E9%96%A2%E9%80%A3%E8%A8%98%E4%BA%8B" />

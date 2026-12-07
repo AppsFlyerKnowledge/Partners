@@ -1,5 +1,5 @@
 ---
-title: 拡張エンゲージメントタイプガイド：アドネットワーク向け
+title: アドネットワーク向けEnriched Engagement Typesガイド
 metadata:
   keywords:
     - Advertisers
@@ -14,78 +14,78 @@ x-zendesk:
     - Marketers
     - Data Management
   created_at: '2024-10-15T10:54:29Z'
-  edited_at: '2026-10-14T09:38:52Z'
+  edited_at: '2026-11-12T12:04:13Z'
   id: 29221265052433
   locale: ja
   section: Provide data
   section_id: 6551209900817
   url: https://support.appsflyer.com/hc/ja/articles/29221265052433
 ---
-> **概要：** このページでは、ユーザーのエンゲージメントの全体像を反映し、正確かつ効果的なキャンペーン最適化を実現するための、拡張エンゲージメントタイプ（EET）の計測リンクの作成方法について説明しています。
+> **概要：** 広告に対するユーザーのさまざまな関わり方を反映し、キャンペーンを正確かつ効果的に最適化できるよう、Enriched Engagement Types（EET）のアトリビューションリンクを作成する方法を説明します。
 
-拡張エンゲージメントタイプ（EET）は、広告を閲覧または操作した際のユーザーのエンゲージメントや意図の度合いを、瞬間的な露出からダイレクトレスポンスまで幅広く反映します。本記事では、ユーザーが広告とどのように接触したかに応じて、パートナーが AppsFlyer の計測リンクでエンゲージメントタイプをどのようにレポートすべきかを解説します。
+Enriched Engagement Types（EET）は、広告が一瞬目に入る段階から直接的な反応に至るまで、広告を見たり操作したりするユーザーのさまざまな関わり方と、その意図を表します。本記事では、ユーザーが広告に対して行った操作に応じて、パートナーがアトリビューションリンクでどのエンゲージメントタイプをAppsFlyerに送信すべきかを説明します。
 
 <div id="disclaimer" />
 
-> ❗️ **免責事項**
+> ❗️ **注意**
 >
-> 本記事は、パートナー向けのEETの仕様を説明しています。EET の概要や詳細については、<Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#which-ad-networks-report-enriched-engagement-types">拡張エンゲージメントタイプ</Anchor> の記事をご参照ください。
+> 本記事では、EETのうち、パートナーに関係する内容を説明します。 EETの概要と詳細は、<Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#which-ad-networks-report-enriched-engagement-types">Enriched Engagement Types</Anchor>の記事を参照してください。
 
 <div id="which-networks-can-report-eet-to-appsflyer" />
 
-## EETに対応している広告媒体
+## EETをAppsFlyerに送信できるアドネットワーク
 
-拡張エンゲージメントタイプを利用する広告媒体は、AppsFlyer パートナープログラムにおける Premier、Advance、Engageの基準を満たしている必要があります。これらのレベルは、広告主に対して大規模かつ一貫して高品質なトラフィックを提供してきた実績があり、透明性と信頼性の高い形でエンゲージメントデータを送信し、AppsFlyer の幅広いサービスと統合されているネットワークを指します。
+AppsFlyerのパートナープログラムでPremier、Advance、Engageの基準を満たすアドネットワークが、Enriched Engagementを利用できます。これらのレベルは、共通の顧客に質の高いトラフィックを継続的かつ大規模に提供してきた十分な実績を持つアドネットワークを対象としています。また、透明性と信頼性の高い方法でエンゲージメントデータを送信し、AppsFlyerの幅広いサービスと連携していることも条件です。
 
 <div id="note" />
 
 > 📘 **注意**
 >
-> エンゲージビューとエンゲージクリックのレポートの開始を検討したい場合には、担当PDMまでお問い合わせください。
+> エンゲージビューとエンゲージクリックの送信を開始するには、AppsFlyerサポートにお問い合わせください。
 
-また、EETをレポートする資格のあるネットワーク一覧もご参照ください。
+[EETを送信できるアドネットワークの一覧](#01JCAT81K2EJNH91YS6NJGMXMB-data-title)を参照してください。
 
 <div id="warning" />
 
-> ❗️ **要注意**
+> ❗️ **警告**
 >
-> 許可されていない広告媒体からの、`af_engagement_type` パラメータを含むクリックとインプレッションのレポートは拒否され、計測には使用されなくなるのでご注意ください。
+> 許可されていないアドネットワークから送信されたクリックやインプレッションに、`af_engagement_type`パラメータが含まれている場合、それらは拒否され、アトリビューションには使用されません。
 
 <div id="engaged-click-or-engaged-view-attribution-flow" />
 
-<Accordion title="エンゲージクリック・エンゲージビューの計測フロー">
+<Accordion title="エンゲージクリック・エンゲージビューによるアトリビューションの流れ">
 
-以下は、広告の表示から、エンゲージクリックまたはエンゲージビューを通じたインストールイベントの、最終的なアトリビューションまでの一連の流れです。
+広告の最初の表示から、エンゲージクリックまたはエンゲージビューを経由してインストールイベントのアトリビューション先が決まるまでの流れは、以下のとおりです。
 
 1. アドネットワークが広告を表示します。
-2. アドネットワークが、指定された `af_ad_tran_id` を含むインプレッションを AppsFlyer に送信します。
-3. ユーザーが広告とエンゲージします。
-4. アドネットワークが、`af_engagement_type`、 `af_ad_tran_id`、 `af_ad_format`、 `af_ad_type`（および任意で `viewability`のパラメータ）を含むクリックまたはインプレッションを送信します。
-5. AppsFlyer が、エンゲージクリックまたはエンゲージビューとインストールイベントを紐付けます。
-6. AppsFlyer が、アドネットワークにインストールイベントの成果を紐づけます。
+2. アドネットワークが、`af_ad_tran_id`を指定したインプレッションをAppsFlyerに送信します。
+3. ユーザーが広告に対して操作などのエンゲージメントを行います。
+4. アドネットワークが、`af_engagement_type`、`af_ad_tran_id`、`af_ad_format`、`af_ad_type`を含むクリックまたはインプレッションを送信します。任意で`viewability`パラメータも含められます。
+5. AppsFlyerが、インストールイベントとエンゲージクリックまたはエンゲージビューを照合します。
+6. AppsFlyerが、インストールイベントのアトリビューション先を当該アドネットワークと判定します。
 
 </Accordion>
 
 <div id="parameters-for-reporting-engagement-types-in-attribution-links" />
 
-<Accordion title="計測リンクでエンゲージメントタイプをレポートするためのパラメータ">
+<Accordion title="アトリビューションリンクでエンゲージメントタイプを送信するためのパラメータ">
 
-ネットワークは、以下のパラメータを計測リンクに含めることで、エンゲージメントタイプをレポートできます。
+アドネットワークは、アトリビューションリンクに以下のパラメータを含めることで、エンゲージメントタイプを送信できます。
 
-* `af_engagement_type`：エンゲージメントのタイプ（例：`engaged_click`、 `click_to_app`、`engaged_view`）。詳細は<Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#拡張エンゲージメントタイプとは">各エンゲージメントタイプの一覧と説明</Anchor>を参照してください。
-* `af_ad_type`：広告の種類。（例：`rewarded_video`、`interstitial`、`banner`）詳細は<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#af_ad_type">各広告タイプの一覧と説明</Anchor>を参照してください。
-* `af_ad_format`：広告フォーマット。（例：`text`、`image`、`video`、`playable`）詳細は<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#af_ad_format">各広告フォーマットの一覧と説明</Anchor>を参照してください。
-* `viewability`：（任意）広告エンゲージメントに関する追加情報。（例：`af_video_total_length`、`af_ad_time_viewed`、`af_audio_played_length`）詳細は<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#ビューアビリティのパラメータ">ビューアビリティに関する項目一覧と説明</Anchor>を参照してください。
-* `af_ad_tran_id`：直前のインプレッションと紐付けることで、AppsFlyerがエンゲージクリックやエンゲージビューを検証するためのトランザクション ID。
-* `is_skoverlay=true` もしくは `is_autostore=true`：[SKOverlay](https://developer.apple.com/documentation/storekit/skoverlay) または Android Auto Inline Installs によって発生したエンゲージビューを識別するするパラメータです。
+* `af_engagement_type`：エンゲージメントの種類。例：`engaged_click`、`click_to_app`、`engaged_view`。<Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#拡張エンゲージメントタイプとは">エンゲージメントタイプの一覧と各タイプの説明</Anchor>を参照してください。
+* `af_ad_type`：広告の種類。例：`rewarded_video`、`interstitial`、`banner`。<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#af_ad_type">広告タイプの一覧と各タイプの説明</Anchor>を参照してください。
+* `af_ad_format`：広告のフォーマット。例：`text`、`image`、`video`、`playable`。<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#af_ad_format">広告フォーマットの一覧と各フォーマットの説明</Anchor>を参照してください。
+* `viewability`：エンゲージメントに関する追加情報（任意）。例：`af_video_total_length`、`af_ad_time_viewed`、`af_audio_played_length`。<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters#ビューアビリティのパラメータ">ビューアビリティに関する項目の一覧と説明</Anchor>を参照してください。
+* `af_ad_tran_id`：エンゲージクリックやエンゲージビューを、それ以前のインプレッションと照合して検証するためのトランザクションID。
+* `is_skoverlay=true`または`is_autostore=true`：[SKOverlay](https://developer.apple.com/documentation/storekit/skoverlay)またはAndroid Auto Inline Installsによって発生したエンゲージビューを識別します。
 
-**エンゲージクリックのURLサンプル**
+**エンゲージクリックの例**
 
 ```http HTTPS
 https://app.appsflyer.com/com.greatapp?pid=greatnetwork_int&c=GreatCampaign&af_siteid=A1b1&af_engagement_type=engagegd_click&af_ad_type=interstitial&af_ad_format=playable&af_ad_tran_id=50b175dd-d804-4715-b415-0206f6c891e0
 ```
 
-**エンゲージビューのURLサンプル**
+**エンゲージビューの例**
 
 ```http
 https://impression.appsflyer.com/com.greatapp?pid=greatnetwork_int&c=GreatCampaign&af_siteid=A1b1&af_engagement_type=engagegd_view&af_ad_type=interstitial&af_ad_format=video&af_ad_tran_id=50b175dd-d804-4715-b415-0206f6c891e0&af_video_total_length=20&af_video_played_length=15
@@ -95,77 +95,77 @@ https://impression.appsflyer.com/com.greatapp?pid=greatnetwork_int&c=GreatCampai
 
 <div id="user-engagements-to-report-as-engaged-clicks" />
 
-<Accordion title="エンゲージクリックとしてレポートすべき広告接触">
+<Accordion title="エンゲージクリックとして送信するユーザーの操作">
 
-*エンゲージクリック*とは、アプリストアへリダイレクトされたりアプリが起動されたりすることなく、同一コンテキスト内で広告とのインタラクションが継続されるクリックを指します。
+*エンゲージクリック*とは、アプリストアへのリダイレクトやアプリの起動を伴わず、広告に対する操作を続けるためのクリックです。
 
-以下は、アドネットワークが `af_engagement_type=engaged_click` としてレポートしてもよい広告接触の例です：
+アドネットワークが`af_engagement_type=engaged_click`を指定して送信するユーザーの操作には、以下のようなものがあります。
 
-* **プレイアブル広告：** ミニゲームをプレイするための画面タップや、インタラクティブコンテンツを再生するための画面タップ。
-* **ソーシャルでのエンゲージメント：** SNS 上で広告にいいね、コメント、シェアを行うための画面タップ。
-* **リダイレクト：** ランディングページや外部コンテンツなど、ストアページ以外へ遷移した際の画面タップ。
-* **ダイナミックな商品広告 / カタログまたはカルーセル**商品をスワイプして閲覧する画面操作。
-* **ウィッシュリスト追加：** アプリ内または外部サイトで広告表示された商品をお気に入りに追加した際の画面タップ。
-* **後で見る：広告やその内容を後で見るために保存した場合の画面タップ。**
-* **ブックマークやコレクションへの追加：** 広告をブックマークまたはコレクションに追加した際の画面タップ。広告に再度アクセスしたりする意図がユーザーにあることを示します。
-* **広告のミュート解除：** オーディオを有効にするための画面タップ。
+* **プレイアブル広告：** 広告内のミニゲームやインタラクティブなコンテンツをタップするなど、広告を操作するためのクリック。
+* **ソーシャルメディアでの反応：** 広告へのいいね、コメント、シェアなど、さらなる反応や拡散につながるクリック。
+* **リダイレクト：** ランディングページや外部のコンテンツサイト・ページにアクセスするためのクリック。
+* **ダイナミック商品広告・カタログ・カルーセル：** 商品を切り替えて閲覧するためのクリック。
+* **ウィッシュリストへの追加：** 広告で紹介されている商品を、アプリや外部Webサイトのウィッシュリスト・お気に入りに追加するためのクリック。
+* **後で見るための保存：** 広告やその内容を保存するクリック。広告を再度見たり、詳しく確認したりすることへの関心を示します。
+* **ブックマーク・コレクションへの追加：** アプリ内で広告をブックマークしたり、コレクションに追加したりするクリック。広告を再度見る意図や、分類して保存する意図を示します。
+* **広告のミュート解除：** 音声を有効にするためのクリック。
 
-**エンゲージクリックとしてレポートすべきではない広告接触**
+**エンゲージクリックとして送信しない操作**
 
-以下は、`engaged_click`として**レポートすべきでない**広告接触の例です。
+以下は、エンゲージクリックとして**送信してはいけない**ユーザー操作の例です。`engaged_click`を指定しないでください。
 
-* **広告の非表示：** 「×」ボタンなどで広告を閉じるための画面タップ。ユーザーがそれ以上その広告に関心がないことを示します。
-* **広告のスキップ：** 広告をスキップして次のコンテンツへ進むための画面タップ。その広告がユーザーにとって魅力も関連性も持っていないことを示します。
-* **広告の報告：** 不適切・誤解を招くなどの理由で広告を報告した際の画面タップ。
-* **オプトアウト／配信停止：** 今後同様の広告を受け取らない選択した際の画面タップ。
-* **広告からの退出：** 別の画面へ遷移するために、広告体験を終了した際の画面タップ。
-* **広告をミュート：** 動画広告の音をミュートするための画面タップ。
+* **広告を閉じる：** 「×」ボタンなどをクリックして広告を閉じる操作。広告へのさらなる関わりを望んでいないことを示します。
+* **広告のスキップ**：専用のボタンで広告をスキップし、目的のコンテンツに直接進む操作。広告がユーザーの関心を引かなかった、または関連性が低かったことを示します。
+* **広告の報告**：不快、誤解を招く、不適切などの理由で広告を報告するクリック。広告内容への不満を示します。
+* **オプトアウト・登録解除**：今後同様の広告を受け取らないよう、オプトアウトや登録解除を行うクリック。その広告やカテゴリとの関わりを断つ意図を示します。
+* **広告からの離脱：** 現在の広告体験を終了するリンクやボタンをクリックし、広告に関連する画面やランディングページから離れる操作。
+* **広告のミュート：** 動画の音声を消す操作。
 
 </Accordion>
 
 <div id="user-engagements-to-report-as-engaged-views" />
 
-<Accordion title="エンゲージビューとしてレポートすべき広告接触">
+<Accordion title="エンゲージビューとして送信するケース">
 
-以下は、アドネットワークが `af_engagement_type=engaged_view` としてレポートしてもよい広告接触の例です：
+以下の場合、アドネットワークは`af_engagement_type=engaged_view`を指定して送信します。
 
-* **スキップ可能な動画広告：** スキップ可能になった後、5 秒以上動画広告が視聴された場合。視聴秒数を測定できない場合は以下を適用します：
-  * 動画が 20 秒超の場合：50%以上視聴の時点で `engaged_view` を送信
-  * 動画が 20 秒未満の場合：完全視聴の時点で `engaged_view` を送信
-  * `af_ad_format` のパラメータの値は、`video` または `playable` を送信する必要があります。
-* **リワード広告：** ユーザーがリワード動画を最後まで視聴した場合。`af_ad_type`のパラメータの値は、`rewarded_video` を送信する必要があります。
-* **StoreKitによる広告の自動表示：** StoreKitによる広告表示（[`SKOverlay`](https://developer.apple.com/documentation/storekit/skoverlay)や[`SKStore`](https://developer.apple.com/documentation/storekit/skstoreproductviewcontroller)）や AndroidのAuto Inline Installs に対するタップは、パブリッシャーではなく Apple によってSKAN計測のために記録されます。AndroidのAuto Inline Installs（autostore）についても同様です。
+* **スキップ可能な広告：** 動画広告にスキップの選択肢が表示された後も、ユーザーが5秒以上視聴した場合。アドネットワークが視聴秒数を計測できない場合は、以下の条件で送信します。
+  * 20秒を超える動画では、2/4視聴（50%視聴の計測ピクセルが発火した時点）で`engaged_view`を送信します。
+  * 20秒未満の動画では、最後まで視聴された時点（100%再生完了）で`engaged_view`を送信します。
+  * `af_ad_format`には、`video`または`playable`を指定する必要があります。
+* **リワード動画：** ユーザーがリワード動画を最後まで視聴した場合。 `af_ad_type`には、`rewarded_video`を指定する必要があります。
+* **StoreKitで自動表示される広告：** StoreKitで表示される広告（[`SKOverlay`](https://developer.apple.com/documentation/storekit/skoverlay)または[`SKStore`](https://developer.apple.com/documentation/storekit/skstoreproductviewcontroller)）のクリックは、パブリッシャーではなく、AppleがSKAdNetwork（SKAN）のアトリビューションのために記録します。 Android Auto Inline Installs（autostore）でも同様です。
 
-  これらのケースでは、アドネットワークはユーザーが実際に広告にエンゲージしたかどうかを判別できないため、エンゲージメントが発生していなくても、広告表示時にインプレッションまたはクリックをレポートすることがあります。
+  アドネットワーク側では、ユーザーが広告に反応したかどうかを確認できません。そのため、実際にエンゲージメントがなくても、広告が表示されるたびにインプレッションまたはクリックを送信します。
 
-  広告が表示された時点で `click_to_app` をレポートすることも可能ですが、非常に高い CTR になってしまうリスクがあります。（Android の Auto Inline Installs も同様です。）
+  広告が表示されるたびに`click_to_app`を送信することもできますが、クリック率が極端に高くなるおそれがあります。 AndroidのAuto Inline Installsでも同様です。
 
-  このリスクを軽減するため、AppsFlyerでは `engaged_view` のレポートを推奨しています。その場合、計測リンクには iOS では `is_skoverlay=true`、Android では `is_autostore=true` を含める必要があります。
+  このリスクを抑えるため、代わりに`engaged_view`を送信することを推奨します。この場合、アトリビューションリンクには、iOSでは`is_skoverlay=true`、Androidでは`is_autostore=true`を含める必要があります。
 
-**エンゲージビューとしてレポートすべきではない広告接触**
+**エンゲージビューとして送信しないケース**
 
-以下は、`engaged_view`として**レポートするべきではなく**、`view`としてレポートすべき広告接触の例です。
+以下は、エンゲージビューとして**送信してはいけない**ケースです。`engaged_view`ではなく、`view`を指定して送信してください。
 
-* リワード動画ではなく、`SKOverlay` または `autostore` によるオーバーレイ表示もされていない、**スキップ不可の動画広告**を視聴した場合。
+* ユーザーがスキップ不可の広告を視聴し、その広告がリワード動画ではなく、`SKOverlay`や`autostore`広告も重ねて表示されていない場合。
 
 </Accordion>
 
 <div id="01JCAT81K2EJNH91YS6NJGMXMB-data-title" />
 
-<Accordion title="EETをレポートする資格のあるアドネットワーク">
+<Accordion title="EETを送信できるアドネットワーク">
 
-このネットワーク一覧には、AppsFlyer が拡張エンゲージメントタイプのイベントを処理可能なパートナーが記載されています。（ただし、デフォルトではエンゲージビューとエンゲージクリックは除外されています）この一覧に含まれているアドネットワークで、エンゲージクリックおよびエンゲージビューの処理を希望する場合は、AppsFlyerの担当PDMまでお問い合わせください。既にエンゲージクリックとビューを処理されているネットワークについて知りたい場合は、<Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#エンゲージビューとエンゲージクリックを報告できるアドネットワーク">EETの広告主向けのヘルプページ</Anchor>を参照してください。
+許可リストには、エンゲージクリックとエンゲージビューを除くEETイベントを、AppsFlyerが処理できるパートナーが含まれています。このリストにあるアドネットワークが、エンゲージクリックとエンゲージビューの処理も希望する場合は、AppsFlyerサポートにお問い合わせください。すでにエンゲージクリックとエンゲージビューの処理に対応しているアドネットワークは、<Anchor target="_blank" href="/marketers/ja/docs/about-enriched-engagement-types#エンゲージビューとエンゲージクリックを報告できるアドネットワーク">広告主向けEETの記事</Anchor>を参照してください。
 
 <div id="warning-1" />
 
-> ❗️ **注意**
+> ❗️ **警告**
 >
-> 許可されていない広告媒体からの、`af_engagement_type` パラメータを含むクリックとインプレッションのレポートは拒否され、計測には使用されなくなるのでご注意ください。
+> 許可されていないアドネットワークから送信されたクリックやインプレッションに、`af_engagement_type`パラメータが含まれている場合、それらは拒否され、アトリビューションには使用されません。
 
 | パートナー名 |
 | --- |
 | AdColony |
-| AdAction |
+| Adaction |
 | Adaction3 |
 | Adikteev |
 | adjoe GmbH |
@@ -196,16 +196,16 @@ https://impression.appsflyer.com/com.greatapp?pid=greatnetwork_int&c=GreatCampai
 | Kakao |
 | Kuaishou |
 | Liftoff |
-| LINE |
-| Meta Ads |
+| Line |
+| Meta ads |
 | Mintegral |
 | Mistplay |
-| Motorola プリインストール |
+| Motorola Pre-Install |
 | Naver |
-| Oppo |
+| OPPO |
 | OPPO Global |
-| OPPO Store Traffic（グローバル） |
-| OPPOPAI プリインストール |
+| OPPO Store Traffic(Global) |
+| OPPOPAI Pre-Install |
 | PayTM |
 | Rakuten |
 | Reddit |
@@ -217,23 +217,23 @@ https://impression.appsflyer.com/com.greatapp?pid=greatnetwork_int&c=GreatCampai
 | Stackadapt |
 | Tapjoy |
 | Tencent AMS |
-| TikTok for Business - アドバンスSRN |
-| TikTok For Business - 旧連携 |
+| TikTok For Business - Advanced SRN |
+| TikTok for Business - Legacy |
 | The Trade Desk |
 | Transsion |
 | Treasure Data |
 | Truecaller |
 | Unity Ads |
-| Vivo プリロード |
+| Vivo Preload |
 | vivo Global |
 | Vungle |
-| X Ads（旧：Twitter Ads） |
+| X Ads (formerly Twitter Ads) |
 | Xiaomi Global |
-| XiaomiPAI プリインストール |
+| XiaomiPAI Pre-Install |
 | Yahoo Japan |
 | Yandex |
 | YouAppi |
 
 </Accordion>
 
-<div data-zendesk-anchors="01JA7WZH43ECDKRC0R0J89ED1E=%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85 which-networks-can-report-eet-to-appsflyer=eet%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%BA%83%E5%91%8A%E5%AA%92%E4%BD%93 h_01JJPVYGWZSFSATZ4TH5VBSVXW=eet%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%BA%83%E5%91%8A%E5%AA%92%E4%BD%93 01JAN5JRM56C6S6EP27WFJ2Y4W=%E6%B3%A8%E6%84%8F h_01J00XFV133YYAB7YPQNXM5R37=%E8%A6%81%E6%B3%A8%E6%84%8F 01JA7WZH46RJBG996NG9EZV7T9=engaged-click-or-engaged-view-attribution-flow 01JA7WZH4BZVGS9Z1NNHQC72N6=parameters-for-reporting-engagement-types-in-attribution-links 01JA7WZH4JDJFCVT25WJ4GNE20=user-engagements-to-report-as-engaged-clicks 01JA7WZH4Q32TEWM5EKME142R7=user-engagements-to-report-as-engaged-views 01JCAT81K2EJNH91YS6NJGMXMB%20data-title%3D=01JCAT81K2EJNH91YS6NJGMXMB-data-title allowed-network-list=01JCAT81K2EJNH91YS6NJGMXMB-data-title h_01JJPVYGWZ4T6TPFRWTR2AB027=%E6%B3%A8%E6%84%8F-1" />
+<div data-zendesk-anchors="01JA7WZH43ECDKRC0R0J89ED1E=%E6%B3%A8%E6%84%8F which-networks-can-report-eet-to-appsflyer=eet%E3%82%92appsflyer%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF h_01JJPVYGWZSFSATZ4TH5VBSVXW=eet%E3%82%92appsflyer%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF 01JAN5JRM56C6S6EP27WFJ2Y4W=%E6%B3%A8%E6%84%8F-1 h_01J00XFV133YYAB7YPQNXM5R37=%E8%AD%A6%E5%91%8A 01JA7WZH46RJBG996NG9EZV7T9=engaged-click-or-engaged-view-attribution-flow 01JA7WZH4BZVGS9Z1NNHQC72N6=parameters-for-reporting-engagement-types-in-attribution-links 01JA7WZH4JDJFCVT25WJ4GNE20=user-engagements-to-report-as-engaged-clicks 01JA7WZH4Q32TEWM5EKME142R7=user-engagements-to-report-as-engaged-views 01JCAT81K2EJNH91YS6NJGMXMB%20data-title%3D=01JCAT81K2EJNH91YS6NJGMXMB-data-title allowed-network-list=01JCAT81K2EJNH91YS6NJGMXMB-data-title h_01JJPVYGWZ4T6TPFRWTR2AB027=%E8%AD%A6%E5%91%8A-1" />
