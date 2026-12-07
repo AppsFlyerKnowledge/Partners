@@ -13,7 +13,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-05-22T15:56:20Z'
-  edited_at: '2026-09-09T13:49:26Z'
+  edited_at: '2026-11-12T11:43:39Z'
   id: 360020713538
   locale: en-us
   section: Ad network integration testing
@@ -21,39 +21,40 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/en-us/articles/360020713538-Turn-on-test-app-integration-for-ad-networks
 ---
-> **At a glance:** Ad networks performing integration testing must turn on app integration (activation).
+> **At a glance:** Ad networks can test their integration with AppsFlyer by using the AppsFlyer test apps or an advertiser's app.
 
-<div id="test-apps-for-ad-networks-ios-and-android" />
+<div id="test-your-integration-ios-and-android" />
 
-## Test apps for ad networks (iOS and Android)
+## Test your integration (iOS and Android)
 
-Ad networks after setting up integration and postbacks must test integration using AppsFlyer test apps. Before testing, the ad network must activate the app integration and enable additional ad network permissions as needed. The activation is performed once per app.
+After you set up your integration and postbacks, test the integration. Choose one of the two options that follow.
+
+<div id="option-1-use-the-appsflyer-test-apps" />
+
+### Option 1: Use the AppsFlyer test apps
+
+Use the AppsFlyer test apps listed in the following table. You don't need an advertiser for this option.
 
 | Test app type | App name or ID |
 | --- | --- |
-| <Anchor target="_blank" href="/partners/docs/getting-started-onboarding-guide-for-ad-networks#part-2-test-using-advertiser-apps">Android</Anchor> | com.appsflyer.adNetworkTest |
+| <Anchor target="_blank" href="/partners/docs/android-integration-testing-for-ad-networks">Android</Anchor> | com.appsflyer.adNetworkTest |
 | <Anchor target="_blank" href="/partners/docs/ios-integration-testing-for-ad-networks">iOS</Anchor> | id1543229303 |
 | <Anchor target="_blank" href="/partners/docs/skan-integration-guide-for-ad-networks">SKAdNetwork</Anchor> | <ul><li>id888707085</li><li>id888707086</li><li>id888707087</li></ul> |
 
-<div id="activation-procedure" />
+Access to the test apps is currently granted manually. To request access, log in to your AppsFlyer account and open a ticket to the Partner Solutions team through the <Anchor target="_blank" href="/marketers/docs/contact-appsflyer-through-the-ai-assistant">AI Assistant</Anchor>.
 
-### Activation procedure
+After you have access, follow the test steps for your platform:
 
-Use the procedure that follows to activate the integration for a given test app. Perform the procedure once per app.
+* <Anchor target="_blank" href="/partners/docs/ios-integration-testing-for-ad-networks">iOS integration testing for ad networks</Anchor>
+* <Anchor target="_blank" href="/partners/docs/android-integration-testing-for-ad-networks">Android integration testing for ad networks</Anchor>
 
-**To activate integration and grant permissions to a test app**:
+<div id="option-2-use-an-advertisers-app" />
 
-1. In AppsFlyer, select a test app from those listed in the previous table.
-2. In AppsFlyer, from the side menu, select **Collaborate** > **Partner Integrations** > **Active Integrations**.
-3. Select your ad network.
-4. **To activate integration with the app**:  
-   1. Go to the **Integration** tab.
-   2. Turn on **Activate Partner**.
-   3. Click **Save integration**.
-5. **To grant permissions**:
-   1. Go to the **Permissions** tab.
-   2. Turn on **Configure integration**.
-   3. Turn on **Configure in-app event postbacks.**
-   4. Click **Save permissions**.
+### Option 2: Use an advertiser's app
 
-<div data-zendesk-anchors="h_01HKA15VM7FM69X0AZ1V2H5XPJ=test-apps-for-ad-networks-ios-and-android h_01HKA15VM7J47374WMRG5132GN=activation-procedure" />
+Use this option if you work with a cooperative advertiser who has an app available for testing. Then follow the test steps for your platform:
+
+* <Anchor target="_blank" href="/partners/docs/ios-integration-testing-for-ad-networks">iOS integration testing for ad networks</Anchor>
+* <Anchor target="_blank" href="/partners/docs/android-integration-testing-for-ad-networks">Android integration testing for ad networks</Anchor>
+
+<div data-zendesk-anchors="h_01HKA15VM7FM69X0AZ1V2H5XPJ=test-your-integration-ios-and-android h_01M74ZAR1H65Y8SJC1E927M3ZZ=option-1-use-the-appsflyer-test-apps h_01M74ZAR1H3S73ZHJBT6DK3810=option-2-use-an-advertisers-app" />
