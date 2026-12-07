@@ -22,6 +22,12 @@ x-zendesk:
 ---
 > **At a glance:** Ad networks performing integration testing must turn on app integration (activation).
 
+<div id="option-2-use-an-advertisers-app" />
+
+<div id="option-1-use-the-appsflyer-test-apps" />
+
+<div id="test-your-integration-ios-and-android" />
+
 ## Test apps for ad networks (iOS and Android)
 
 Ad networks after setting up integration and postbacks must test integration using AppsFlyer test apps. Before testing, the ad network must activate the app integration and enable additional ad network permissions as needed. The activation is performed once per app.

@@ -34,6 +34,10 @@ x-zendesk:
   * TLS版本 TLS 1.2+，详情请见<Anchor target="_blank" href="/marketers/zh/docs/appsflyer-https-ssl-encryption-policy-support#outgoing-messages-appsflyer-as-client">密码列表</Anchor>。
   * 端口 21
 
+<div id="note" />
+
+<div id="partner-details" />
+
 <div id="accessing-integration-management" />
 
 ## 管理对接

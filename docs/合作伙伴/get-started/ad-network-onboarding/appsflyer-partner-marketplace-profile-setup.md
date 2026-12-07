@@ -25,13 +25,19 @@ x-zendesk:
 ---
 > **At a glance**: Create a robust Partner Marketplace profile page with information about your company and its services and solutions.
 
+<div id="compliance-standards" />
+
+<div id="media--links" />
+
+<div id="partner-information" />
+
 ## Overview
 
 AppsFlyer Partner Marketplace is where advertisers can find new ad networks, agencies, and other platforms to work with. Create your profile and provide as much information as possible for them to see in the marketplace and make educated choices.
 
 | Full Partner profile | Partner profile with partial information |
 | --- | --- |
-| [![partner-full-details.png](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png)](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) | [![partial partner profile 3](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png)](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png) |
+| ![partner-full-details.png](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) | ![partial partner profile 3](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png) |
 
 **To add or edit your company details:**
 
@@ -39,6 +45,10 @@ AppsFlyer Partner Marketplace is where advertisers can find new ad networks, age
 2. Select **Partner setup**.
 
 <Image align="center" alt="partner" src="https://files.readme.io/30d89cac0f595b2202f4125b111b501a901f0883a9f241dc3ded73a01ab0ee2d-16157066059153.png" />
+
+<div id="save-your-changes" />
+
+<div id="tip" />
 
 > 📘 **Note**
 >
