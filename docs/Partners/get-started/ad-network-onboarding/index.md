@@ -13,10 +13,10 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/en-us/sections/6551058566033-Ad-network-onboarding
 ---
+- [Implementing and using 2FA login](/docs/implementing-and-using-2fa-login-partners)
 - [Using the Partner Assistant Chatbot](/docs/using-the-partner-assistant-chatbot)
 - [Set up your list of authorized agencies](/docs/set-up-your-list-of-authorized-agencies)
 - [Getting started—onboarding guide for ad networks](/docs/getting-started-onboarding-guide-for-ad-networks)
-- [Implementing and using 2FA login](/docs/implementing-and-using-2fa-login-partners)
 - [User management for ad networks](/docs/user-management-for-ad-networks)
 - [Self-serve integration management for ad networks](/docs/self-serve-integration-management-for-ad-networks)
 - [AppsFlyer Partner Marketplace profile setup](/docs/appsflyer-partner-marketplace-profile-setup)
