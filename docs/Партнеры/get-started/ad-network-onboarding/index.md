@@ -12,10 +12,10 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ru/sections/6551058566033
 ---
+- [Реализация и использование входа с помощью двухфакторной аутентификации](/docs/implementing-and-using-2fa-login-partners)
 - [Использование чатбота «Помощник партнера»](/docs/using-the-partner-assistant-chatbot)
 - [Настройте список авторизованных агентств](/docs/set-up-your-list-of-authorized-agencies)
 - [Начало работы — руководство по ознакомлению для рекламных сетей](/docs/getting-started-onboarding-guide-for-ad-networks)
-- [Реализация и использование входа с помощью двухфакторной аутентификации](/docs/implementing-and-using-2fa-login-partners)
 - [Управление пользователями для рекламных сетей](/docs/user-management-for-ad-networks)
 - [Самостоятельное управление интеграцией для рекламных сетей](/docs/self-serve-integration-management-for-ad-networks)
 - [Настройка профиля на маркетплейсе партнеров AppsFlyer](/docs/appsflyer-partner-marketplace-profile-setup)
