@@ -14,7 +14,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-03-15T10:03:41Z'
-  edited_at: '2026-08-13T00:01:05Z'
+  edited_at: '2026-12-03T12:36:00Z'
   id: 360018512658
   locale: en-us
   section: Ad network onboarding
@@ -39,13 +39,43 @@ x-zendesk:
 ## Accessing Integration management
 
 1. Log into your AppsFlyer partner account.
-2. Click the top-right drop-down menu > **Postback Management**.
+2. Click the top-right drop-down menu > **Integration management**.
+3. The **Partner details** tab opens by default, followed by the **Attribution link**, **Default postback**, **Advanced privacy**, and **SKAN** tabs.
+
+## Partner details
+
+Use the **Partner details** tab to manage the company profile that advertisers see in the <Anchor target="_blank" href="/marketers/id/docs/partner-integrations#discover-partners">Partner Marketplace</Anchor>. Advertisers use the marketplace to discover and evaluate partners. A complete profile is more attractive to advertisers browsing it.
+
+**To configure partner details:**
+
+1. In the **Partner information** section, complete these fields:
+   * **Partner name** (required): Enter your company or partner name. Use up to 100 characters.
+   * **Upload your company logo** as a PNG or JPEG image up to 2 MB and 2048 × 2048 px.
+   * **Short description**: Summarize your company in up to 140 characters. A counter shows how many characters you've used.
+   * **Company description**: Describe your company in up to 1,000 characters. A counter shows how many characters you've used.
+2. In the **Media & links** section, enter the URLs you want advertisers to see:
+   * **Company website**
+   * **LinkedIn URL**
+   * **Video link**
+3. In the **Compliance standards** section, select **CCPA**, **GDPR**, or both.
+4. In the **Contacts** section, turn on the toggle. Then select one method that marketers can use to contact you from the Partner Marketplace:
+
+   * **Sales contact**: Enter your email address (required). When an advertiser clicks **Introduce me** on your listing, AppsFlyer sends an introductory email on your behalf.
+   * **Link to your landing page**: Enter your landing page URL (required). Advertisers see a **Contact Partner** button instead of **Introduce me**.
+
+   > 📘 **Note**
+   >
+   > When a landing page is used, AppsFlyer won't send email introductions, even if a sales contact is provided.
+
+5. Click **Save**. To undo unsaved changes, click **Discard changes**.
+
+For the full field reference, see <Anchor target="_blank" href="/partners/id/docs/appsflyer-partner-marketplace-profile-setup">AppsFlyer Partner Marketplace profile setup</Anchor>.
 
 ## Attribution link
 
 The attribution link is the most important part of your integration. Attribution links are used to notify AppsFlyer about user engagement with an ad. Attribution links are placed behind ads, so that when a user clicks on an ad they are clicking on an attribution link.
 
-Completion of attribution link configuration is mandatory
+Completion of the **Partner details** and **Attribution link** tabs is mandatory.
 
 **To configure attribution link:**
 
@@ -146,4 +176,4 @@ Advanced Privacy and SKAN postbacks can be configured only after the attribution
 
 In the case of any issues, contact us using the <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">partner assistant widget</Anchor>.
 
-<div data-zendesk-anchors="h_01KZTVV00EB224GJD5F7VBP071=prerequisites h_01H9FCSTYR157CCJWTYSNE9JQ0=accessing-integration-management h_01H9FCSTYR6HRSF9F8KCR4B3X7=attribution-link h_01H9FCSTYR4Q1985DTHNE1M1CC=important h_01H9FCSTYR2WX0M0ZW3B22EKBM=default-postback h_01H9FCSTYSEP367WAAKCFHZT58=important-1 h_01H9FCSTYSRKBMYR2BYNQJJKVM=advanced-privacy-and-skan-postbacks h_01H9FCSTYSEJD59AWCFNXDZMYW=important-2" />
+<div data-zendesk-anchors="h_01KZTVV00EB224GJD5F7VBP071=prerequisites h_01H9FCSTYR157CCJWTYSNE9JQ0=accessing-integration-management h_01M8XX31P46JMTSBHJT1XQ05R1=partner-details h_01H9FCSTYR6HRSF9F8KCR4B3X7=attribution-link h_01H9FCSTYR4Q1985DTHNE1M1CC=important h_01H9FCSTYR2WX0M0ZW3B22EKBM=default-postback h_01H9FCSTYSEP367WAAKCFHZT58=important-1 h_01H9FCSTYSRKBMYR2BYNQJJKVM=advanced-privacy-and-skan-postbacks h_01H9FCSTYSEJD59AWCFNXDZMYW=important-2" />
