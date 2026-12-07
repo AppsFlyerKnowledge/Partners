@@ -146,12 +146,12 @@ x-zendesk:
 
 | SRN | 需要广告主完成SRN的初始设置 | 说明 |
 | --- | --- | --- |
-| Apple Search Ads | 是 | 更多关于Apple Search Ads广告活动配置的详情，请点击<Anchor target="_blank" href="/marketers/zh/docs/apple-ads-integration-setup#如何配置代理商和营销合作伙伴">这里</Anchor>。 |
+| Apple Search Ads | 是 | 更多关于Apple Search Ads广告活动配置的详情，请点击<Anchor target="_blank" href="/marketers/zh/docs/apple-ads-integration-setup#配置代理和营销合作伙伴">这里</Anchor>。 |
 | Google Ads | 是 | 详情请见<Anchor target="_blank" href="/marketers/zh/docs/google-ads-adwords-integration-setup-for-agencies">Google Ads广告的代理配置指南</Anchor>。 |
 | Google Marketing Platform（GMP） | 否 | GMP有两个不同的API。请详细了解<Anchor target="_blank" href="/marketers/zh/docs/google-marketing-platform-display-video-360-dv360-integration#comparing-the-legacy-and-new-integrations">这两个API之间的差异</Anchor>，并选择更适合您的那个API。 |
 | Meta ads  <br />和  <br />X Ads | 是 | **请注意：** 这部分内容仅针对Meta ads。如需了解Facebook Social（帖子）的归因，请参考[自有媒体说明](/docs/about-agency-accounts#owned-media%E2%80%94onelink-and-custom-links)。<br /><br />**所有Meta ads和X Ads的广告系列都必须以代理帐户的名称开头，后接" \_ " 。** 这里的名称指在AppsFlyer后台设定的账户名称。<br />未按上述要求命名的广告系列只对广告主可见，代理不可见。<br /><br />**请注意：**<ul><li>代理名称要注意区分大小写。</li><li>详情请见<Anchor target="_blank" href="/marketers/zh/docs/meta-ads-faq#attributing-agencies-with-facebook">Meta ads</Anchor>和<Anchor target="_blank" href="/marketers/zh/docs/x-ads-formerly-twitter-ads-faq-and-discrepancies#any-special-instructions-for-agencies">X Ads</Anchor>的代理设置指南。</li><li>如果您对此有任何疑问，请发送邮件至[agency@appsflyer.com](mailto:agency@appsflyer.com)。</li></ul>**示例**<br />代理agencyx在Meta ads上投放了一个名为agencyx\_brilliantcampaign的广告系列，agencyx就可以在面板上看到这个广告系列的相关数据。<br /><br />代理agencyz在X Ads上投放了一个名为AgencyZ\_whathaveidonewrong的广告系列，但未看到任何效果数据。这是因为该广告系列中的代理名称与后台设定的代理名称不一致（广告系列中的A和Z是大写，而后台设定的代理名称为小写）。 |
 | Snapchat | 否 | 详情请见<Anchor target="_blank" href="/marketers/zh/docs/snapchat-advanced-srn-integration-setup">Snapchat广告的代理配置指南</Anchor>。 |
-| TikTok for Business | 是 | 如需进一步了解代理的TikTok for Business投放配置方式，请参考<Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#代理的tiktok-for-business对接设置">此文档</Anchor>。 |
+| TikTok for Business | 是 | 如需进一步了解代理的TikTok for Business投放配置方式，请参考<Anchor target="_blank" href="/marketers/zh/docs/tiktok-for-business-advanced-srn-integration-setup#setting-up-tiktok-for-business-for-agencies">此文档</Anchor>。 |
 | Yahoo（Oath:Ad Platforms / Yahoo Gemini) | 是 | 详情请见<Anchor target="_blank" href="/marketers/zh/docs/yahoo-integration-setup#agency-configuration">Yahoo广告的代理配置指南</Anchor>。 |
 
 <div id="non-srns" />
