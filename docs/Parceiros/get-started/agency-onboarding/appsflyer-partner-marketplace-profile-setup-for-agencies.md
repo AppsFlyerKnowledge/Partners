@@ -30,7 +30,7 @@ O AppsFlyer Partner Marketplace é onde os anunciantes podem encontrar novas ad 
 
 | Perfil completo do parceiro | Perfil do parceiro com informações parciais |
 | --- | --- |
-| [![A descrição completa é exibida na sua página do Partner Marketplace.](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png)](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) | [![perfil parcial do Parceiro 3](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png)](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png) |
+| ![A descrição completa é exibida na sua página do Partner Marketplace.](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) | ![perfil parcial do Parceiro 3](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png) |
 
 **Nesta seção, adicione e edite informações sobre sua empresa.**
 

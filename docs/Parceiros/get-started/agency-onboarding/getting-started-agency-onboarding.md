@@ -19,14 +19,14 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2019-09-02T12:50:49Z'
-  edited_at: '2026-08-19T00:38:44Z'
+  edited_at: '2026-11-26T01:27:16Z'
   id: 360002381617
   locale: pt
   section: Agency onboarding
   section_id: 6551110223889
   url: https://support.appsflyer.com/hc/pt/articles/360002381617
 ---
-> **Visão geral:** configure uma conta de agência e comece a mensurar as campanhas dos seus clientes.
+> **Resumo:** Configure uma conta de agência para começar a mensurar as campanhas dos seus clientes.
 
 <Embed title="Primeiros passos—integração de agências" typeOfEmbed="iframe" url="https://fast.wistia.com/embed/medias/54qzpj1lm7/swatch" providerUrl="https://fast.wistia.com" />
 
@@ -112,13 +112,13 @@ Quando você obtém permissão um de um profissional de marketing:
 * Você pode criar links de atribuição para usar em suas campanhas.
 * Você pode configurar integrações de custo com parceiros (que permitem isso).
 * Você pode ver os dados do aplicativo.
-* Você pode conceder permissão para que as ad networks e seus membros de equipe visualizem informações básicas sobre o aplicativo.  
+* Você pode conceder permissão para que as ad networks e seus membros de equipe visualizem informações básicas sobre o aplicativo.
 
   <div id="note" />
 
   > 📘 **Observação**
   >
-  > A agência obtém controle sobre o botão de alternância principal das permissões da ad network e sobre as permissões individuais aninhadas nele. Tanto a agência quanto o anunciante podem alterar essas configurações, e a alteração mais recente feita por qualquer uma das partes determina o estado atual.
+  > Você, como agência, controla apenas o botão principal de **ad network permissions**. Você e o anunciante compartilham esse botão, e ambos podem alterá-lo. Esse botão permite que a ad network veja o aplicativo e consulte o próprio tráfego no dashboard dela. Somente o anunciante gerencia as permissões individuais abaixo desse botão. Essas permissões ficam ocultas para as agências e permanecem desativadas até que o anunciante as ative.
 
 
 As permissões adicionais incluem acesso ao relatório de Cohort, dashboard do Protect360 e dados orgânicos agregados. Veja uma <Anchor target="_blank" href="/marketers/pt/docs/set-up-an-integrated-partner#permissões-da-agência">descrição das diferentes permissões da ad network</Anchor>.

@@ -13,10 +13,10 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/pt/sections/6551058566033-Integra%C3%A7%C3%A3o-da-ad-network
 ---
+- [Como implementar a autenticação de dois fatores](/docs/implementing-and-using-2fa-login-partners)
 - [Usando o chatbot de assistência para parceiros](/docs/using-the-partner-assistant-chatbot)
 - [Configure sua lista de agências autorizadas](/docs/set-up-your-list-of-authorized-agencies)
 - [Primeiros passos - guia de integração para redes de publicidade](/docs/getting-started-onboarding-guide-for-ad-networks)
-- [Como implementar a autenticação de dois fatores](/docs/implementing-and-using-2fa-login-partners)
 - [Gerenciamento de usuários para ad networks](/docs/user-management-for-ad-networks)
 - [Gerenciamento de integração de autoatendimento para ad networks](/docs/self-serve-integration-management-for-ad-networks)
 - [Configuração do perfil do Appsflyer Partner Marketplace](/docs/appsflyer-partner-marketplace-profile-setup)
