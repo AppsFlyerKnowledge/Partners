@@ -30,7 +30,7 @@ x-zendesk:
 
 | Полный профиль партнера | Профиль партнера с частичной информацией |
 | --- | --- |
-| [![Полное описание отображается на вашей странице на маркетплейсе партнеров.](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png)](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) | [![partial partner profile 3](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png)](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png) |
+| ![Полное описание отображается на вашей странице на маркетплейсе партнеров.](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) | ![partial partner profile 3](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png) |
 
 **В этом разделе добавляйте и редактируйте информацию о своей компании.**
 

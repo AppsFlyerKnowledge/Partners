@@ -37,6 +37,10 @@ x-zendesk:
   * Порты:  80, 443
 * ![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png) Только пользователи с правами администратора могут получить доступ к этому разделу и управлять им.
 
+<div id="note" />
+
+<div id="partner-details" />
+
 <div id="accessing-integration-management" />
 
 ## Доступ к управлению интеграцией
