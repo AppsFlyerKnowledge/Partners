@@ -12,10 +12,10 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ko/sections/6551058566033
 ---
+- [Implementing and using 2FA login](/docs/implementing-and-using-2fa-login-partners)
 - [Using the Partner Assistant Chatbot](/docs/using-the-partner-assistant-chatbot)
 - [Set up your list of authorized agencies](/docs/set-up-your-list-of-authorized-agencies)
 - [시작하기—광고 네트워크를 위한 온보딩 가이드](/docs/getting-started-onboarding-guide-for-ad-networks)
-- [Implementing and using 2FA login](/docs/implementing-and-using-2fa-login-partners)
 - [애드 네트워크의 사용자 관리](/docs/user-management-for-ad-networks)
 - [광고 네트워크에 대한 셀프서비스 연동 관리](/docs/self-serve-integration-management-for-ad-networks)
 - [앱스플라이어 파트너 마켓플레이스 프로필 설정](/docs/appsflyer-partner-marketplace-profile-setup)
