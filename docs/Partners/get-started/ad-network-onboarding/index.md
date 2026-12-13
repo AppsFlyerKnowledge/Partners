@@ -13,10 +13,10 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/es/sections/6551058566033-Onboarding-a-la-red-de-publicidad
 ---
+- [Implementando y usando el inicio de sesión 2FA](/docs/implementing-and-using-2fa-login-partners)
 - [Uso del chatbot Partner Assistant](/docs/using-the-partner-assistant-chatbot)
 - [Configura tu lista de agencias autorizadas](/docs/set-up-your-list-of-authorized-agencies)
 - [Primeros pasos: guía de incorporación para redes publicitarias](/docs/getting-started-onboarding-guide-for-ad-networks)
-- [Implementando y usando el inicio de sesión 2FA](/docs/implementing-and-using-2fa-login-partners)
 - [Administración de usuarios para redes de publicidad](/docs/user-management-for-ad-networks)
 - [Gestión de la integración de autoservicio para redes de publicidad](/docs/self-serve-integration-management-for-ad-networks)
 - [Configuración de perfil del Partner Marketplace de AppsFlyer](/docs/appsflyer-partner-marketplace-profile-setup)

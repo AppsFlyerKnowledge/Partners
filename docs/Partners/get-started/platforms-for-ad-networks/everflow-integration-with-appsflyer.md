@@ -135,9 +135,9 @@ Para obtener más información sobre Dynamic Event Mapping para eventos in-app, 
 3. Añade estos eventos al enlace de atribución de AppsFlyer.  
    Debes tener un ID de evento por cada valor de "&goalid\_x".  
    Sustituye la «x» por un número goalid distinto. Para este ejemplo, hemos usado &goalid\_1=275 y &goalid\_2=276
-4. Añádelos al enlace de atribución de AppsFlyer en la página **General** después de editar la oferta. [![](https://files.readme.io/2c8e34fb91800fefac0da3c9285579833cdb17366234529001683ae008fba851-360002535645.png)](https://files.readme.io/2c8e34fb91800fefac0da3c9285579833cdb17366234529001683ae008fba851-360002535645.png)
+4. Añádelos al enlace de atribución de AppsFlyer en la página **General** después de editar la oferta. ![](https://files.readme.io/2c8e34fb91800fefac0da3c9285579833cdb17366234529001683ae008fba851-360002535645.png)
 5. Añade &goalid\_1=275&goalid\_2=276 al enlace de atribución de AppsFlyer y haz clic en Guardar.  
-   Cuando termines, debería tener este aspecto (puede que tus ID de evento sean distintos): [![](https://files.readme.io/9c62bc03423febe5e990bb230c5a5c3023dba723b7c8877ead5d3328a24ee3bb-360002539489.png)](https://files.readme.io/9c62bc03423febe5e990bb230c5a5c3023dba723b7c8877ead5d3328a24ee3bb-360002539489.png)
+   Cuando termines, debería tener este aspecto (puede que tus ID de evento sean distintos): ![](https://files.readme.io/9c62bc03423febe5e990bb230c5a5c3023dba723b7c8877ead5d3328a24ee3bb-360002539489.png)
 6. Pide al anunciante que asigne esos eventos en AppsFlyer. Para obtener más información sobre el mapeo dinámico de eventos para eventos in-app.
 7. Obtén el postback del evento de Everflow y envíalo a AppsFlyer; asegúrate de asignar las macros goalid correctas a los eventos correspondientes en el lado del anunciante.
 

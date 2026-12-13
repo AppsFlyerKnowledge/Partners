@@ -19,14 +19,14 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2019-09-02T12:50:49Z'
-  edited_at: '2026-08-18T00:39:05Z'
+  edited_at: '2026-11-26T01:27:03Z'
   id: 360002381617
   locale: es
   section: Agency onboarding
   section_id: 6551110223889
   url: https://support.appsflyer.com/hc/es/articles/360002381617
 ---
-> **De un vistazo:** Comienza a medir las campañas de tus clientes configurando una cuenta de agencia.
+> **Resumen:** Empieza a medir las campañas de tus clientes configurando una cuenta de agencia.
 
 <Embed title="Introducción: onboarding de agencias" typeOfEmbed="iframe" url="https://fast.wistia.com/embed/iframe/54qzpj1lm7" providerUrl="https://fast.wistia.com" />
 
@@ -114,14 +114,13 @@ Cuando obtienes permiso de un marketer:
 * Puedes crear enlaces de atribución para usarlos en tus campañas.
 * Puedes configurar integraciones de costos con los partners (que lo permitan).
 * Puedes ver los datos de la aplicación.
-* Puedes conceder permiso a las redes de publicidad y a los miembros de sus equipos para ver información básica sobre la aplicación.  
-    
+* Puedes conceder permiso a las redes de publicidad y a los miembros de sus equipos para ver información básica sobre la aplicación.
 
   <div id="note" />
 
   > 📘 **Nota**
   >
-  > La agencia obtiene el control del interruptor principal de permisos de ad network y de los permisos individuales anidados en él. Tanto la agencia como el anunciante pueden cambiar estos ajustes, y el cambio más reciente de cualquiera de las dos partes determina el estado actual.
+  > Como agencia, solo puedes controlar el interruptor principal de **permisos de ad network**. Tú y el anunciante compartís este interruptor, y ambos podéis cambiarlo. Permite que la ad network vea la aplicación y consulte su propio tráfico en su dashboard. Los permisos individuales que aparecen debajo solo los gestiona el anunciante. Las agencias no pueden verlos y permanecen desactivados a menos que el anunciante los active.
 
 
 Los permisos adicionales incluyen acceso al reporte de cohortes, al panel de control de Protect360 y a datos orgánicos agregados. Consulta una <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permisos-de-la-agencia">descripción de los distintos permisos de la red publicitaria</Anchor>.

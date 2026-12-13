@@ -13,46 +13,47 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-05-22T15:56:20Z'
-  edited_at: '2026-09-11T00:36:50Z'
+  edited_at: '2026-11-13T01:46:44Z'
   id: 360020713538
   locale: es
   section: Ad network integration testing
   section_id: 6551070667537
   url: https://support.appsflyer.com/hc/es/articles/360020713538
 ---
-> **At a glance:** Las ad network que realizan pruebas de integración deben activar la integración de la aplicación (activación).
+> **At a glance:** Las ad network pueden probar su integración con AppsFlyer usando las aplicaciones de prueba de AppsFlyer o la aplicación de un anunciante.
 
-<div id="test-apps-for-ad-networks-ios-and-android" />
+<div id="test-your-integration-ios-and-android" />
 
-## Aplicaciones de prueba para ad networks (iOS y Android)
+## Prueba tu integración (iOS y Android)
 
-Las ad networks, después de configurar la integración y los postbacks, deben probar la integración con las aplicaciones de prueba de AppsFlyer. Antes de realizar las pruebas, la ad network debe activar la integración de la app y habilitar permisos adicionales de la ad network según sea necesario. La activación se realiza una vez por aplicación.
+Después de configurar la integración y los postbacks, prueba la integración. Elige una de las dos opciones siguientes.
+
+<div id="option-1-use-the-appsflyer-test-apps" />
+
+### Opción 1: Usa las aplicaciones de prueba de AppsFlyer
+
+Usa las aplicaciones de prueba de AppsFlyer que figuran en la siguiente tabla. Para esta opción no necesitas un anunciante.
 
 | Tipo de aplicación de prueba | Nombre o ID de la aplicación |
 | --- | --- |
-| <Anchor target="_blank" href="/partners/es/docs/getting-started-onboarding-guide-for-ad-networks#parte-2-prueba-usando-aplicaciones-de-anunciantes">Android</Anchor> | com.appsflyer.adNetworkTest |
+| <Anchor target="_blank" href="/partners/es/docs/android-integration-testing-for-ad-networks">Android</Anchor> | com.appsflyer.adNetworkTest |
 | <Anchor target="_blank" href="/partners/es/docs/ios-integration-testing-for-ad-networks">apps de iOS,</Anchor> | id1543229303 |
 | <Anchor target="_blank" href="/partners/es/docs/skan-integration-guide-for-ad-networks">SKAdNetwork</Anchor> | <ul><li>id888707085</li><li>id888707086</li><li>id888707087</li></ul> |
 
-<div id="activation-procedure" />
+Actualmente, el acceso a las aplicaciones de prueba se concede de forma manual. Para solicitar acceso, inicia sesión en tu cuenta de AppsFlyer y abre un ticket para el equipo de Soluciones para Partners a través del <Anchor target="_blank" href="/marketers/es/docs/contact-appsflyer-through-the-ai-assistant">Asistente de IA</Anchor>.
 
-### Procedimiento de activación
+Una vez que tengas acceso, sigue los pasos de prueba correspondientes a tu plataforma:
 
-Utiliza el siguiente procedimiento para activar la integración de una app de prueba específica. Realiza el procedimiento una vez por aplicación.
+* <Anchor target="_blank" href="/partners/es/docs/ios-integration-testing-for-ad-networks">iOS: pruebas de integración para ad network</Anchor>
+* <Anchor target="_blank" href="/partners/es/docs/android-integration-testing-for-ad-networks">Pruebas de integración para ad network en Android</Anchor>
 
-**Para activar la integración y conceder permisos a una aplicación de prueba**:
+<div id="option-2-use-an-advertisers-app" />
 
-1. En AppsFlyer, selecciona una aplicación de prueba de las que aparecen en la tabla anterior.
-2. En AppsFlyer, en el menú lateral, selecciona **Collaborate** > **Partner Integrations** > **Active Integrations**.
-3. Selecciona tu ad network.
-4. **Para activar la integración con la aplicación**:  
-   1. Ve a la pestaña **Integración**.
-   2. Activa **Activar partner.**
-   3. Haz clic en **Guardar integración**.
-5. **Para conceder permisos**:
-   1. Ve a la pestaña **Permissions** (Permisos).
-   2. Activa **Configurar integración**.
-   3. Activa **Configurar postbacks de eventos in-app.** Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
-   4. Haz clic en **Guardar permisos**.
+### Opción 2: Usa la aplicación de un anunciante
 
-<div data-zendesk-anchors="test-apps-for-ad-networks-ios-and-android=aplicaciones-de-prueba-para-ad-networks-ios-y-android h_01HKA15VM7FM69X0AZ1V2H5XPJ=aplicaciones-de-prueba-para-ad-networks-ios-y-android activation-procedure=procedimiento-de-activaci%C3%B3n h_01HKA15VM7J47374WMRG5132GN=procedimiento-de-activaci%C3%B3n" />
+Usa esta opción si trabajas con un anunciante dispuesto a colaborar que tenga una aplicación disponible para hacer pruebas. Después, sigue los pasos de prueba correspondientes a tu plataforma:
+
+* <Anchor target="_blank" href="/partners/es/docs/ios-integration-testing-for-ad-networks">iOS: pruebas de integración para ad network</Anchor>
+* <Anchor target="_blank" href="/partners/es/docs/android-integration-testing-for-ad-networks">Pruebas de integración para ad network en Android</Anchor>
+
+<div data-zendesk-anchors="test-your-integration-ios-and-android=prueba-tu-integraci%C3%B3n-ios-y-android h_01HKA15VM7FM69X0AZ1V2H5XPJ=prueba-tu-integraci%C3%B3n-ios-y-android h_01M74ZAR1H65Y8SJC1E927M3ZZ=opci%C3%B3n-1-usa-las-aplicaciones-de-prueba-de-appsflyer h_01M74ZAR1H3S73ZHJBT6DK3810=opci%C3%B3n-2-usa-la-aplicaci%C3%B3n-de-un-anunciante" />
