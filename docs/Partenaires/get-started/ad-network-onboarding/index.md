@@ -13,10 +13,10 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/fr/sections/6551058566033-Pour-accompagner-les-r%C3%A9seaux-publicitaires
 ---
+- [Implementing and using 2FA login](/docs/implementing-and-using-2fa-login-partners)
 - [Using the Partner Assistant Chatbot](/docs/using-the-partner-assistant-chatbot)
 - [Set up your list of authorized agencies](/docs/set-up-your-list-of-authorized-agencies)
 - [Mise en route - Guide d’intégration pour les réseaux publicitaires](/docs/getting-started-onboarding-guide-for-ad-networks)
-- [Implementing and using 2FA login](/docs/implementing-and-using-2fa-login-partners)
 - [Gestion des utilisateurs pour les réseaux publicitaires](/docs/user-management-for-ad-networks)
 - [Gestion de l’intégration en libre-service pour les réseaux publicitaires](/docs/self-serve-integration-management-for-ad-networks)
 - [Configuration du profil du Marketplace des partenaires AppsFlyer](/docs/appsflyer-partner-marketplace-profile-setup)
