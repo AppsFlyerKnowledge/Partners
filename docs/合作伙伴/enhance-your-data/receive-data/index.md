@@ -16,5 +16,5 @@ x-zendesk:
 - [广告平台可用的回传宏](/docs/postback-macros-for-ad-networks)
 - [Postback retries](/docs/postback-retries)
 - [Postback macros for analytics partners](/docs/postback-macros-for-analytics-partners)
-- [广告平台的回传问题排查指南](/docs/postback-troubleshooting-for-ad-networks)
+- [Postback troubleshooting for ad networks](/docs/postback-troubleshooting-for-ad-networks)
 - [UA渠道的ROI360使用说明](/docs/roi360-for-ua-partners)

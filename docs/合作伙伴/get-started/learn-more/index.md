@@ -12,7 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/zh-cn/sections/6551121200017
 ---
-- [对接渠道：](/docs/integrated-partners-faq)
+- [Integrated partners—FAQ](/docs/integrated-partners-faq)
 - [Protect360—FAQ for partners](/docs/protect360-faq-for-partners)
 - [Audiences—Connections FAQ for ad networks](/docs/audiences-connections-faq-for-ad-networks)
 - [Agency account vs. ad network](/docs/agency-account-vs-ad-network)
