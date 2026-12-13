@@ -19,7 +19,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2019-09-02T12:50:49Z'
-  edited_at: '2026-08-12T11:37:20Z'
+  edited_at: '2026-11-25T09:27:44Z'
   id: 360002381617
   locale: en-us
   section: Agency onboarding
@@ -27,7 +27,7 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/en-us/articles/360002381617-Getting-started-agency-onboarding
 ---
-> **At a glance:** Start measuring the campaigns of your clients by setting up an Agency account.
+> **At a glance:** Start measuring your clients' campaigns by setting up an Agency account.
 
 <Embed title="Getting started—agency onboarding" typeOfEmbed="iframe" url="https://fast.wistia.com/embed/iframe/54qzpj1lm7" providerUrl="https://fast.wistia.com" />
 
@@ -105,7 +105,7 @@ When you get permission from a marketer:
 
   > 📘 **Note**
   >
-  > The agency gains control over the main toggle for ad network permissions and the individual permissions nested under it. Both the agency and the advertiser can change these settings, and the most recent change by either party determines the current state.
+  > As an agency, you control only the main **Ad network permissions** toggle. You and the advertiser share this toggle, and both of you can change it. It lets the ad network see the app and view its own traffic in its dashboard. The individual permissions under it are managed by the advertiser only. They’re hidden from agencies and stay off unless the advertiser turns them on.
 
 
 Additional permissions include access to the Cohort report, the Protect360 dashboard, and aggregate organic data. See a <Anchor target="_blank" href="/marketers/id/docs/set-up-an-integrated-partner#hak-akses-agensi">description of the different ad network permissions</Anchor>.

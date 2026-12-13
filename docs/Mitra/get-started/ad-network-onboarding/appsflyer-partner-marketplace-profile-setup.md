@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2022-04-25T14:41:12Z'
-  edited_at: '2024-01-09T13:05:11Z'
+  edited_at: '2026-12-03T12:34:24Z'
   id: 5688918701073
   locale: en-us
   section: Ad network onboarding
@@ -24,98 +24,63 @@ x-zendesk:
   url: >-
     https://support.appsflyer.com/hc/en-us/articles/5688918701073-AppsFlyer-Partner-Marketplace-profile-setup
 ---
-> **At a glance**: Create a robust Partner Marketplace profile page with information about your company and its services and solutions.
+> **At a glance**: Add your company details to your Partner Marketplace profile from the Partner details tab in Integration management.
 
 ## Overview
 
-AppsFlyer Partner Marketplace is where advertisers can find new ad networks, agencies, and other platforms to work with. Create your profile and provide as much information as possible for them to see in the marketplace and make educated choices.
+AppsFlyer Partner Marketplace is where advertisers can find new ad networks, agencies, and other platforms to work with. Use the **Partner details** tab to manage the profile information that advertisers see about your company in the <Anchor target="_blank" href="/marketers/id/docs/partner-integrations#discover-partners">Partner Marketplace</Anchor>. This includes your logo, description, links, compliance standards, and how marketers can contact you.
 
-| Full Partner profile | Partner profile with partial information |
-| --- | --- |
-| [![partner-full-details.png](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png)](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) | [![partial partner profile 3](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png)](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png) |
+Complete as many fields as possible. A complete profile is more attractive to advertisers browsing the marketplace.
 
-**To add or edit your company details:**
+**To add or edit your partner details:**
 
-1. In AppsFlyer, click the top-right drop-down menu
-2. Select **Partner setup**.
+1. In AppsFlyer, click the top-right drop-down menu > **Integration management**.
+2. In the **Partner details** tab, which opens by default, complete the sections described below.
+3. Click **Save**.
 
-<Image align="center" alt="partner" src="https://files.readme.io/30d89cac0f595b2202f4125b111b501a901f0883a9f241dc3ded73a01ab0ee2d-16157066059153.png" />
+## Partner information
 
-> 📘 **Note**
->
-> You can see a preview of your currently saved draft:
->
-> * From the bottom-right, click **Preview draft**.
+Enter the core details of your company profile:
 
-## General
+* **Partner name** (required): Enter your company or partner name. Use up to 100 characters.
+* **Upload your company logo** as a PNG or JPEG image up to 2 MB and 2048 × 2048 px.
+* **Short description**: Summarize your company in up to 140 characters. A counter shows how many characters you've used.
+* **Company description**: Describe your company in up to 1,000 characters. A counter shows how many characters you've used.
 
-The information in this section is dynamic and is based on your existing AppsFlyer configuration and activity:
+## Media & links
 
-* Partner type
-* Integration capabilities
-* Geography of your traffic
-* Industry categories and subcategories
+Add links so advertisers can learn more about your company:
 
-## Profile
+* **Company website**
+* **LinkedIn URL**
+* **Video link**
 
-Add or edit your company details (e.g., company logo (mandatory), description (mandatory), website, support languages, etc.)
+## Compliance standards
 
-We recommend filling in all the details to provide as much information as possible and make your page in the Partner Marketplace more attractive to potential customers.
-
-## Your offering
-
-Add details about the services you provide. We recommend adding as much information as possible for better discoverability in the Partner Marketplace.
-
-### Overview
-
-* **Type of services you offer:** Select from the list up to 3 types of <Anchor target="_blank" href="/marketers/id/docs/partner-integrations#supported-capabilities">supported capabilities</Anchor>.
-* **Search tags:** Add up to 5 keywords or phrases for advertisers to find you when searching by feature. Press Enter after each keyword or phrase.
-* **Offering highlights:** List the highlights of your offering as bullet points.
-* **Offering description:** Provide an extensive description of your offering.
-
-<Image align="center" alt="partner offering.png" src="https://files.readme.io/67444ccc29c930e8e4322fb999288e459b93c6189bfae9d11821f7cebdc9bb65-21120457390993.png" />
-
-### Characteristics
-
-Provide information about your services. Select all possible options that apply—they are used as filters when advertisers are searching the marketplace.
-
-* **Pricing models:** Provide details about your pricing requirements.
-* **Supported ad types:** Select all the ad types you support.
-* **Traffic types:** Select if your traffic is Non-incentivized, incentivized, or Preload.
-* **Service types:** Select if your service is Managed or Self-served.
-* **Supported platforms:** Select all the platforms you support.
-* **Compliance standards:** Select the relevant compliance standards to which you adhere.
-
-<Image align="center" alt="" src="https://files.readme.io/f1b09efb8d30971a57eccbd22bec78ead2021ee230fa34f19c643d29247dc01f-21120473538321.png" />
-
-### Sales
-
-Enter the sales details about the offer:
-
-* Link to the terms of service
-* Minimum budget required for the service
-
-### Marketing collateral
-
-Add any additional marketing information about the offer:
-
-* Images
-* Marketing kit
-* Customer success stories
-* Video
+Select **CCPA**, **GDPR**, or both, to show the compliance standards that your company adheres to.
 
 ## Contacts
 
-Select either of the following ways advertisers can <Anchor target="_blank" href="/marketers/id/docs/partner-integrations#contact-details">contact you</Anchor> via the Partner Marketplace:
+Turn on the **Contacts** toggle to choose how marketers can contact you from the Partner Marketplace. Then select one of the following methods:
 
-* **Sales contact:** Enter the contact details (email required) for the introductory email AppsFlyer sends on behalf of the advertiser. This email is sent when the advertiser clicks **Introduce me** on your marketplace details page.   
-  **Note:** When no contact details are provided, the **Introduce me** button in the marketplace is grayed out.
-* **Link to your landing page:** You can choose to send users directly to a landing page. When selecting this option, advertisers will see the **Contact Partner** button instead of the **Introduce me** button, and clicking it leads to your URL.  
-  **Tip:** Add a UTM parameter to your link for your own tracking purposes.
+* **Sales contact**: Enter your email address (required). When an advertiser clicks **Introduce me** on your marketplace listing, AppsFlyer sends an introductory email on your behalf.
+* **Link to your landing page**: Enter your landing page URL (required). Advertisers see a **Contact Partner** button instead of **Introduce me**, and clicking it leads to your URL.
 
-## Offices
+> 📘 **Note**
+>
+> When a landing page is used, AppsFlyer won't send email introductions, even if a sales contact is provided.
 
-A list of your company offices.  
-**Note:** This information is not displayed in the Partner Marketplace.
+> 👍 **Tip**
+>
+> Add a UTM parameter to your landing page link for your own tracking purposes.
 
-<div data-zendesk-anchors="overview::987e0cc4=overview h_01HJ5S1AYH8F3M8XQG57YKQYNE=overview h_01HJ5RVB4AA65W8XHW6HS1FTQ4=note h_01HJ5RA05DJYW8BEMA9WGX63MH=general additional=profile h_01HJ5RA05DDHPRWT9BXB0WSEC1=profile h_01HJ5RA05D07MSH7RTCGEDPKCK=your-offering overview=overview-1 h_01HJ5RA05DSR29XHT9JVCM5EST=overview-1 h_01HJ5RA05D16NSC7RPVKV505CY=characteristics h_01HJ5RA05EM56DHM2TZ4V6XJJT=sales h_01HJ5RA05E0FRHZSFY9QJ9DG19=marketing-collateral h_01HJ5RA05DFHP3N6VKR4QX7EPH=contacts h_01HJ5RA05DXGVHVCDXHZ0FKY6Y=offices" />
+## Save your changes
+
+The **Save** and **Discard changes** buttons appear at the bottom right of the page. Both stay disabled until you edit a field.
+
+* **Save**: Commits your updates to your partner details.
+* **Discard changes**: Resets the form to its last saved values.
+
+The **Attribution link**, **Default postback**, **Advanced privacy**, and **SKAN** tabs in Integration management cover configuration outside of your public marketplace profile. For setup steps, see <Anchor target="_blank" href="/partners/id/docs/self-serve-integration-management-for-ad-networks">Self-serve integration management for ad networks</Anchor>.
+
+<div data-zendesk-anchors="overview::987e0cc4=overview h_01HJ5S1AYH8F3M8XQG57YKQYNE=overview h_01M8XX5CVY302QBQYPZWQSC649=partner-information media-and-links=media--links h_01M8XX5CVY73GWBGYFDYPVVWW2=media--links h_01M8XX5CVYVNWJ3DMREQ4Y0KQT=compliance-standards h_01HJ5RA05DFHP3N6VKR4QX7EPH=contacts h_01M8XX5CVYMK7QSFPR5N8W568R=save-your-changes" />
