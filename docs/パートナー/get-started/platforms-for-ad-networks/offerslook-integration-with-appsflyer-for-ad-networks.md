@@ -1,5 +1,5 @@
 ---
-title: Offerslook integration with AppsFlyer for ad networks
+title: アドネットワーク向け ｜ OfferslookとAppsFlyerの連携
 metadata:
   keywords:
     - Offerslook
@@ -17,42 +17,44 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-05-31T08:47:36Z'
-  edited_at: '2026-10-01T00:41:28Z'
+  edited_at: '2026-11-12T12:08:14Z'
   id: 209074606
   locale: ja
   section: Platforms for ad networks
   section_id: 6551055575185
   url: https://support.appsflyer.com/hc/ja/articles/209074606
 ---
-> **At a glance:** Learn how ad networks that use Offerslook can integrate with AppsFlyer and receive install attribution data.
+> **概要：** Offerslookを利用するアドネットワークが、AppsFlyerと連携してインストールのアトリビューションデータを受信する方法を紹介します。
 
-To initiate integration, send to AppsFlyer:
+連携を開始するには、以下をAppsFlyerに送付してください。
 
-1. Your Attribution Link
+1. アトリビューションリンク
 
    ```http
    https://networkname.offerstrack.net/index.php?offer_id={offer_id}&aff_id={aff_id}
    ```
-2. Your Postback (for installs)  
+2. インストール用ポストバック  
 
    ```http
    https://networkname.offerstrack.net/advBack.php?click_id={click_id}&adv_id={adv_id}
    ```
 
-## Creating your Attribution Link
+<div id="creating-your-attribution-link" />
 
-The attribution link consists of the below AppsFlyer base attribution link and additional macros added by the ad-network.
+## アトリビューションリンクの作成
 
-See below AppsFlyer’s base attribution link with a detailed explanation per macro:
+アトリビューションリンクは、以下のAppsFlyerの基本リンクに、アドネットワークが追加するマクロを組み合わせて作成します。
 
-| AppsFlyer Base URL | Description | Offerslook |
+AppsFlyerの基本のアトリビューションリンクと、各マクロの詳細を以下に示します。
+
+| AppsFlyerのベースURL | 説明 | Offerslook |
 | --- | --- | --- |
-| http://app.appsflyer.com | AppsFlyer end point |  |
-| app\_id | Application unique ID – dynamic value changed per app promoted |  |
-| pid= | Media source name concatenated with \_int to identify integrated networks |  |
-| c= | Campaign name | `{offer_id}` |
+| http://app.appsflyer.com | AppsFlyerのエンドポイント |  |
+| app\_id | アプリ固有のID。プロモーションするアプリごとに値が異なります。 |  |
+| pid= | メディアソース名に\_intを付けます。これは、連携済みのネットワークを識別するために使用されます。 |  |
+| c= | キャンペーン名 | `{offer_id}` |
 
-See below for an example of an attribution Link once you have added additional Offerslook macros:
+Offerslookの追加マクロを設定したアトリビューションリンクの完成例を以下に示します。
 
 ```http
   https://app.appsflyer.com/com.
@@ -66,75 +68,79 @@ See below for an example of an attribution Link once you have added additional O
   &idfa={idfa}
 ```
 
-For a complete list of AppsFlyer parameters, click <Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters">here</Anchor>.
+AppsFlyerのパラメータの全一覧は、<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters">こちら</Anchor>をご覧ください。
 
-Available Macros on AppsFlyer Attribution Links
+AppsFlyerのアトリビューションリンクで使用できるマクロ
 
-The following macros are available to use within the generated link:
+生成したリンクでは、以下のマクロを使用できます。
 
-| **Macro Name** | **Description** | **Offerslook** |
+| **マクロ名** | **説明** | **Offerslook** |
 | --- | --- | --- |
-| pid | Media source name - provided by AppsFlyer and should not be changed |  |
-| c | Campaign name |  |
-| clickid | The Ad network unique click identifier | `{click_id}` |
-| af\_siteid | Ad network publisher ID | `{aff_id}` |
+| pid | メディアソース名。AppsFlyerが指定する値です。変更しないでください。 |  |
+| c | キャンペーン名 |  |
+| clickid | アドネットワークが発行する一意のクリック識別子 | `{click_id}` |
+| af\_siteid | アドネットワークのパブリッシャーID | `{aff_id}` |
 
-#### New Macros
+<div id="new-macros" />
 
-The new set of macros adds a number of additional parameters in a clear, standardized, and structured manner. We strongly recommend using these macros before reverting to the af\_sub1-5 macros.
+#### 新しいマクロ
 
-| **Macro Name** | **Description** | **Offerslook** |
+新しいマクロ群では、追加のパラメータを、わかりやすく標準化された構造で指定できます。 af\_sub1-5のマクロを使用する前に、まずこれらのマクロの使用を強くおすすめします。
+
+| **マクロ名** | **説明** | **Offerslook** |
 | --- | --- | --- |
-| af\_c\_id | Campaign ID - provided by the advertiser | `{adv_sub1}`<br /><br />`{adv_sub2}`<br /><br />`{adv_sub3}` |
-| af\_adset | Adset name - provided by the advertiser. Adset is an intermediate level in the hierarchy between **Campaign** and **Ad**. |  |
-| af\_adset\_id | Adset ID |  |
-| af\_ad | Ad name |  |
-| af\_ad\_id | Ad ID |  |
-| af\_ad\_type | Ad type - use anything that "describes" the ad format (examples: video or banner, medium size or big size) |  |
-| af\_channel | The channel through which the ads are distributed (for example: YouTube vs Google Search) |  |
-| af\_keywords | Keywords list for text-targeted campaigns |  |
-| af\_cost\_model | Cost model - CPI is currently supported and the default model. CPC and CPA values are also valid. | `{pricing_type}` |
-| af\_cost\_currency | Currency code (example: USD) | `{currency}` |
-| af\_cost\_value | Cost value | `{revenue}` |
+| af\_c\_id | キャンペーンID。広告主が指定します。 | `{adv_sub1}`<br /><br />`{adv_sub2}`<br /><br />`{adv_sub3}` |
+| af\_adset | 広告セット名。広告主が指定します。広告セットは、**キャンペーン**と**広告**の間に位置する中間の階層です。 |  |
+| af\_adset\_id | 広告セットID |  |
+| af\_ad | 広告名 |  |
+| af\_ad\_id | 広告ID |  |
+| af\_ad\_type | 広告タイプ。広告フォーマットを表す値を使用します（例：動画 / バナー、中サイズ / 大サイズ）。 |  |
+| af\_channel | 広告の配信チャネル（例：YouTube / Google検索） |  |
+| af\_keywords | テキストターゲティングキャンペーンのキーワードリスト |  |
+| af\_cost\_model | コストモデル。現在はCPIに対応しており、デフォルトのモデルとして使用されます。 CPCおよびCPAの値も有効です。 | `{pricing_type}` |
+| af\_cost\_currency | 通貨コード（例：USD） | `{currency}` |
+| af\_cost\_value | コスト値 | `{revenue}` |
 
-**Android Specific Macros**
+**Android固有のマクロ**
 
-| **Macro Name** | **Description** | **Offerslook** |
+| **マクロ名** | **説明** | **Offerslook** |
 | --- | --- | --- |
-| android\_id | Device Android\_id - Requires ad network support | `{android_id}` |
-| sha1\_android\_id | Device Android\_id hashed with SHA1 - Requires ad network support |  |
-| advertising\_id | Google Advertising ID - Requires ad network support | `{ga_id}` |
-| sha1\_advertising\_id | Google Advertising ID hashed with SHA1 - Requires ad network support |  |
-| af\_r | For out of store only - Target redirect URL |  |
-| sha1\_el | Used for desktop to mobile attribution - email hashed with SHA1, requires ad network support |  |
+| android\_id | デバイスのAndroid\_id。アドネットワーク側の対応が必要です。 | `{android_id}` |
+| sha1\_android\_id | SHA1でハッシュ化したデバイスのAndroid\_id。アドネットワーク側の対応が必要です。 |  |
+| advertising\_id | Google広告ID。アドネットワーク側の対応が必要です。 | `{ga_id}` |
+| sha1\_advertising\_id | SHA1でハッシュ化したGoogle広告ID。アドネットワーク側の対応が必要です。 |  |
+| af\_r | リダイレクト先のURL。ストア外での配布にのみ使用します。 |  |
+| sha1\_el | SHA1でハッシュ化したメールアドレス。デスクトップからモバイルへのアトリビューションに使用します。アドネットワーク側の対応が必要です。 |  |
 
-**iOS Specific Macros**
+**iOS固有のマクロ**
 
-| **Macro Name** | **Description** | **Offerslook** |
+| **マクロ名** | **説明** | **Offerslook** |
 | --- | --- | --- |
-| idfa | Apple Advertiser ID - should be provided using upper case format, requires ad network support | `{idfa}` |
-| sha1\_idfa | Apple Advertiser ID hashed with SHA1 - Requires ad network support |  |
-| mac | Device mac address - Requires ad network support | `{mac}` |
-| sha1\_mac | Device mac address hashed with SHA1 - Requires ad network support |  |
+| idfa | Apple広告ID。大文字で指定してください。アドネットワーク側の対応が必要です。 | `{idfa}` |
+| sha1\_idfa | SHA1でハッシュ化したApple広告ID。アドネットワーク側の対応が必要です。 |  |
+| mac | デバイスのMACアドレス。アドネットワーク側の対応が必要です。 | `{mac}` |
+| sha1\_mac | SHA1でハッシュ化したデバイスのMACアドレス。アドネットワーク側の対応が必要です。 |  |
 
-## Creating your Install Postbacks
+<div id="creating-your-install-postbacks" />
 
-Following is a step-by-step explanation of how to create your install postbacks using the Offerslook platform:
+## インストール用ポストバックの作成
 
-1. Create or select an offer that uses the Postback w/Transaction ID protocol
-2. In the details section of the offer page, click the link labeled "tracking"
-3. Copy the postback URL appearing in the field labeled postback URL
-4. Remove the offer\_id parameter and value from the postback url to change the postback from a specific postback into a global postback
+Offerslookでインストール用ポストバックを作成する手順は、以下のとおりです。
 
-Global Install Postback:
+1. Postback w/Transaction IDプロトコルを使用するオファー（広告案件）を作成するか、既存のオファーを選択します。
+2. オファーのページの詳細セクションで、［tracking］リンクをクリックします。
+3. ［postback URL］フィールドに表示されているポストバックURLをコピーします。
+4. ポストバックURLからoffer\_idパラメータとその値を削除し、特定のオファー用のポストバックをグローバルポストバックに変更します。
+
+グローバルインストールポストバック
 
 `http://{networkname}.offerstrack.net/advBack.php?click_id={click_id}&adv_id={adv_id}`
 
-`networkname` is the domain name provided by Offerslook.
+`networkname`は、Offerslookから提供されるドメイン名です。
 
-**Finalizing your Registration**
+**登録の完了**
 
-* If you have an integration with AppsFlyer, contact us using the <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">partner assistant widget</Anchor>.
-* If you don't have an integration with AppsFlyer, complete the ad Partners Registration application <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">here</Anchor>.
+* すでにAppsFlyerと連携している場合は、<Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">パートナーアシスタントウィジェット</Anchor>からお問い合わせください。
+* まだAppsFlyerと連携していない場合は、<Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">広告パートナー登録フォーム</Anchor>に必要事項を入力してください。
 
-<div data-zendesk-anchors="01JFT1JFND230EFDBRTWNKXKSH=creating-your-attribution-link 01JFT1JFP8T3HF5GQBR19YHQW5=new-macros 01JFT1JFP9BMZM99TKDR58FNZP=creating-your-install-postbacks" />
+<div data-zendesk-anchors="creating-your-attribution-link=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%AE%E4%BD%9C%E6%88%90 01JFT1JFND230EFDBRTWNKXKSH=%E3%82%A2%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%AE%E4%BD%9C%E6%88%90 new-macros=%E6%96%B0%E3%81%97%E3%81%84%E3%83%9E%E3%82%AF%E3%83%AD 01JFT1JFP8T3HF5GQBR19YHQW5=%E6%96%B0%E3%81%97%E3%81%84%E3%83%9E%E3%82%AF%E3%83%AD creating-your-install-postbacks=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E7%94%A8%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%81%AE%E4%BD%9C%E6%88%90 01JFT1JFP9BMZM99TKDR58FNZP=%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E7%94%A8%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%81%AE%E4%BD%9C%E6%88%90" />

@@ -12,8 +12,8 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551141756177
 ---
-- [コスト連携の方法：アドネットワーク向け](/docs/cost-sharing-options-for-ad-networks)
-- [広告ネットワークのコストインポート](/docs/cost-import-for-ad-networks)
-- [InCost API：アドネットワーク向け](/docs/incost-api-for-ad-networks)
-- [Xpend - 代理店向けのコストレポート機能](/docs/roi360-cost-reporting-options-for-agencies)
-- [クリックでのコスト計測：アドネットワーク向け](/docs/cost-reporting-on-the-attribution-link-for-ad-networks)
+- [アドネットワーク向けコスト共有方式の比較](/docs/cost-sharing-options-for-ad-networks)
+- [アドネットワーク向けコストインポート](/docs/cost-import-for-ad-networks)
+- [アドネットワーク向けInCost API](/docs/incost-api-for-ad-networks)
+- [ROI360のコスト送信方式 ｜ 代理店向け](/docs/roi360-cost-reporting-options-for-agencies)
+- [アトリビューションリンクでのコスト送信 ｜ アドネットワーク向け](/docs/cost-reporting-on-the-attribution-link-for-ad-networks)

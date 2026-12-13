@@ -1,5 +1,5 @@
 ---
-title: Implementing and using 2FA login
+title: 2要素認証（2FA）の設定と利用
 metadata:
   keywords:
     - Marketers
@@ -12,101 +12,115 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2025-12-04T09:21:41Z'
-  edited_at: '2026-10-01T00:40:16Z'
+  edited_at: '2026-11-12T12:07:05Z'
   id: 41585422141585
   locale: ja
   section: Ad network onboarding
   section_id: 6551058566033
   url: https://support.appsflyer.com/hc/ja/articles/41585422141585
 ---
-> **At a glance:** Two-factor authentication (2FA) is used to add an extra layer of security to the login process. Login credentials for account users are supplemented by Google or Microsoft Authenticator.
+> **概要：** 2要素認証（2FA）を使うと、ログイン時のセキュリティをさらに強化できます。アカウントユーザーのログイン情報に加え、Google AuthenticatorまたはMicrosoft Authenticatorで認証します。
 
-## Intro
+<div id="intro" />
 
-> 📘 **Note**
+## はじめに
+
+<div id="note" />
+
+> 📘 **注意**
 >
-> Each person who accesses AppsFlyer must have their own user account. User credentials can’t be shared, and 2FA must be set up individually for every user. If you need to add users to the account, go to User management and create new users as needed. For details, see <Anchor target="_blank" href="/partners/ja/docs/user-management-for-agencies">User management.</Anchor>
+> AppsFlyerにアクセスするすべての人が、自分専用のユーザーアカウントを持つ必要があります。ログイン情報は共有できません。2FAはユーザーごとに設定する必要があります。アカウントにユーザーを追加する場合は、ユーザー管理画面で必要なユーザーを作成してください。詳しくは、<Anchor target="_blank" href="/partners/ja/docs/user-management-for-agencies">ユーザー管理</Anchor>を参照してください。
 
-* 2FA is mandatory by AppsFlyer.
-* 2FA must be set up using **Google or Microsoft Authenticator.**
+* AppsFlyerでは2FAが必須です。
+* 2FAは、**Google AuthenticatorまたはMicrosoft Authenticator**で設定する必要があります。
 
-> 🚧 **Important!**
+<div id="important" />
+
+> 🚧 **重要！**
 >
-> After you set up 2FA, don’t delete your authenticator app. Doing so breaks the connection to AppsFlyer, and you won’t be able to log in.
+> 2FAの設定後は、認証アプリを削除しないでください。削除するとAppsFlyerとの連携が失われ、ログインできなくなります。
 
 <div id="firsttime-setup" />
 
-<Accordion title="First-time setup">
+<Accordion title="初回設定">
 
-#### **New account user**
+<div id="new-account-user" />
 
-1. Follow email instructions and create a password.
-2. Log in to **AppsFlyer,** and you'll be redirected to the 2FA setup page.
-3. Set up 2FA.
-   * Download **Google or Microsoft Authenticator**.
-   * Scan the QR code.
-   * Enter the **Google or Microsoft Authenticator**-issued verification code.
-   * Click **Verify**, and you'll be redirected to the **My apps** page.
+#### **新規アカウントユーザーの場合**
 
-#### **Existing account users**
+1. メールに記載された手順に沿って、パスワードを作成します。
+2. **AppsFlyer**にログインすると、2FAの設定画面に移動します。
+3. 2FAを設定します。
+   * **Google AuthenticatorまたはMicrosoft Authenticator**をダウンロードします。
+   * QRコードをスキャンします。
+   * **Google AuthenticatorまたはMicrosoft Authenticator**に表示される確認コードを入力します。
+   * <strong>［Verify（確認）］</strong>をクリックすると、<strong>［My apps（マイアプリ）］</strong>画面に移動します。
 
-1. Log in to **AppsFlyer** (username and password), and you'll be redirected to the 2FA setup page.
-2. Set up 2FA.
-   * Download **Google or Microsoft Authenticator**.
-   * Scan the QR code.
-   * Enter the **Google or Microsoft Authenticator**-issued verification code.
-   * Click **Verify,** and you'll be redirected to the **My apps** page.
+<div id="existing-account-users" />
+
+#### **既存のアカウントユーザーの場合**
+
+1. ユーザー名とパスワードで**AppsFlyer**にログインすると、2FAの設定画面に移動します。
+2. 2FAを設定します。
+   * **Google AuthenticatorまたはMicrosoft Authenticator**をダウンロードします。
+   * QRコードをスキャンします。
+   * **Google AuthenticatorまたはMicrosoft Authenticator**に表示される確認コードを入力します。
+   * <strong>［Verify（確認）］</strong>をクリックすると、<strong>［My apps（マイアプリ）］</strong>画面に移動します。
 
 </Accordion>
 
 <div id="ongoing-use" />
 
-<Accordion title="Ongoing use">
+<Accordion title="設定後のログイン">
 
-**Follow these steps for ongoing use.**
+**設定後は、以下の手順でログインします。**
 
-1. Log in to **AppsFlyer** (username and password), and you'll be redirected to the 2FA login page.
-2. Open **Google or Microsoft Authenticator** on your phone to get the verification code.
-3. Enter the code on the 2FA page.
-4. Click **Verify,** and you'll be redirected to the **My apps** page.
+1. ユーザー名とパスワードで**AppsFlyer**にログインすると、2FAのログイン画面に移動します。
+2. スマートフォンで**Google AuthenticatorまたはMicrosoft Authenticator**を開き、確認コードを確認します。
+3. 2FA画面にコードを入力します。
+4. <strong>［Verify（確認）］</strong>をクリックすると、<strong>［My apps（マイアプリ）］</strong>画面に移動します。
 
 </Accordion>
 
 <div id="reset-a-users-2fa" />
 
-<Accordion title="Reset a user's 2FA">
+<Accordion title="ユーザーの2FAのリセット">
 
-<Embed title="Implementing and using 2FA login" typeOfEmbed="youtube" url="https://www.youtube.com/embed/15sYaqz89ys" providerUrl="https://www.youtube.com" />
+<Embed title="2要素認証（2FA）の設定と利用" typeOfEmbed="youtube" url="https://www.youtube.com/embed/15sYaqz89ys" providerUrl="https://www.youtube.com" />
 
-To reset your 2FA, contact your Admin. The admin should follow these steps:
+自分の2FAをリセットする場合は、管理者に依頼してください。管理者は、以下の手順を実行します。
 
-Note: If you are an account owner, you can reset your own 2FA in [the steps that follow](/docs/implementing-and-using-2fa-login-partners#for-an-account-owner-resetting-their-own-2fa).
+注意：アカウント所有者は、[以下の手順](/docs/implementing-and-using-2fa-login-partners#アカウント所有者が自分の2faをリセットする場合)で自分の2FAをリセットできます。
 
-#### **For an Admin resetting a user's 2FA**
+<div id="for-an-admin-resetting-a-users-2fa" />
 
-1. In the menu bar, click the email address dropdown.
-2. Select **User management**.
-3. On the **Users** tab, click the menu options on the far right side of the user’s row.
-4. Select **Reset 2FA** from the menu.
+#### **管理者がユーザーの2FAをリセットする場合**
 
-#### **For an Account owner resetting their own 2FA**
+1. メニューバーで、メールアドレスのドロップダウンメニューをクリックします。
+2. <strong>［User management（ユーザー管理）］</strong>を選択します。
+3. <strong>［Users（ユーザー）］</strong>タブで、対象ユーザーの行の右端にあるメニューをクリックします。
+4. メニューから<strong>［Reset 2FA（2FAをリセット）］</strong>を選択します。
 
-1. On the 2FA login page, click **Click here to start the reset process.**
-2. An email will be sent with a code and a link to the new 2FA login page.
-3. Copy the code from the email and click the link in the email.
-4. Enter the code in the 2FA setup page.
-5. Follow the steps for setting up your new 2FA [here](/docs/implementing-and-using-2fa-login-partners#existing-account-users).
+<div id="for-an-account-owner-resetting-their-own-2fa" />
+
+#### **アカウント所有者が自分の2FAをリセットする場合**
+
+1. 2FAのログイン画面で、<strong>［Click here to start the reset process（こちらをクリックしてリセットを開始）］</strong>をクリックします。
+2. コードと新しい2FAログイン画面へのリンクが記載されたメールが届きます。
+3. メールのコードをコピーし、メール内のリンクをクリックします。
+4. 2FAの設定画面でコードを入力します。
+5. [こちら](/docs/implementing-and-using-2fa-login-partners#既存のアカウントユーザーの場合)の手順に沿って、新しい2FAを設定します。
 
 </Accordion>
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Traits and limitations">
+<Accordion title="仕様と制限事項">
 
-| Name | Description |
+| 項目 | 説明 |
 | --- | --- |
-| AppsFlyer apps | With 2FA enabled, both the AppsFlyer apps, **My Device ID by AppsFlyer** and **AppsFlyer**, cannot be used. To register test devices, use the method <Anchor target="_blank" href="/marketers/ja/docs/registering-test-devices">here</Anchor>. |
+| AppsFlyerのアプリ | 2FAを有効にすると、AppsFlyerのアプリである**My Device ID by AppsFlyer**と**AppsFlyer**は、どちらも利用できません。テストデバイスの登録は、<Anchor target="_blank" href="/marketers/ja/docs/registering-test-devices">こちら</Anchor>の方法で行ってください。 |
 
 </Accordion>
 
-<div data-zendesk-anchors="highlights=intro h_01HEHRKE8PY64KWVSSFR6T4F1Z=intro h_01KBVXP9J12428VNPQAG7N2B52=note h_01KBVXHY4VHJG6CJWHFTVK4644=important h_01HEHRKE8QQTX3Y9ZY1HZ6GBAG=firsttime-setup h_01KBMCFPDWRBF5NPKWF3JSHBS4=new-account-user h_01KBMCFSS5ACAB5T6SAJ2ETNGC=existing-account-users h_01HEHRKE8QHWHCMNB5M7S5YVYJ=ongoing-use h_01KBMBVZX1N60YJKTJRAN66DY7=reset-a-users-2fa h_01KBMCSYNWA41JAP498F19JQKZ=for-an-admin-resetting-a-users-2fa h_01KBMCVPFMZAC6Z05SNW3CEHQ4=for-an-account-owner-resetting-their-own-2fa h_01KBVY16MN92WV0TC81QBWCNW4=traits-and-limitations" />
+<div data-zendesk-anchors="highlights=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB h_01HEHRKE8PY64KWVSSFR6T4F1Z=%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB h_01KBVXP9J12428VNPQAG7N2B52=%E6%B3%A8%E6%84%8F h_01KBVXHY4VHJG6CJWHFTVK4644=%E9%87%8D%E8%A6%81 h_01HEHRKE8QQTX3Y9ZY1HZ6GBAG=firsttime-setup new-account-user=%E6%96%B0%E8%A6%8F%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AE%E5%A0%B4%E5%90%88 h_01KBMCFPDWRBF5NPKWF3JSHBS4=%E6%96%B0%E8%A6%8F%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AE%E5%A0%B4%E5%90%88 existing-account-users=%E6%97%A2%E5%AD%98%E3%81%AE%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AE%E5%A0%B4%E5%90%88 h_01KBMCFSS5ACAB5T6SAJ2ETNGC=%E6%97%A2%E5%AD%98%E3%81%AE%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AE%E5%A0%B4%E5%90%88 h_01HEHRKE8QHWHCMNB5M7S5YVYJ=ongoing-use h_01KBMBVZX1N60YJKTJRAN66DY7=reset-a-users-2fa for-an-admin-resetting-a-users-2fa=%E7%AE%A1%E7%90%86%E8%80%85%E3%81%8C%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AE2fa%E3%82%92%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88 h_01KBMCSYNWA41JAP498F19JQKZ=%E7%AE%A1%E7%90%86%E8%80%85%E3%81%8C%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AE2fa%E3%82%92%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88 for-an-account-owner-resetting-their-own-2fa=%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E6%89%80%E6%9C%89%E8%80%85%E3%81%8C%E8%87%AA%E5%88%86%E3%81%AE2fa%E3%82%92%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88 h_01KBMCVPFMZAC6Z05SNW3CEHQ4=%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E6%89%80%E6%9C%89%E8%80%85%E3%81%8C%E8%87%AA%E5%88%86%E3%81%AE2fa%E3%82%92%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88 h_01KBVY16MN92WV0TC81QBWCNW4=traits-and-limitations" />

@@ -12,7 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551110223889
 ---
-- [代理店アカウント：入門](/docs/getting-started-agency-onboarding)
+- [代理店向けスタートガイド](/docs/getting-started-agency-onboarding)
 - [代理店アカウントについて](/docs/about-agency-accounts)
-- [代理店アカウントにおけるユーザー管理](/docs/user-management-for-agencies)
-- [AppsFlyer Partner Marketplace profile setup for agencies](/docs/appsflyer-partner-marketplace-profile-setup-for-agencies)
+- [代理店のユーザー管理](/docs/user-management-for-agencies)
+- [代理店向け ｜ AppsFlyer Partner Marketplaceプロフィールの設定](/docs/appsflyer-partner-marketplace-profile-setup-for-agencies)

@@ -1,5 +1,5 @@
 ---
-title: 広告収益のシグナルデータ：UAアドネットワーク向け
+title: ユーザー獲得を担うアドネットワーク向けの広告収益データ
 metadata:
   keywords:
     - Ad Network
@@ -17,53 +17,53 @@ x-zendesk:
     - ROI360
     - Ad Networks
   created_at: '2021-06-21T13:39:13Z'
-  edited_at: '2026-10-14T09:28:18Z'
+  edited_at: '2026-11-12T12:01:46Z'
   id: 4402898251409
   locale: ja
   section: Data Locker
   section_id: 6551591547409
   url: https://support.appsflyer.com/hc/ja/articles/4402898251409
 ---
-> **概要： 概要： ユーザー獲得を担当するアドネットワークへ広告収益データをポストバック送信し、そのデータを使用してキャンペーンを最適化することができます。**
+> **概要：** ユーザー獲得を担うアドネットワークは、広告収益データを受け取り、顧客のユーザー獲得（UA）キャンペーンの最適化に活用できます。
 
-アドネットワークは、ユーザーに関する貴重な広告収益情報のレポートをData Locker経由で受信できます。ユーザーは、これらを通じて提供されるキャンペーンから獲得されたユーザーか、別のメディアソースから取得されたユーザーである可能性があります。
+アドネットワークは、ユーザーの広告収益に関する有用なデータを含むレポートをData Locker経由で受け取れます。対象には、自社で配信したキャンペーンで獲得したユーザーだけでなく、ほかの媒体から流入したユーザーも含まれます。
 
-アドネットワークは、このデータをキャンペーンターゲティングおよび最適化アルゴリズムに取り込み、それを使用して、生み出した収益の全体像に基づいてROASキャンペーンを改善できます。
+このデータをキャンペーンのターゲティングや最適化のアルゴリズムに取り込むことで、ユーザー獲得によって生じた収益の全体像を把握し、ROASを重視したキャンペーンの改善に活用できます。
 
 <div id="set-the-ad-revenue-report-in-data-locker" />
 
-## Data Lockerで広告収益レポートを設定
+## Data Lockerでの広告収益レポートの設定
 
-Data Lockerで広告収益レポートにアクセスするには、以下を完了する必要があります。
+Data Lockerで広告収益レポートを利用するには、以下の対応が必要です。
 
-* アドネットワークは、 <Anchor target="_blank" href="/partners/ja/docs/data-locker-for-partners#set-up-data-locker">パートナー向けData Lockerにオンボード</Anchor>する必要があります。
-* アドネットワークは、レポート [出力設定を行い](#configure-the-report-output-settings)、[広告収益レポートを有効にする](#enable-the-ad-revenue-report)必要があります。
-* 広告主は、アドネットワークによるレポートの閲覧権限を付与する必要があります。<Anchor target="_blank" href="/marketers/ja/docs/share-ad-revenue-data-with-partners#ua-signals-for-ad-networks">広告主向けの手順を確認</Anchor>
+* アドネットワークが<Anchor target="_blank" href="/partners/ja/docs/data-locker-for-partners#set-up-data-locker">パートナー向けData Lockerの利用を開始</Anchor>します。
+* アドネットワークが[レポート出力設定](#configure-the-report-output-settings)を行い、[広告収益レポートを有効](#enable-the-ad-revenue-report)にします。
+* 広告主が、アドネットワークにレポートの閲覧権限を付与します。<Anchor target="_blank" href="/marketers/ja/docs/share-ad-revenue-data-with-partners#ua-signals-for-ad-networks">広告主向けの手順を確認する</Anchor>
 
 <div id="configure-the-report-output-settings" />
 
-<Accordion title="レポート出力設定の構成">
+<Accordion title="レポート出力設定">
 
-レポート出力設定を構成するには、次の手順に従ってください：
+以下の手順でレポートの出力を設定します。
 
-1. AppsFlyer管理画面 左メニュー **レポート** > **Data Locker**へ移動します。
-2. **レポート出力設定**の項目で、**レポートの送信**をオンにします。
-3. レポートファイルの出力プロパティを設定します。
-   * レポートのフォーマット (Parqet/CSV)。
-   * レポートの圧縮方法 (Snappy/GZIPO/非圧縮)。
-   * ファイル内の最大行数。
-4. レポートファイル出力の予想されるパスを確認します。パスは、接続設定に従って設定されます。接続の設定方法は、<Anchor target="_blank" href="/partners/ja/docs/data-locker-for-partners#set-up-data-locker">Data Lockerの設定</Anchor>を参照してください。
+1. AppsFlyerで、**［レポート］** > <strong>［Data Locker］</strong>に移動します。
+2. <strong>［レポート出力設定］</strong>で、<strong>［レポートを送信］</strong>を有効にします。
+3. レポートファイルの出力条件を設定します。
+   * レポート形式（Parquet / CSV）
+   * 圧縮方式（Snappy / GZIP / 非圧縮）
+   * 1ファイルあたりの最大行数
+4. レポートファイルの出力先として表示されるパスを確認します。パスは接続設定に基づいて決まります。接続の設定方法は、<Anchor target="_blank" href="/partners/ja/docs/data-locker-for-partners#set-up-data-locker">Data Lockerの設定</Anchor>を参照してください。
 
 </Accordion>
 
 <div id="enable-the-ad-revenue-report" />
 
-<Accordion title="広告収益レポートを有効にします。">
+<Accordion title="広告収益レポートの有効化">
 
-1. **Data Lockerコンテンツ**の項目で、**広告収益 (日別)** のレポートタイプを選択します。
-2. **接続を保存**をクリックします。
-3. 広告主がアドネットワークにレポートの表示を許可していることを確認します。
-4. 手順については、[<Anchor target="_blank" href="/marketers/ja/docs/roi360-guide-ad-revenue-attribution#permission-to-get-ad-revenue-data">アドネットワークによる広告収益データの取得を許可する</Anchor>]をご覧ください。
+1. <strong>［Data Lockerの出力内容］</strong>で、レポートの種類として<strong>広告収益［日次］</strong>を選択します。
+2. <strong>［接続を保存］</strong>をクリックします。
+3. 広告主からアドネットワークに、レポートの閲覧権限が付与されていることを確認します。
+4. 手順は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-guide-ad-revenue-attribution#permission-to-get-ad-revenue-data">「アドネットワークが広告収益データを取得できるようにする」</Anchor>を参照してください。
 
 </Accordion>
 
@@ -73,44 +73,45 @@ Data Lockerで広告収益レポートにアクセスするには、以下を完
 
 <div id="report-considerations" />
 
-<Accordion title="レポートの構造と形式">
+<Accordion title="レポートの構成と形式">
 
-* 形式：形式: データはCSV形式でUAパートナーのS3バケットに到着します。
-* レベルレベル: デバイスレベルのディメンションと指標が含まれます。
-* データ拡充：データエンリッチメント: メディエーションパートナーからの広告収益データが含まれ、UAアドネットワークに関連するアトリビューションデータが追加されます(UAアドネットワークに関係のないすべてのディメンションは消去されます)。
-* データ更新頻度：
-* 含まれるアプリ： 1つのレポートには、広告主が許可を与えたすべてのアプリのデータが含まれます。
-* 通貨:通貨： USD。イベント収益は、イベントが発生した日のUSDで計算されます。
-* <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSiPD52sbLAcl3mGbAFAiqsCZuSpUamrWP8n9BDyvI11DyNlckiKj-Peuo_fbSuIu-XnUxZqwAMEojT/pub?output=csv">サンプルレポートをご覧ください。</Anchor>
+* 形式：UAパートナーのS3バケットにCSV形式で配信されます。
+* 集計単位：デバイスレベルのディメンションと指標を含みます。
+* データの補完：メディエーションパートナーからの広告収益データに、UAを担うアドネットワークに関連するアトリビューションデータを追加します。当該アドネットワークに関係のないディメンションは除外されます。
+* 更新頻度：<Anchor target="_blank" href="/marketers/ja/docs/about-data-freshness-and-timezone-support#ad-revenue">日次。ある日のデータは翌日に配信されます</Anchor>。毎日17:00（<Anchor target="_blank" href="/marketers/ja/docs/about-data-freshness-and-timezone-support#daily">UTC</Anchor>）に、Data Lockerバケットのh=23フォルダにデータが書き込まれます。
+* 対象アプリ：広告主から権限が付与されているすべてのアプリのデータが、1つのレポートに含まれます。
+* レポートには、インストール、リアトリビューション、リエンゲージメント、再インストールのすべてのコンバージョンタイプのデータが含まれます。
+* 通貨：米ドル（USD）。イベント収益は、イベントの発生日に米ドルに換算されます。
+* <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSoV1U_pMUoTFhIpyYQmUI1zQWArY19c8gMmsfpRiAaGXVZEG4WqgSC26u5-fv32j8ZQN4uxtNgVkYs/pub?output=csv">サンプルレポートを確認する</Anchor>
 
 </Accordion>
 
 <div id="report-structure" />
 
-<Accordion title="レポート項目">
+<Accordion title="レポートのフィールド">
 
-| **フィールド** | **備考** |
+| **フィールド** | **説明** |
 | --- | --- |
-| バージョン | 秒単位のUnixタイムスタンプ。例：1661315124 |
-| app\_id | AppsFlyerプラットフォームのアプリID |
-| install\_time | <ul><li>YYYY-MM-DD HH:MM:SS<br />例：2020-08-16 11:22:33</li><li>iOS 14+および同意していないユーザーの場合、または広告主が高プライバシーをオンにしている場合、インストール時間は時間単位で端数処理されます。</li></ul> |
-| campaign, campaign\_id, adset\_name, adset\_id, ad\_name, ad\_name, ad\_id, site\_id | UAがデータを受信するパートナーに帰属する場合にのみ設定されます。 |
-| idfa, idfy, advertising\_id | <ul><li>広告収益化イベントが複数ある場合、IDFA、IDFV、advertiser\_idなどの同じデバイス ID が複数の行に表示される可能性があります。</li><li>iOS 14+および同意のないユーザーの場合、または広告主が高プライバシーをオンにしている場合、これは表示されません。</li></ul> |
-| platform | デバイスプラットフォーム：iOS、Android、またはWindows Mobile |
-| country | <Anchor target="_blank" href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166 (alpha-2)</Anchor>を使用した国コード：US, CN などUS、CN |
-| original\_url | <ul><li>iOS 14+および同意のないユーザーの場合、または広告主が高プライバシーをオンにしている場合、これは表示されません。</li><li>UAがデータを受信するパートナーに帰属する場合にのみ設定されます。</li></ul> |
+| Version | 秒単位のUNIXタイムスタンプ。例：1661315124 |
+| app\_id | AppsFlyer上のアプリID |
+| install\_time | <ul><li>インストールのタイムスタンプ：YYYY-MM-DD HH:MM:SS<br />例：2020-08-16 11:22:33</li><li>iOS 14以降のデバイスで同意が得られていないユーザーの場合、または広告主が高プライバシーモード（AP）を有効にしている場合、インストール時刻は最も近い正時に丸められます。</li></ul> |
+| campaign, campaign\_id, adset\_name, adset\_id, ad\_name, ad\_name, ad\_id, site\_id | ユーザー獲得のアトリビューション先が、データを受け取るパートナーである場合にのみ値が入ります。 |
+| idfa, idfv, advertising\_id | <ul><li>広告収益イベントが複数発生した場合、IDFA、IDFV、advertiser\_idなどの同じデバイスIDが複数の行に表示されることがあります。</li><li>iOS 14以降のデバイスで同意が得られていないユーザーの場合、または広告主が高プライバシーモード（AP）を有効にしている場合、この値は表示されません。</li></ul> |
+| platform | デバイスのプラットフォーム：iOS、Android、Windows Mobile |
+| country | <Anchor target="_blank" href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166（alpha-2）</Anchor>に準拠した国コード。例：US、CN |
+| original\_url | <ul><li>iOS 14以降のデバイスで同意が得られていないユーザーの場合、または広告主が高プライバシーモード（AP）を有効にしている場合、この値は表示されません。</li><li>ユーザー獲得のアトリビューション先が、データを受け取るパートナーである場合にのみ値が入ります。</li></ul> |
 | ad\_unit |  |
-| 配置 |  |
+| placement |  |
 | mediation\_network |  |
 | engagement\_type |  |
 
 指標：
 
-| **フィールド** | **備考** |
+| **フィールド** | **説明** |
 | --- | --- |
-| Impressions | ユーザーが広告を見た回数 |
-| revenue\_usd | デバイスIDに対して生成された日次収益（USD）。　**注：** 例：8.00E-05 |
+| impressions | ユーザーに広告が表示された回数 |
+| revenue\_usd | 当該デバイスIDから発生した1日あたりの収益（米ドル）。**注意**：収益額が小さい場合、指数表記で表示されます。例：8.00E-05 |
 
 </Accordion>
 
-<div data-zendesk-anchors="set-the-ad-revenue-report-in-data-locker=data-locker%E3%81%A7%E5%BA%83%E5%91%8A%E5%8F%8E%E7%9B%8A%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%82%92%E8%A8%AD%E5%AE%9A h_01H8Y7ABGVR7BNHEYVFKPFM4JN=data-locker%E3%81%A7%E5%BA%83%E5%91%8A%E5%8F%8E%E7%9B%8A%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%82%92%E8%A8%AD%E5%AE%9A h_01H8Y7ABGV2T6GBE9BHJQM6FDF=configure-the-report-output-settings h_01H8Y7ABGVW6Y5RY7CVNM3EJZR=enable-the-ad-revenue-report report-specification=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E4%BB%95%E6%A7%98 h_01H8Y7ABGVXJ9ZQCJ8BR0DST6W=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E4%BB%95%E6%A7%98 h_01H8Y7ABGV0G4GJBRKKGNBSEC5=report-considerations h_01H8Y7ABGV81X0VFWTRMXGHYSA=report-structure" />
+<div data-zendesk-anchors="set-the-ad-revenue-report-in-data-locker=data-locker%E3%81%A7%E3%81%AE%E5%BA%83%E5%91%8A%E5%8F%8E%E7%9B%8A%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E8%A8%AD%E5%AE%9A h_01H8Y7ABGVR7BNHEYVFKPFM4JN=data-locker%E3%81%A7%E3%81%AE%E5%BA%83%E5%91%8A%E5%8F%8E%E7%9B%8A%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E8%A8%AD%E5%AE%9A h_01H8Y7ABGV2T6GBE9BHJQM6FDF=configure-the-report-output-settings h_01H8Y7ABGVW6Y5RY7CVNM3EJZR=enable-the-ad-revenue-report report-specification=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E4%BB%95%E6%A7%98 h_01H8Y7ABGVXJ9ZQCJ8BR0DST6W=%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AE%E4%BB%95%E6%A7%98 h_01H8Y7ABGV0G4GJBRKKGNBSEC5=report-considerations h_01H8Y7ABGV81X0VFWTRMXGHYSA=report-structure" />

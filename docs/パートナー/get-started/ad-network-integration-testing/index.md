@@ -12,7 +12,7 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551070667537
 ---
-- [連携テストアプリの有効化：アドネットワーク向け](/docs/turn-on-test-app-integration-for-ad-networks)
-- [Android連携テスト：アドネットワーク向け](/docs/android-integration-testing-for-ad-networks)
-- [iOS連携テスト：アドネットワーク向け](/docs/ios-integration-testing-for-ad-networks)
-- [マーケターのキャンペーンを使ったアドネットワークとの連携テスト](/docs/test-marketer-campaign-integration-with-the-ad-network)
+- [アドネットワーク向けテストアプリの連携の有効化](/docs/turn-on-test-app-integration-for-ad-networks)
+- [アドネットワーク向けAndroid連携テスト](/docs/android-integration-testing-for-ad-networks)
+- [アドネットワーク向けiOS連携テスト](/docs/ios-integration-testing-for-ad-networks)
+- [広告主のキャンペーンとアドネットワークの連携テスト](/docs/test-marketer-campaign-integration-with-the-ad-network)

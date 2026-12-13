@@ -1,5 +1,5 @@
 ---
-title: クリックでのコスト計測：アドネットワーク向け
+title: アトリビューションリンクでのコスト送信 ｜ アドネットワーク向け
 metadata:
   keywords:
     - cost sharing
@@ -18,66 +18,66 @@ x-zendesk:
     - ROI360
     - Ad Networks
   created_at: '2017-02-12T14:54:50Z'
-  edited_at: '2026-10-14T09:30:04Z'
+  edited_at: '2026-11-12T12:03:44Z'
   id: 115000748446
   locale: ja
   section: Cost sharing for ad networks
   section_id: 6551141756177
   url: https://support.appsflyer.com/hc/ja/articles/115000748446
 ---
-> **概要：** アドネットワークは広告のクリック毎（=計測URLの発火毎）にコスト情報をAppsFlyerへ共有することが可能です。
+> **概要：** アドネットワークは、広告がクリックされるたびにコストを送信できます。
 
-広告主は、AppsFlyerの管理画面をすべての予算配分の決定における信頼できる情報源として利用し、投資すべき配信先を簡単に確認することが可能です。このプロセスにおいてより可視化されたい場合に、連携済みパートナーはAppsFlyerに対してコストデータを共有することが必要不可欠です。
+広告主は、AppsFlyer管理画面のデータを基に広告予算の配分を判断し、どこに投資すべきかを把握しています。その判断において自社のアドネットワークを評価してもらうには、AppsFlyerへのコストデータの共有が欠かせません。
 
-多くの場合、広告主はROIでソートして優れたパフォーマンスを発揮しているパートナーはどこなのかを確認しています。このとき、コストデータがないパートナーは常にリストの一番下の表示されてしまいます。
+広告主は、パートナーをROI順に並べ替えて、成果の高いパートナーを確認することがよくあります。コストデータのないパートナーは、常に一覧の下位に表示されます。
 
 <Image align="center" alt="" src="https://files.readme.io/ce5b7a7c4af1c016f4f8b2ad72c96c36456a73513e0ba19b8049e1e6fd286ef6-115002046163.png" />
 
 <div id="how-to-share-cost" />
 
-## コスト情報の共有方法
+## コストの共有方法
 
-AppsFlyerの計測URLを介してユーザーレベルのコストデータを渡すには、非暗号化 / 暗号化の2つがあります。暗号化されたコストパスにより、パートナーはクリックアトリビューションURLにコスト値を送信することができます。
+AppsFlyerのアトリビューションURLでユーザーレベルのコストデータを送信する方法には、暗号化せずに送信する方法と、暗号化して送信する方法の2つがあります。暗号化して送信する場合、パートナーはクリックのアトリビューションURLにコストの値を含められます。
 
-**暗号化していないコスト情報**の場合、以下3つのパラメータをクリックURLにハードコーディングする形で渡すことが可能です：
+**暗号化しないコストデータ**は、クリックURLに次の3つのパラメータを直接指定することで送信できます。
 
-* af\_cost\_model=CPI （現状はCPIモデルのみが計測可能です。）
-* af\_cost\_value=`{CPIの値 - 例：1.00}`  
-  　**注：** 1より小さい値の場合は、小数の前に0が必要です：0.05
-* af\_cost\_currency=`{3桁の国コード - 空欄の場合はUSD}`
+* af\_cost\_model=CPI（現在、AppsFlyerのレポートで表示できるコストモデルはCPIのみです）
+* af\_cost\_value=`{insert CPI value, for example: 1.00}`（CPIの値を指定します。例：1.00）  
+  **注意**：1未満の値には、小数点の前に0が必要です。例：0.05。
+* 3文字の通貨コードを指定します（af\_cost\_currency=`{insert 3 letter currency code. If blank we will assume USD}`）。空欄の場合はUSDとして扱われます。
 
-*注記：*計測URLを介して任意のコストモデルを送信できますが、管理画面上でのコストデータの表示は現状CPIのみ対応しています。それ以外のコストモデルは、ローデータレポートでのみ確認可能ですので注意してください。
+*注意*：アトリビューションリンクではどのコストモデルも送信できますが、管理画面でコストデータの表示に対応しているのは、現在CPIのみです。その他のコストモデルは、ローデータレポートで確認できます。
 
-暗号化していないコスト情報がある計測URLのサンプル：
+暗号化せずにコストを送信するアトリビューションリンクの例：
 
 ```http
 https://app.appsflyer.com/id554782625?pid=mediasource_int&c=campaignName&idfa=ABCDEFGH-ABCD-ABCD-ABCD- 
 A12345678910&af_siteid=12345&af_cost_model=CPI&af_cost_value=1.00&af_cost_currency=USD
 ```
 
-**暗号化したコスト情報**
+**暗号化したコストデータ**
 
-計測URL上に実際のコストの値を表示したくない場合には、コストに関するパラメータを暗号化できます。暗号化したコスト情報は、AES基準の暗号化方式に従って渡すことが可能です。コストモデル、コスト値、通貨単位に加え、パートナーは暗号化したコスト値を解読するためのネットワーク固有のキーが必要になります。
+アトリビューションURLに実際のコストの値を表示したくない場合は、コストのパラメータを暗号化できます。コストデータの暗号化には、AESベースの暗号化方式を使用します。暗号化したコストの値を生成するには、コストモデル、金額、通貨に加え、アドネットワーク固有のキーが必要です。
 
 暗号化の手順：
 
-1. あなたのPSEチームに**ネットワーク暗号化キー**をリクエストしてください<Anchor target="_blank" href="https://files.readme.io/4ffee2d005a7d03c3433c983d8d5a5a2ea0f1a0d7d0266cf5625d6f593c47505-51858295256977.gif">パートナーアシスタントウィジェット</Anchor>.
-2. AES暗号化方式(以下参照)を使用して、必要な4つの値（**ネットワークキー、コスト値、コストモデル、および通貨単位**）を暗号化してください。
-3. **af\_enc\_data=** のパラメータで、生成した暗号化値をAppsFlyerの計測URLに追加してください。
+1. 担当のPSEチームに、**アドネットワークの暗号化キー**の発行を依頼します。お問い合わせには、<Anchor target="_blank" href="https://files.readme.io/4ffee2d005a7d03c3433c983d8d5a5a2ea0f1a0d7d0266cf5625d6f593c47505-51858295256977.gif">Partner Assistantウィジェット</Anchor>を使用してください。
+2. 以下のAES暗号化方式を使用して、必要な4つの値（**アドネットワークのキー、コストの金額、コストモデル、コストの通貨**）を暗号化します。
+3. 生成された暗号化済みの値を、AppsFlyerのアトリビューションURLの**af\_enc\_data=** パラメータに追加します。
 
-暗号化した値を持つ計測URLのサンプル：
+暗号化した値を送信するアトリビューションリンクの例：
 
 https://app.appsflyer.com/id554782625?pid=mediasource_int&c=campaignName&idfa=ABCDEFGH-ABCD-ABCD-ABCD-A12345678910&af_siteid=12345 **&af\_enc\_data=DvVvQRow%2F2N0LiQGZh0wvwucFygbll9IwAMSN%2B%2BDQxo%3D**
 
-**注記：** AppsFlyerとコストの暗号化連携を実行したアドネットワークのみが、暗号化したコスト情報を広告主の計測URLと共に実際に送信できます。
+**注意：** 広告主のアトリビューションリンクで暗号化したコストデータを送信するには、アドネットワークがAppsFlyerとのコスト暗号化連携を完了している必要があります。
 
 <div id="aes-encryption-process" />
 
-## AESの暗号化プロセス
+## AESによる暗号化の処理
 
-暗号化を成功させるには、<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Electronic_Codebook_.28ECB.29">**ECB block mode**</Anchor>と一緒に、<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Padding_(cryptography)#PKCS7">**PKCS5 paddhing**</Anchor>を使いながら、<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">**AESアルゴリズムを**</Anchor>使用する必要があります。そして、暗号化されたデータを<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Base64">**Base 64でエンコード**</Anchor>し、最後に結果を<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Percent-encoding">**URLエンコード**</Anchor>する必要があります。
+暗号化には、<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">**AESアルゴリズム**</Anchor>を使用し、ブロックモードは<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Electronic_Codebook_.28ECB.29">**ECB**</Anchor>、パディング方式は<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Padding_(cryptography)#PKCS7">**PKCS5**</Anchor>を指定します。その後、<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Base64">**暗号化したデータをBase64エンコード**</Anchor>し、最後にその結果を<Anchor target="_blank" href="https://en.wikipedia.org/wiki/Percent-encoding">**URLエンコード**</Anchor>します。
 
-各パートナーは、これを克服するために任意の方法を利用可能です。PHP、Java、Pythonの以下の例を参照してください：
+実装に使用する技術や言語は問いません。以下に、PHP、Java、Pythonの例を示します。
 
 PHP
 
@@ -181,10 +181,10 @@ print(urllib.quote_plus(base64.b64encode(enc)))
 
 <div id="which-networks-support-cost-reporting" />
 
-## コスト計測をサポートしているアドネットワーク
+## コスト送信に対応しているアドネットワーク
 
-クリックでのコスト計測をサポートしている全媒体を確認するには、こちらを参照してください。
+アトリビューションリンクでのコスト送信に対応しているアドネットワークの一覧は、<Anchor target="_blank" href="/marketers/ja/docs/view-aggregated-cost-data-for-attribution-links#ad-networks-providing-cost-by-click-data">こちら</Anchor>を参照してください。
 
-クリックでのコスト計測をサポートしている全媒体を確認するには、こちらを参照してください。
+API経由のコスト送信に対応しているアドネットワークの一覧は、<Anchor target="_blank" href="/marketers/ja/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">こちら</Anchor>を参照してください。
 
-<div data-zendesk-anchors="how-to-share-cost=%E3%82%B3%E3%82%B9%E3%83%88%E6%83%85%E5%A0%B1%E3%81%AE%E5%85%B1%E6%9C%89%E6%96%B9%E6%B3%95 h_01J292SNHC1B88FBJJW1PY5YT2=%E3%82%B3%E3%82%B9%E3%83%88%E6%83%85%E5%A0%B1%E3%81%AE%E5%85%B1%E6%9C%89%E6%96%B9%E6%B3%95 aes-encryption-process=aes%E3%81%AE%E6%9A%97%E5%8F%B7%E5%8C%96%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9 h_01J292SNHCFG8QP8KK058EVEVQ=aes%E3%81%AE%E6%9A%97%E5%8F%B7%E5%8C%96%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9 which-networks-support-cost-reporting=%E3%82%B3%E3%82%B9%E3%83%88%E8%A8%88%E6%B8%AC%E3%82%92%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF h_01J292SNHCVFR5GW4ECBYM63S6=%E3%82%B3%E3%82%B9%E3%83%88%E8%A8%88%E6%B8%AC%E3%82%92%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF" />
+<div data-zendesk-anchors="how-to-share-cost=%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%85%B1%E6%9C%89%E6%96%B9%E6%B3%95 h_01J292SNHC1B88FBJJW1PY5YT2=%E3%82%B3%E3%82%B9%E3%83%88%E3%81%AE%E5%85%B1%E6%9C%89%E6%96%B9%E6%B3%95 aes-encryption-process=aes%E3%81%AB%E3%82%88%E3%82%8B%E6%9A%97%E5%8F%B7%E5%8C%96%E3%81%AE%E5%87%A6%E7%90%86 h_01J292SNHCFG8QP8KK058EVEVQ=aes%E3%81%AB%E3%82%88%E3%82%8B%E6%9A%97%E5%8F%B7%E5%8C%96%E3%81%AE%E5%87%A6%E7%90%86 which-networks-support-cost-reporting=%E3%82%B3%E3%82%B9%E3%83%88%E9%80%81%E4%BF%A1%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF h_01J292SNHCVFR5GW4ECBYM63S6=%E3%82%B3%E3%82%B9%E3%83%88%E9%80%81%E4%BF%A1%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%82%A2%E3%83%89%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF" />

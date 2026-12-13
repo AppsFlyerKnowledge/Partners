@@ -12,13 +12,13 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551058566033
 ---
-- [パートナー向けアシスタントチャットボットの利用方法](/docs/using-the-partner-assistant-chatbot)
-- [Set up your list of authorized agencies](/docs/set-up-your-list-of-authorized-agencies)
-- [入門：アドネットワーク向けオンボーディングガイド](/docs/getting-started-onboarding-guide-for-ad-networks)
-- [Implementing and using 2FA login](/docs/implementing-and-using-2fa-login-partners)
-- [パートナーアカウントにおけるユーザー管理](/docs/user-management-for-ad-networks)
-- [セルフサービスの連携設定画面：アドネットワーク向け](/docs/self-serve-integration-management-for-ad-networks)
+- [2要素認証（2FA）の設定と利用](/docs/implementing-and-using-2fa-login-partners)
+- [Partner Assistantチャットボットの利用方法](/docs/using-the-partner-assistant-chatbot)
+- [承認済み代理店リストの設定](/docs/set-up-your-list-of-authorized-agencies)
+- [アドネットワーク向け ｜ AppsFlyerの利用開始ガイド](/docs/getting-started-onboarding-guide-for-ad-networks)
+- [アドネットワーク向けユーザー管理](/docs/user-management-for-ad-networks)
+- [アドネットワーク向け ｜ 管理画面での連携設定と管理](/docs/self-serve-integration-management-for-ad-networks)
 - [AppsFlyer Partner Marketplaceのプロフィール設定](/docs/appsflyer-partner-marketplace-profile-setup)
-- [CTVからモバイルアプリへのビュースルーアトリビューション（アドネットワーク向け）](/docs/ctv-to-mobile-app-view-through-attribution-for-ad-networks)
-- [パートナーのための統合変更リクエスト](/docs/integration-requests-for-partners)
+- [アドネットワーク向け ｜ CTV広告によるモバイルアプリのビュースルーアトリビューション](/docs/ctv-to-mobile-app-view-through-attribution-for-ad-networks)
+- [パートナー向け連携設定の変更依頼](/docs/integration-requests-for-partners)
 - [パートナー向けプリロードアトリビューション](/docs/preload-attribution-for-partners)

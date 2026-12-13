@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551715006353
 ---
-- [連携済みパートナー向け管理画面](/docs/integrated-partners-dashboard)
-- [Access to aggregated analytics tools for API partners](/docs/access-to-aggregated-analytics-tools-for-api-partners)
-- [アドネットワーク向けキャンペーンの集計パフォーマンスレポート](/docs/aggregated-campaign-performance-report-for-ad-networks)
+- [連携済みパートナーのダッシュボード](/docs/integrated-partners-dashboard)
+- [APIパートナー向けの集計分析ツールへのアクセス](/docs/access-to-aggregated-analytics-tools-for-api-partners)
+- [アドネットワーク向け集計キャンペーンパフォーマンスレポート](/docs/aggregated-campaign-performance-report-for-ad-networks)

@@ -12,6 +12,6 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/6551666000273
 ---
-- [Protect360レポート：アドネットワーク向け](/docs/protect360-reports-for-ad-networks)
-- [検証ルール：アドネットワークと代理店向け](/docs/validation-rules-for-ad-networks-and-agencies)
-- [Protect360：連携済みパートナー向け](/docs/protect360-for-integrated-partners)
+- [アドネットワーク向けProtect360レポート](/docs/protect360-reports-for-ad-networks)
+- [アドネットワーク・代理店向け検証ルール](/docs/validation-rules-for-ad-networks-and-agencies)
+- [連携済みパートナー向けProtect360](/docs/protect360-for-integrated-partners)

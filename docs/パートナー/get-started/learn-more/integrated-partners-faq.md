@@ -1,5 +1,5 @@
 ---
-title: 連携済みパートナー　— よくある質問
+title: 連携済みパートナー ｜ FAQ
 metadata:
   keywords:
     - Advertisers
@@ -16,43 +16,45 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-09-02T09:33:34Z'
-  edited_at: '2026-10-14T09:32:44Z'
+  edited_at: '2026-11-12T12:07:45Z'
   id: 4406549295249
   locale: ja
   section: Learn more
   section_id: 6551121200017
   url: https://support.appsflyer.com/hc/ja/articles/4406549295249
 ---
-> **概要**：概要：このページでは、連携済みパートナからよくいただく質問や連携のトラブルシューティングについて記載しています。
+> **概要**：連携済みパートナー向けのFAQと、連携に関するトラブルシューティングを紹介します。
 
 <div id="account-and-dashboard" />
 
-## アカウントと管理画面について
+## アカウントとダッシュボード
 
 <div id="i-want-to-become-an-integrated-partner" />
 
-<Accordion title="連携済みパートナーになりたい場合">
+<Accordion title="AppsFlyerの連携済みパートナーになるには、どうすればよいですか？">
 
-AppsFlyerと新しく連携を行うには、広告主から招待してもらう必要があります。
+AppsFlyerとの連携を開始するには、広告主から招待してもらう必要があります。
 
-まずは<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#appsflyerに新しいパートナーを招待する">こちらの招待手順</Anchor>を広告主に共有してください。広告主からの招待が完了すると、記入フォームが添えられたメールが届きます。  
-入力が完了しましたら次のステップについて順次ご連絡させていただきます。
+広告主に、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#appsflyerへの新しいパートナーの招待">こちらの招待手順</Anchor>を共有してください。広告主からの招待後、入力用フォームへの案内メールが届きます。  
+フォームの入力が完了したら、AppsFlyerから次の手順をご案内します。
 
-重要：重要：過去にAppsFlyerで各種アカウントの作成に使用したことのないメールアドレスを必ず使用してください。また、広告主は自身の広告主アカウントと同じメールアドレスを使って招待する必要があるので、そちらもご注意ください。
+重要：これまでにAppsFlyerのアカウント作成に使用していないメールアドレスを使用してください。広告主からの招待にも、同じメールアドレスが使用されていることを確認してください。
 
 </Accordion>
 
 <div id="how-can-i-update-my-integration" />
 
-<Accordion title="連携設定を更新したい場合には？">
+<Accordion title="連携内容を更新するには、どうすればよいですか？">
 
-<Anchor target="_blank" href="/partners/ja/docs/integration-requests-for-partners">こちら</Anchor>で必要な更新内容をご覧いただき、それぞれの案内に従ってください。
+<Anchor target="_blank" href="/partners/ja/docs/integration-requests-for-partners">こちら</Anchor>で必要な更新内容を確認し、記載されている手順に従ってください。
+
+該当する更新内容がない場合は、<Anchor target="_blank" href="https://files.readme.io/fdc0cc0d6ff35e06535dc5cc94b4aed0901a94031a4306fa29f744d4521086d7-34951742603025.gif">パートナーアシスタントウィジェット</Anchor>からAppsFlyerにお問い合わせください。連携のPIDと、依頼内容を記載してください。
 
 </Accordion>
 
 <div id="how-do-i-change-the-login-email-of-the-account" />
 
-<Accordion title="アカウントのログインメールアドレスを変更するにはどうしたらいいですか？">
+<Accordion title="アカウントのログイン用メールアドレスを変更するには、どうすればよいですか？">
 
 <Anchor target="_blank" href="/partners/ja/docs/integration-requests-for-partners#create-update-partner-dashboard-login-email">こちらの手順</Anchor>に従ってください。
 
@@ -60,89 +62,97 @@ AppsFlyerと新しく連携を行うには、広告主から招待してもら�
 
 <div id="i-cant-add-an-app-to-the-dashboard" />
 
-<Accordion title="管理画面に広告主のアプリを追加することができません">
+<Accordion title="ダッシュボードでアプリが見つからない、または追加できません">
 
-**アプリ検索**の画面にアプリが追加されない場合、以下のポイントを確認してください。
+［**アプリ検索**］画面にアプリを追加できない場合は、以下を確認してください。
 
-* 広告主がそのアプリを広告主アカウント上に追加済みであること
-* 広告主がそのアプリにおいて、ご自身のアドネットワークとの連携を有効にしていること
-
-</Accordion>
-
-<div id="i-dont-see-the-app-on-my-dashboard" />
-
-<Accordion title="管理画面に広告主のアプリが表示されません">
-
-| 理由 | 解決策 |
-| --- | --- |
-| 広告主が、あなたのアドネットワークに対して適切な権限を付与していないからです。 | 広告主に連絡し、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#アドネットワークの権限">こちらの手順</Anchor>に従ってあなたのアドネットワークに対する権限を有効にするよう依頼してください。 |
+* 広告主が管理画面にアプリを追加していること
+* 広告主がそのアプリと自社ネットワークとの連携を有効にし、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#アドネットワークの権限">必要な権限</Anchor>を付与していること
 
 </Accordion>
 
 <div id="the-integration-with-the-app-isnt-active-in-the-dashboard-when-it-definitely-should-be-active" />
 
-<Accordion title="アプリとの連携が有効になっているなはずなのに、管理画面上で有効と表示されていません">
+<Accordion title="有効になっているはずのアプリ連携が、管理画面では無効と表示されます">
 
-| 理由 | 解決策 |
+| 原因 | 対処方法 |
 | --- | --- |
-| 広告主ではなく、代理店によって連携が有効にされているからです。アドネットワークの連携設定は、広告主アカウント上で設定されたもののみが、アドネットワークアカウント上で表示されます。 | これ以上の操作は必要ありません。設定内容は確認できませんが、代理店が連携設定を有効にしているのであれば計測やポストバックは正常に機能します。 |
+| 広告主ではなく、代理店が連携を有効にしています。アドネットワーク側で連携設定を確認できるのは、広告主（アプリ所有者）が設定した場合のみです。 | 追加の対応は不要です。代理店が連携を有効にしていれば、アトリビューションとポストバックは正常に動作します。 |
 
 </Accordion>
 
 <div id="im-not-receiving-password-recovery-emails" />
 
-<Accordion title="パスワード再設定のメールが届きません。">
+<Accordion title="パスワード再設定用のメールが届きません">
 
-1. まずは迷惑メールフォルダを確認してください。
-2. 使用しているブラウザのキャッシュをクリアする化、別のブラウザソフトを使ってAppsFlyerへアクセスしてください。
-3. お手数ですが、再度パスワードのリセットを行ってください。（前回の作業から30分以上待ってください。）
+1. 迷惑メールフォルダーを確認してください。
+2. ブラウザのキャッシュを削除するか、別のブラウザでAppsFlyerを開いてください。
+3. 前回のリクエストから少なくとも20分待ってから、パスワードの再設定をもう一度お試しください。
+4. それでもパスワード再設定用のメールが届かない場合は、<Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">パートナーアシスタントウィジェット</Anchor>でメールアドレスの状態を確認してください。
 
 </Accordion>
 
 <div id="how-do-i-enable-the-appsflyer-audience-integration" />
 
-<Accordion title="AppsFlyerとのAudiences連携を有効にしたい場合にはどうしたらいいですか？">
+<Accordion title="AppsFlyerのAudiences連携を有効にするには、どうすればよいですか？">
 
-1. Audiences連携の実装を要求している広告主の了承を得てください。
-3. 内容を確認後、リクエストが承認された場合には順次連携を進行させていただきます。
+1. Audiences連携の実装について、広告主の承認を得てください。
+2. 広告主の担当CSMにメールを送信し（メールアドレスは広告主に確認してください）、**あわせて**<Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">パートナーアシスタントウィジェット</Anchor>からAppsFlyerのPartner Solutionsチームにお問い合わせください。
+3. 依頼が承認され次第、連携を進めます。
 
 </Accordion>
 
 <div id="how-do-i-enable-advanced-privacy" />
 
-<div id="Why-can-t-advertisers-find-my-account" />
+<Accordion title="高プライバシーモード（AP）のポストバックを有効にするには、どうすればよいですか？">
 
-<Accordion title="高プライバシーポストバックの連携を行うにはどうしたらいいですか？">
-
-<Anchor target="_blank" href="/partners/ja/docs/self-serve-integration-management-for-ad-networks#高プライバシーとskanのポストバック">こちらの手順</Anchor>に従ってください。
+<Anchor target="_blank" href="/partners/ja/docs/self-serve-integration-management-for-ad-networks#高プライバシーモードapとskanのポストバック">こちらの手順</Anchor>に従ってください。
 
 </Accordion>
 
-* <Anchor target="_blank" href="/partners/ja/docs/getting-started-onboarding-guide-for-ad-networks#統合検証期間">統合検証期間</Anchor>
+<div id="Why-can-t-advertisers-find-my-account" />
 
+<Accordion title="広告主が自社のアカウントを見つけられないのはなぜですか？">
 
-<div id="partner-permissions" />
+アドネットワークのアカウントがPartner Marketplaceに表示されない場合は、連携が完了していないか、連携の審査期間中である可能性があります。詳しくは、以下の記事をご覧ください。
 
-## パートナー権限
+* <Anchor target="_blank" href="/partners/ja/docs/self-serve-integration-management-for-ad-networks?query=self%20serve">アドネットワーク向けのセルフサービス連携管理</Anchor>（連携が未完了の場合）
+* <Anchor target="_blank" href="/partners/ja/docs/getting-started-onboarding-guide-for-ad-networks#連携の審査期間">連携の審査期間</Anchor>
 
-<div id="what-are-the-partner-permissions" />
+代理店アカウントについてサポートが必要な場合は、<Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">パートナーアシスタントウィジェット</Anchor>からAppsFlyerにお問い合わせください。
+
+</Accordion>
 
 <div id="why-don-t-i-see-event-data-on-the-dashboard" />
 
-<Accordion title="パートナー権限とは？">
+<Accordion title="ダッシュボードにイベントデータが表示されないのはなぜですか？">
 
-広告主は、アドネットワーク(パートナー)との連携設定を行う権限をそのアドネットワーク自体に付与することができます。
+ダッシュボードにイベントデータを表示するには、広告主がアプリ内イベントの集計データへのアクセス権限を付与する必要があります。この権限が有効になっていない場合、イベントデータは表示されません。
 
-パートナーは、広告主が設定したパートナー連携を編集および変更する権限を持っている場合、キャンペーン設定をテストできます。
+<Image align="center" alt="截屏2025-12-01 15.03.05.png" src="https://files.readme.io/3a0c4a4f28c27479b0927ab33c97a46f1ad58963424c2368fd002af38f22ae81-42824303171601.png" width="578px" />
 
-付与可能な権限は以下です。(広告主側の契約内容によって異なります）：
+</Accordion>
 
-* 連携設定の変更（広告主アカウント上）
-* アプリ内イベントのポストバック設定
+<div id="partner-permissions" />
+
+## パートナーの権限
+
+<div id="what-are-the-partner-permissions" />
+
+<Accordion title="パートナーの権限には、どのようなものがありますか？">
+
+広告主は、パートナーに、そのパートナーとの連携を設定する権限を付与できます。
+
+広告主が設定した連携内容を編集・変更する権限があれば、パートナーはキャンペーン設定をテストできます。
+
+付与できる権限は、以下のとおりです（広告主のアカウントによって異なります）。
+
+* 連携パラメータの設定
+* アプリ内イベントポストバックの設定
 * リテンションレポート
-* Protect360 管理画面
+* Protect360ダッシュボード
 
-詳細は、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#permissions-tab">アドネットワークへの権限付与</Anchor>のページを参照してください。
+詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#permissions-tab">アドネットワークへの権限付与ガイド</Anchor>をご覧ください。
 
 </Accordion>
 
@@ -150,299 +160,290 @@ AppsFlyerと新しく連携を行うには、広告主から招待してもら�
 
 <Accordion title="広告主との連携を設定できません">
 
-| 理由 | 解決策 |
+| 原因 | 対処方法 |
 | --- | --- |
-| 広告主が、連携設定を行う権限をあなたのアドネットワークに対して付与していないからです。 | 以下の権限があなたのアドネットワークに対して付与されているかどうか、広告主へ確認を依頼してください：<ul><li>アドネットワークへの権限付与（メインのトグル）</li><li>連携を設定</li><li>アプリ内イベントポストバックの設定</li></ul> |
-
-</Accordion>
-
-<div id="the-advertiser-cant-grant-permissions-to-ad-network-team-members" />
-
-<Accordion title="広告主がアドネットワークのチームメンバーへ権限を付与できません">
-
-| 理由 | 解決策 |
-| --- | --- |
-|  | まずはあなたのパートナーアカウントのチームメンバーアカウントとして、そのメールアドレスを新しく追加してください。そして、追加後に広告主へ再度作業を依頼してください。<br /><br />**注記：** 注：新しいチームメンバーをパートナーアカウントに追加できるのは、アカウント管理者と関連する管理機能を持ったチームメンバーのみです。 |
+| 広告主から、連携を設定する権限が付与されていません。 | 以下の権限が付与されていることを確認するよう、広告主に依頼してください。<ul><li>アドネットワークの権限（全体を制御するトグル）</li><li>連携の設定</li><li>アプリ内イベントポストバックの設定</li></ul> |
 
 </Accordion>
 
 <div id="what-about-agency-permissions" />
 
-<Accordion title="代理店の権限はどうですか？">
+<Accordion title="代理店の権限については、どこで確認できますか？">
 
-マーケティング担当が付与できる代理店の権限については<Anchor target="_blank" href="/partners/ja/docs/getting-started-agency-onboarding#マーケティング担当者からの権限を得るとはどういうことですか">こちらを参照</Anchor>ください。
+広告主が代理店に付与する権限については、<Anchor target="_blank" href="/partners/ja/docs/getting-started-agency-onboarding#広告主からの権限付与で可能になること">こちら</Anchor>をご覧ください。
+
+</Accordion>
+
+<div id="why-can-t-i-redirect-users-to-a-designated-landing-page" />
+
+<Accordion title="指定したランディングページにユーザーをリダイレクトできないのはなぜですか？">
+
+広告を見たユーザーがアプリをインストールするまでの体験は、広告主のブランドに対する印象に影響することがあります。そのため、ランディングページへのリダイレクトは、広告主の<Anchor target="_blank" href="/marketers/ja/docs/set-up-your-domain-redirect-allowlist">ドメインリダイレクト許可リスト</Anchor>に登録されているドメインに限定されています。
+
+許可リストは広告主が管理しています。特定のランディングページを使用するには、ページのURLを広告主に共有し、そのドメインを許可リストに追加するよう依頼してください。
 
 </Accordion>
 
 <div id="data---postbacks-and-reports" />
 
-## データ：ポストバックとレポート
+## データ ｜ ポストバックとレポート
 
 <div id="how-long-does-it-take-for-results-to-appear-in-the-dashboard" />
 
-<div id="why-can-t-i-redirect-users-to-a-designated-landing-page" />
+<Accordion title="成果がダッシュボードに表示されるまで、どのくらいかかりますか？">
 
-<Accordion title="管理画面に配信結果が反映されるまでには、どれくらい時間が掛かりますか？">
+インストールは、発生から2分以内にダッシュボードに表示されます。
 
-インストールの情報は、インストール発生から最長2分以内には管理画面上に表示されます。
-
-インストールとアプリ内イベントの情報は。15分以内に各種レポートデータ内に記載されます。
-
-</Accordion>
-
-<div id="i-cant-see-the-event-value-or-revenue-in-the-event-postback-or-on-the-dashboard" />
-
-<Accordion title="管理画面やイベントのポストバックにおいて、イベントの収益のデータやイベント値 (event_value) の情報が表示されません">
-
-<table><thead><tr><th>理由</th><th>解決策</th></tr></thead><tbody><tr><td>1. イベントポストバックの設定に、収益に関するマクロが含まれていないからです。</td><td> </td></tr><tr><td>2. AppsFlyerから送信されるイベントポストバックデータに、収益データが含まないよう設定されているからです。</td><td><ul><li>アプリの連携設定画面への権限が付与されているのであれば、<ol><li>AppsFlyer管理画面 左メニュー <strong>連携</strong> &gt; <strong>連携済みパートナー</strong>へ移動し、アドネットワークを選択します。</li><li> <strong>連携</strong>タブ内にある<strong>アプリ内イベントポストバック</strong>のセクションで、マッピングされているイベントの一覧を確認してください。</li><li>関連するイベントの<strong>収益値を送信</strong>の箇所で、<strong>イベント値も収益も送信する</strong>の選択肢を選んで設定を保存してください。</li></ol></li><li>もしも連携設定の権限を持っていないのであれば、広告主に<a href="/marketers/ja/docs/set-up-an-integrated-partner#アドネットワークの権限" target="_blank">アドネットワークへの権限付与作業</a>を依頼してください。  </li></ul></td></tr><tr><td>3. 広告主が、あなたのアドネットワークと収益に関する情報を共有しないよう設定しているからです。</td></tr></tbody></table>
-
-<Anchor target="_blank" href="/marketers/ja/docs/in-app-event-postback-configuration#ポストバックに含めるデータ">イベントデータの送信と想定シナリオの詳細については、こちらを参照してください。</Anchor>
-
-</Accordion>
-
-<div id="im-not-receiving-inapp-event-postbacks" />
-
-<Accordion title="アプリ内イベントのポストバックが届きません">
-
-| 理由 | 解決策 |
-| --- | --- |
-|  |  |
-|  | 対象イベントが正しく発火しており、またアプリ内イベントのポストバック設定が正しく行われているかどうか、広告主（もしくは代理店）へ確認してください。 |
-|  |  |
-|  |  |
-
-</Accordion>
-
-<div id="click-data-is-missing-in-the-postback" />
-
-<Accordion title="ポストバックにクリックデータがありません">
-
-| 理由 | 解決策 |
-| --- | --- |
-|  | クリックパラメータとその値がクリックアトリビューションURLに含まれていることを確認してください。 |
-|  |  |
-|  |  |
+インストールとアプリ内イベントのデータは、15分以内にレポートに表示されます。
 
 </Accordion>
 
 <div id="there-are-missing-dashboard-parameters-in-the-postback" />
 
-<Accordion title="ポストバックにダッシュボードのパラメーターが含まれていません">
+<Accordion title="管理画面のパラメータが、ポストバックに含まれていません">
 
-| 理由 | 解決策 |
+| 原因 | 対処方法 |
 | --- | --- |
-|  | <ul><li>アプリの連携設定画面への権限が付与されているのであれば、</li><li>もしも連携設定の権限を持っていないのであれば、広告主に<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#アドネットワークの権限">アドネットワークへの権限付与作業</Anchor>を依頼してください。</li></ul> |
+| 広告主が、管理画面のパラメータに値を設定していません。 | <ul><li>アプリの設定にアクセスできる場合：<ol><li>AppsFlyerの管理画面で［**連携済みパートナー**］を開き、自社のロゴをクリックします。</li><li>［**連携**］タブで該当するパラメータを探し、値を確認します。</li><li>値が設定されていない場合は、広告主に入力を依頼してください。</li></ol></li><li>アプリの設定にアクセスできない場合は、広告主に<Anchor target="_blank" href="/marketers/ja/docs/set-up-an-integrated-partner#アドネットワークの権限">アドネットワークの権限を有効にする</Anchor>よう依頼してください。</li></ul> |
 
 </Accordion>
 
 <div id="servertoserver-event-data-from-the-advertiser-is-missing-or-incorrect" />
 
-<Accordion title="広告主からのサーバー間 (S2S) イベントデータが見つからない / 正しくありません">
+<Accordion title="広告主からのS2Sイベントデータがない、または正しくありません">
 
-| 理由 | 解決策 |
+| 原因 | 対処方法 |
 | --- | --- |
-|  |  |
+| 広告主が、AppsFlyerへのS2Sデータ送信を正しく設定していません。 | 広告主に連絡し、設定を確認するよう依頼してください。 |
 
 </Accordion>
 
 <div id="im-not-receiving-reengagement-postbacks" />
 
-<Accordion title="リエンゲージメントポストバックが届きません">
+<Accordion title="リエンゲージメントのポストバックを受信できません">
 
-| 理由 | 解決策 |
+| 原因 | 対処方法 |
 | --- | --- |
-|  |  |
-|  |  |
-| リターゲティングパラメーターがクリック計測リンクに含まれていないため、リアトリビューションがAppsFlyerで記録されません。 |  |
+| AppsFlyer側のシステムで、リエンゲージメントのポストバックが無効になっています。 | <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">パートナーアシスタントウィジェット</Anchor>から、AppsFlyer側のシステムでリエンゲージメントのポストバックが有効になっているか、確認を依頼してください。 |
+| ポストバックテンプレートに、リエンゲージメントを識別するフラグが含まれていません。 | <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">パートナーアシスタントウィジェット</Anchor>から、識別子がない場合は追加するよう依頼してください。 |
+| クリックのアトリビューションURLにリターゲティングのパラメータが含まれていないため、AppsFlyerでリアトリビューションを記録できません。 | クリックのアトリビューションURLに、`is_retargeting=true`パラメータが追加されていることを確認してください。 |
 
 </Accordion>
 
 <div id="im-not-receiving-reattribution-postbacks" />
 
-<Accordion title="リアトリビューションポストバックが届きません">
+<Accordion title="リアトリビューションのポストバックを受信できません">
 
-| 理由 | 解決策 |
+| 原因 | 対処方法 |
 | --- | --- |
-|  |  |
-| リターゲティングパラメーターがクリック計測リンクに含まれていないため、リアトリビューションがAppsFlyerで記録されません。 |  |
+| ポストバックテンプレートに、リアトリビューションを識別するフラグが含まれていません。 | <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">パートナーアシスタントウィジェット</Anchor>から、リアトリビューションの識別子を追加するよう依頼してください。 |
+| クリックのアトリビューションURLにリターゲティングのパラメータが含まれていないため、AppsFlyerでリアトリビューションを記録できません。 | クリックのアトリビューションURLに、`is_retargeting=true`パラメータが追加されていることを確認してください。 |
 
 </Accordion>
 
 <div id="im-not-receiving-correct-event-identifiers-on-event-postbacks" />
 
-<Accordion title="イベントポストバックで正しいイベント識別子が届きません">
+<Accordion title="イベントポストバックで、正しいイベント識別子を受信できません">
 
-| 理由 | 解決策 |
+| 原因 | 対処方法 |
 | --- | --- |
-|  |  |
-|  | ユーザーがまだアプリを持っていない場合は... |
+| アプリ内イベントポストバックに、マクロ`(mapped-iae)`が組み込まれていません。 | <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">パートナーアシスタントウィジェット</Anchor>から、マクロの組み込みを依頼してください。依頼には、以下の情報を含めてください。<ul><li>pidまたはアドネットワークのメールアドレス</li><li>パートナー側のイベント識別子を受け取るパラメータ</li></ul>詳しくは、<Anchor target="_blank" href="/partners/ja/docs/postback-macros-for-ad-networks#ポストバックマクロ">ポストバックマクロ</Anchor>をご覧ください。 |
+| 広告主または代理店が、パートナー側のイベント識別子を正しく設定していないか、設定自体を行っていません。 | クリックのアトリビューションURLに`af_prt`が含まれている場合：<br /><br />代理店に、管理画面でパートナー側のイベント識別子が正しく設定されているか確認するよう依頼してください。<br /><br />含まれていない場合：<br /><br />広告主に、管理画面でパートナー側のイベント識別子が正しく設定されているか確認するよう依頼してください。 |
 
 </Accordion>
 
 <div id="i-cant-see-campaignlevel-data-for-nonattributed-traffic-on-postbacks" />
 
-<Accordion title="ポストバックで成果に紐づいていないトラフィックのキャンペーンレベルのデータが確認できません">
+<Accordion title="自社にアトリビューションされていないトラフィックのキャンペーン単位のデータが、ポストバックに含まれていません">
+
+広告主がすべての流入元のトラフィックについてポストバックの送信を許可していても、AppsFlyerは、他のパートナーにアトリビューションされたキャンペーン単位のデータを共有しません。
 
 </Accordion>
 
 <div id="i-cant-export-reports" />
 
-<div id="install-postbacks-arent-sent-to-my-servers" />
-
 <Accordion title="レポートをエクスポートできません">
 
-| 理由 | 解決策 |
+| 原因 | 対処方法 |
 | --- | --- |
-|  |  |
-|  | 使用しているブラウザのキャッシュをクリアして再度お試しいただくか、別のブラウザソフトを使用してレポートをエクスポートしてください。 |
-
-</Accordion>
-
-<div id="i-cant-download-a-report-i-get-a-message-that-the-report-quota-has-exceeded" />
-
-<Accordion title="レポートをダウンロードできず、レポートの最大数を超えたというメッセージが表示されます">
+| 指定する日付範囲が広いほど、生成されるファイルのサイズが大きくなります。大きなファイルは、ダウンロードに時間がかかる場合があります。 | レポートの日付範囲を短くしてください。 |
+| ブラウザのキャッシュが多すぎると、リクエストが送信されない場合があります。 | ブラウザのキャッシュを削除して再度お試しいただくか、別のブラウザからレポートをエクスポートしてください。 |
 
 </Accordion>
 
 <div id="test-installs-dont-appear-in-the-dashboard" />
 
-<Accordion title="テストインストールが管理画面に反映されない">
+<Accordion title="テストインストールがダッシュボードに表示されません">
 
-広告主と一緒にインストール計測のテストをしてもAppsFlyerの管理画面上にインストールが表示されない場合には：
+テストアプリで連携テストを正しく行うには、対象プラットフォームのガイドに従ってください。
 
-1. テストに使用している端末を、広告主がホワイトリストに登録していることを確認してください。
-2. S2Sでの確率論的モデリングを使用してキャンペーンを実施する場合には、連携が正しく行われているかどうかをAppsFlyerと確認する必要があります。詳細は担当PDMまでお問い合わせください。
+* <Anchor target="_blank" href="/partners/ja/docs/android-integration-testing-for-ad-networks">アドネットワーク向けAndroid連携テスト</Anchor>
+* <Anchor target="_blank" href="/partners/ja/docs/ios-integration-testing-for-ad-networks">アドネットワーク向けiOS連携テスト</Anchor>
+
+広告配信するアプリで連携テストを行う場合は、<Anchor target="_blank" href="/partners/ja/docs/test-marketer-campaign-integration-with-the-ad-network">こちらのガイド</Anchor>に従い、広告主がテストに使用するデバイスを許可リストに登録していることを確認してください。
 
 </Accordion>
 
-ポストバックがサーバーに送信されていないと思われる場合には：
+<div id="install-postbacks-arent-sent-to-my-servers" />
 
-* ポストバックのエンドポイントがアクティブな状態であることを確認してください。
-* ポストバックのエンドポイントが正しいかどうかを確認してください。修正が必要な場合には、担当PDMまでお問い合わせください。
+<Accordion title="インストールのポストバックが自社サーバーに送信されません">
 
+ポストバックが自社サーバーに送信されていないと思われる場合は、以下を確認してください。
+
+* ポストバックのエンドポイントが有効であること
+* iOSユーザーについては、<Anchor target="_blank" href="/partners/ja/docs/advanced-privacy-guide-postback-macros-for-ad-networks">高プライバシーモード（AP）のポストバック連携</Anchor>が完了していることを確認してください。
+
+</Accordion>
 
 <div id="inapp-event-postbacks-arent-sent-to-my-servers" />
 
-<Accordion title="アプリ内イベントのポストバックがサーバーに送信されない。">
+<Accordion title="アプリ内イベントのポストバックが自社サーバーに送信されません">
 
-アプリ内イベントのポストバック設定は、広告主アカウント（もしくは代理店アカウント）管理画面上であなたのアドネットワークの設定画面において行われている必要があります。
+ポストバックが自社サーバーに送信されていないと思われる場合は、以下を確認してください。
 
-* まずは広告主または代理店へ、イベントのポストバック設定を有効にするよう依頼してください。
-* 広告主がアプリ内イベントのポストバック設定権限を付与している場合には、 **連携**タブ内の**アプリ内イベントポストバック**が有効になっていることを確認してください。
+* ポストバックのエンドポイントが有効で、アクセス可能であること
+* iOSユーザーについては、<Anchor target="_blank" href="/partners/ja/docs/advanced-privacy-guide-postback-macros-for-ad-networks">高プライバシーモード（AP）のポストバック連携</Anchor>が完了していることを確認してください。
 
 </Accordion>
 
 <div id="i-cant-see-the-inapp-events-postback-setup-of-agencies" />
 
-<Accordion title="代理店で設定したアプリ内イベントポストバックが確認できません">
+<Accordion title="代理店が設定したアプリ内イベントポストバックを確認できません">
 
-広告ネットワークは、広告主アカウント上で行われた連携設定を確認することができますが、**代理店アカウント上で行われた設定は確認できません**。そのため、代理店がアプリ内イベントをネットワークにマッピングしてポストバックを設定すると、そのイベントは代理店に対してはアクティブですが、広告ネットワークではこのセクションは非アクティブと見なされます。
+アドネットワークは、広告主が行った連携設定は確認できますが、**代理店が行った設定は確認できません**。そのため、代理店がアドネットワークに送信するポストバックのアプリ内イベントをマッピングしても、代理店側では有効になっている一方、アドネットワーク側ではこのセクションが無効として表示されます。
 
 <div id="example" />
 
 > 📄 **例**
 >
-> Yuval氏は、**Sonnet**アドネットワークにとっての広告主である、**com.fused**というアプリのマーケターです。彼は、Sonnetに成果が紐付いたユーザーが購入イベントを行ったときに発火するaf\_purchaseイベントをSonnetにマッピングしています。
-> **com.fused**の代理店権限を付与されている**Sava**という代理店も、同じく**Sonnet**の連携設定を行っており、**af\_completeregistration** のポストバックを行うよう設定を行っています。
+> Yuvalは、**Sonnet**アドネットワークを利用する**com.fused**アプリの広告主です。 Yuvalは、Sonnetにアトリビューションされたユーザーが購入したときに、**af\_purchase**イベントをポストバックとしてSonnetに送信するようマッピングします。
+> **com.fused**へのアクセス権限を持つ代理店**Sava**も、**Sonnet**の設定を行い、**af\_completeregistration**イベントをポストバックとして送信するようマッピングします。
 >
-> **Sonnet**がパートナーアカウントで**com.fused**の管理画面に入ると、**af\_purchase**のイベントのみがマッピングされているのが確認でき、**af\_completeregistration**はマッピングされていません。しかし、**Sava**に成果が紐付いたユーザーが**af\_completeregistration**のイベントを行うと、**Sonnet**に対してイベントがポストバックされます。
+> **Sonnet**が**com.fused**のダッシュボードにログインすると、自社への送信がマッピングされているイベントとして**af\_purchase**のみが表示され、**af\_completeregistration**は表示されません。それでも、**Sava**にアトリビューションされたユーザーが登録を行うと、**af\_completeregistration**イベントは**Sonnet**に送信されます。
 
 </Accordion>
 
 <div id="click-data-is-missing" />
 
-<Accordion title="クリックデータがない">
+<Accordion title="クリックデータがありません">
 
-ポストバックデータの中にクリックに関するデータが見つからない場合は、AppsFlyerの計測リンクに、ポストバックで返送するべき全てのデータが含まれていることを確認してください。詳細は<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters">計測リンクガイド</Anchor>を参照してください。
+ポストバックにクリックデータが含まれていない場合は、ポストバックで受信したいデータがすべてAppsFlyerのリンクに含まれていることを確認してください。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/about-link-structure-and-parameters">アトリビューションリンクガイド</Anchor>をご覧ください。
 
-広告主側で全データのポストバックを受信するようにアドネットワークの連携設定を行った場合、そのアドネットワークに紐付けられていないインストール経由で発生したイベントのポストバックには、クリックデータは含まれません。
+広告主が、すべてのポストバックをアドネットワークに送信するよう設定している場合、そのアドネットワークにアトリビューションされていないイベントのポストバックには、クリックデータは含まれません。
 
 </Accordion>
 
 <div id="revenue-data-is-missing" />
 
-<Accordion title="収益データがない">
+<Accordion title="収益データがありません">
 
-ポストバックの中で収益データが欠落しているか、「N/A」と表示される場合には次の2つの理由が考えられます。
+広告主からのポストバックに収益データがない、またはN/Aと表示される場合、以下の2つの原因が考えられます。
 
-* 広告主が収益データは共有しないよう設定している。
-* 広告主が正しく収益の情報を実装できていない。
-
-</Accordion>
-
-<div id="i-see-installs-in-appsflyer-but-not-on-my-internal-servers" />
-
-<Accordion title="AppsFlyer上ではインストールが発生しているが、媒体側のサーバー上にはない">
-
-AppsFlyerの計測リンクを、リダイレクトURLとしてあなたのサーバーに設置する必要があります。次に、アドネットワーク側の独自の計測リンクを使用して、完全はテストを実施してください。
-
-自身のアドネットワーク側の計測リンクのパラメータがAppsFlyer側の計測リンクにマッピングされていることを確認してください。
+* 広告主が収益データを共有しないことを選択している。
+* 広告主がアプリ内イベントを正しく定義していない。
 
 </Accordion>
 
 <div id="dashboard-data-is-missing" />
 
-<div id="how-can-i-investigate-fraud-from-appsflyer-dashboard" />
+<Accordion title="ダッシュボードのデータがありません">
 
-<Accordion title="管理画面上にデータがない">
-
-もしもあなたのアドネットワークが連携において各種IDやキーの入力を必要とするのに対し、広告主側（もしくは代理店側）で入力がされていなかった場合、AppsFlyerからのポストバックがアドネットワーク側のサーバーによって受信を拒否されることがあります。ポストバックデータをサーバーに送信できないため、結果的にデータがサーバー上にないのです。
+ネットワークとの連携に認証情報やキーが必要であるにもかかわらず、広告主がそれらを設定していない場合、AppsFlyerからのポストバックはネットワーク側のサーバーでブロックされます。データをサーバーに送信できないため、データが欠落します。
 
 
-この場合、管理画面にはデータが表示されますが、サーバーには表示されません。広告主（もしくは代理店）は、アドネットワークによっては**連携タブの**一般設定のセクションにある、ID、キー、トークンなどの情報を連携時に入力する必要があることがあります。
+この場合、ダッシュボードにはデータが表示されますが、自社サーバーには届きません。広告主は、［**連携**］タブの［**一般設定**］セクションに、必要な認証情報、キー、トークンを追加してください。
 
-広告主がアドネットワークとの連携を設定する際に必要な認証情報またはキーを提供していることを確認してください。
+広告主が自社のアドネットワークとの連携を設定する際に、必要な認証情報やキーを入力していることを確認してください。
 
 </Accordion>
 
 <div id="data-from-the-advertiser-is-missing-or-incorrect" />
 
-<div id="why-do-clicks-and-impressions-get-capped" />
+<Accordion title="広告主のデータがない、または正しくありません">
 
-<Accordion title="広告主からのデータが見つからない / 正しくない。">
+広告主との連携をテストしても、インストールやアプリ内イベントなどのデータが確認できない場合は、以下の対応を行ってください。
 
-広告主と一緒に連携をテストするも、インストール、アプリ内イベントのデータが利用できない場合には、以下のステップに従ってください。
-
-* どの広告主においても問題が発生した場合には、担当のPDMまでお問い合わせください。
-* 問題が１つの広告主のみ、もしくは一部の広告主に限られる場合には：
-  * 広告主がアプリにAppsFlyerのSDKを実装していることを確認してください。
-  * 広告主がアプリにAppsFlyerのSDKを正しく実装していることを確認してください。
-
-</Accordion>
-
-<div id="there-is-a-discrepancy-on-click-data-between-appsflyer-and-our-platform" />
-
-<div id="why-was-my-test-install-rejected-from-attribution" />
-
-<Accordion title="AppsFlyerと当社のプラットフォーム間でクリックデータに乖離があります">
-
-| 問題 | 解決策 |
-| --- | --- |
-|  |  |
-| クリックキャッピング |  |
-|  |  |
-|  |  |
-|  | N/A |
+* どの広告主でも問題が発生する場合は、担当のPDMに連絡してください。
+* 特定の広告主でのみ問題が発生する場合は、以下を確認してください。
+  * 広告主がアプリにAppsFlyer SDKを実装していること
+  * SDKが正しく実装されていること
 
 </Accordion>
 
 <div id="my-agency-account-doesnt-show-skan-data" />
 
-<div id="what-detection-methods-are-used-to-detect-install-rejections" />
+<Accordion title="代理店アカウントにSKANデータが表示されません">
 
-<Accordion title="代理店アカウントに SKAN データが表示されません">
+<strong>キャンペーン名が正しいことを確認してください。</strong>代理店のSKAdNetworkダッシュボードにキャンペーンを表示するには、SKAdNetworkで設定するキャンペーン名に自社の代理店識別子を含め、以下の順で構成します。
 
-<strong>キャンペーン名が正しく設定されていることを確認してください。</strong>代理店のSKAdNetwork管理画面からキャンペーンを確認するには、以下の通り、SKAdNetworkで設定されたキャンペーン名に代理店の識別子を含める必要があります。
+自社の*af\_prt* + アンダースコア（\_） + 自社の命名規則に従ったキャンペーン名
+
+たとえば、*af\_prt*が*greatagency*の場合、キャンペーン名は*greatagency\_StreamKarxxxxxx*のようになります。
+
+<Anchor target="_blank" href="/partners/ja/docs/getting-started-agency-onboarding#skadnetworkを利用する代理店キャンペーン">SKANキャンペーンの詳細</Anchor>
 
 </Accordion>
 
 <div id="anti-fraud-protect360" />
 
-## Protect360
+## 不正対策（Protect360）
 
-不正なトラフィックを配信するサイト運営者とさらに調査し、そのようなサイト運営者との連携についてデータに基づいた決定を下すことができます。
+<div id="how-can-i-investigate-fraud-from-appsflyer-dashboard" />
 
+<Accordion title="AppsFlyerの管理画面で不正を調査するには、どうすればよいですか？">
 
-<Anchor target="_blank" href="/partners/ja/docs/test-marketer-campaign-integration-with-the-ad-network">正しくテストするには、</Anchor>こちらの手順に従ってください。
+ブロックされたデータを確認できるのは、広告主からProtect360とローデータレポートへのアクセス権限を付与されている場合のみです。
 
-<div data-zendesk-anchors="account-and-dashboard=%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%A8%E7%AE%A1%E7%90%86%E7%94%BB%E9%9D%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01HKW6K6RFAEX8SKMAWSCKC3AD=%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%A8%E7%AE%A1%E7%90%86%E7%94%BB%E9%9D%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 h_01HKW6K6RF7M3YBCAE2QWDKP81=i-want-to-become-an-integrated-partner h_01HKW6K6RF4ZFY3YDW0KR1TQP2=how-can-i-update-my-integration h_01HKW6K6RF7JAC8MKMZGS8K01C=how-do-i-change-the-login-email-of-the-account h_01HKW6K6RFEDYV0T3019THZHF7=i-cant-add-an-app-to-the-dashboard h_01HKW6K6RF3RRTYQ8CJ453NM30=i-dont-see-the-app-on-my-dashboard h_01HKW6K6RF81BHWCAERR50QY1E=the-integration-with-the-app-isnt-active-in-the-dashboard-when-it-definitely-should-be-active h_01HKW6K6RFTBAJ1Y2HJTR3GKFD=im-not-receiving-password-recovery-emails h_01HKW6K6RFQ37XXGMVY7N3AP16=how-do-i-enable-the-appsflyer-audience-integration h_01HKW6K6RF50HWPS1E3KPYWQN0=how-do-i-enable-advanced-privacy partner-permissions=%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E6%A8%A9%E9%99%90 h_01HW8J4Q9J83ANG3VX2T2V0JMH=%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E6%A8%A9%E9%99%90 h_01HKW6K6RFRJXJ0JF5MPJ5SKZY=what-are-the-partner-permissions h_01HKW6K6RFX8V6AFKNBJBFZAK0=i-cant-configure-the-integration-with-the-advertiser h_01HKW6K6RFRQK1SFK8Z864RGTK=the-advertiser-cant-grant-permissions-to-ad-network-team-members h_01HKW6K6RFJ54162BJFWAW36DJ=what-about-agency-permissions data-postbacks-and-reports=%E3%83%87%E3%83%BC%E3%82%BF%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%81%A8%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 h_01HKW6K6RFHBVQMMWZYCE0VWB6=%E3%83%87%E3%83%BC%E3%82%BF%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%81%A8%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 h_01HKW6K6RF53FWYZJDYGJ3GWA8=how-long-does-it-take-for-results-to-appear-in-the-dashboard h_01HKW6K6RG99YJX6001R22KQVQ=i-cant-see-the-event-value-or-revenue-in-the-event-postback-or-on-the-dashboard h_01HKW6K6RGF9SCX7SBED6095R1=im-not-receiving-inapp-event-postbacks h_01HKW6K6RGZSQAZERA875QC5PC=click-data-is-missing-in-the-postback h_01HKW6K6RGV4FJ6B0HDV0N4P37=there-are-missing-dashboard-parameters-in-the-postback h_01HKW6K6RG9Y6J5RW4AYQABX95=servertoserver-event-data-from-the-advertiser-is-missing-or-incorrect h_01HKW6K6RGV8TEJ1N6MQFMXSXX=im-not-receiving-reengagement-postbacks h_01HKW6K6RGWXBDPEFQ2T2019Y5=im-not-receiving-reattribution-postbacks h_01HKW6K6RGKQY5YS1V1PVE97ZK=im-not-receiving-correct-event-identifiers-on-event-postbacks h_01HKW6K6RGJFD51XTBBSTMAW92=i-cant-see-campaignlevel-data-for-nonattributed-traffic-on-postbacks h_01HKW6K6RG401RK36GVWGX1JNP=i-cant-export-reports h_01HKW6K6RGYB3WF4EJZSQKKMK1=i-cant-download-a-report-i-get-a-message-that-the-report-quota-has-exceeded h_01HKW6K6RGGD3BQR36R971C952=test-installs-dont-appear-in-the-dashboard h_01HKW6K6RGR8GM3GBSNW5SE502=inapp-event-postbacks-arent-sent-to-my-servers h_01HKW6K6RGZ8J5RTYX5CZED36R=i-cant-see-the-inapp-events-postback-setup-of-agencies h_01HKW6K6RGCRPTK1B78JH94WR4=%E4%BE%8B h_01HKW6K6RGN804BA8SSTNP6SGG=click-data-is-missing h_01HKW6K6RG5HCS5XXTWJF42D89=revenue-data-is-missing h_01HKW6K6RGHGSC26XF43SE7HJY=i-see-installs-in-appsflyer-but-not-on-my-internal-servers h_01HKW6K6RGEYF4VZZTQW2BPMPN=dashboard-data-is-missing h_01HKW6K6RGWAEAP4YV4AWDVRKW=data-from-the-advertiser-is-missing-or-incorrect h_01HKW6K6RH2RWH5R9S8K0YRNVW=there-is-a-discrepancy-on-click-data-between-appsflyer-and-our-platform h_01HKW6K6RH18CM36N29K2QGXB7=my-agency-account-doesnt-show-skan-data h_01HKW6K6RHWS457Q0DAKK0R1Q6=protect360" />
+1. 広告主からProtect360へのアクセス権限が付与されると、管理画面の［データのエクスポート］ページから、ブロックされたインストールやアプリ内イベントのレポートをダウンロードできます。詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/protect360-raw-data-reports#report-types">レポートの種類</Anchor>をご覧ください。
+2. ローデータレポートでは、以下を行えます。
+   * ブロック理由と詳細理由の確認
+   * サイトで絞り込み、不正が多く発生しているサイトIDを確認
+
+不正トラフィックを送信しているパブリッシャーとさらに調査を進め、十分な情報に基づいて、そのパブリッシャーとの取引を判断できます。
+
+詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/protect360-anti-fraud-guide">不正対策</Anchor>をご覧ください。
+
+</Accordion>
+
+<div id="why-do-clicks-and-impressions-get-capped" />
+
+<Accordion title="インプレッションやクリックに上限制御が適用されるのはなぜですか？">
+
+AppsFlyerのProtect360は、広告エンゲージメントに上限制御を適用するかどうかを判断する際に、複数のパラメータを評価します。評価対象には、インプレッション数とクリック数、コンバージョン率（CVR）、検出された異常の割合、通常想定されるアクティビティの変動、業種や地域ごとの基準値などが含まれます。上限制御のアルゴリズムは動的に変化し、傾向の変化を反映するために1時間ごとに再計算されます。
+
+上限制御が発動すると、Protect360は、現在の24時間サイクルが終了するまで、対象アプリに対するそのアドネットワークのインプレッションまたはクリックをブロックします。上限に達した後に発生したインプレッションやクリックは、AppsFlyerに記録されず、アトリビューションの対象にもなりません。
+
+上限への到達を避けるには、成果に見合わないほど大量の広告エンゲージメントが発生しているキャンペーンやパブリッシャーの配信を一時停止してください。
+
+詳しくは、以下をご覧ください。
+
+* <Anchor target="_blank" href="/partners/ja/docs/protect360-for-integrated-partners#インプレッションの受け付け制限キャッピング">インプレッションとクリックの上限制御</Anchor>
+* <Anchor target="_blank" href="/partners/ja/docs/protect360-for-integrated-partners#faq">上限制御に関するFAQ</Anchor>
+
+</Accordion>
+
+<div id="why-was-my-test-install-rejected-from-attribution" />
+
+<Accordion title="テストインストールのアトリビューションがブロックされたのはなぜですか？">
+
+AppsFlyerの不正対策システムは、個々のインストールやインストールのグループ（クラスター）の分析など、複数の保護レイヤーを用いてインストールを評価します。インストールのグループは、パブリッシャー、メディアソース、アプリなどの単位で集計され、統計モデルや機械学習アルゴリズムで評価されます。
+
+各グループを全体として評価します。あるグループが高い統計的信頼度で不正と判定された場合、一見正当に見えるインストールを含め、そのグループ内のすべてのインストールが不正に分類されます。このような評価が必要なのは、大量の不正なアクティビティに正当なインストールを混ぜ、不正検出の手掛かりを薄めてブロックを回避しようとする手口が一般的なためです。
+
+デフォルトでは、受信したすべてのインストールが本番のトラフィックとして扱われます。テストインストールをProtect360の不正対策アルゴリズムによる評価の対象から除外するには、テストインストールを行う前に、使用するデバイスをテストデバイスとして登録する必要があります。
+
+手順は、<Anchor target="_blank" href="/marketers/ja/docs/registering-test-devices">テストデバイスの登録</Anchor>をご覧ください。
+
+</Accordion>
+
+<div id="what-detection-methods-are-used-to-detect-install-rejections" />
+
+<Accordion title="インストールのブロックには、どの検出方法が使われていますか？">
+
+イベントがブロックされた理由を詳しく把握するには、そのブロックに紐づく不正の詳細理由を確認してください。この情報は、広告主から付与されたアクセス権限に応じて、Protect360のレポートとダッシュボードでも確認できます。
+
+詳しくは、<Anchor target="_blank" href="/marketers/ja/docs/protect360-raw-data-reports#ブロック理由">Protect360のブロック理由</Anchor>をご覧ください。
+
+</Accordion>
+
+<div data-zendesk-anchors="account-and-dashboard=%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%A8%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%89 h_01HKW6K6RFAEX8SKMAWSCKC3AD=%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%A8%E3%83%80%E3%83%83%E3%82%B7%E3%83%A5%E3%83%9C%E3%83%BC%E3%83%89 h_01HKW6K6RF7M3YBCAE2QWDKP81=i-want-to-become-an-integrated-partner h_01HKW6K6RF4ZFY3YDW0KR1TQP2=how-can-i-update-my-integration h_01HKW6K6RF7JAC8MKMZGS8K01C=how-do-i-change-the-login-email-of-the-account h_01HKW6K6RFEDYV0T3019THZHF7=i-cant-add-an-app-to-the-dashboard h_01HKW6K6RF81BHWCAERR50QY1E=the-integration-with-the-app-isnt-active-in-the-dashboard-when-it-definitely-should-be-active h_01HKW6K6RFTBAJ1Y2HJTR3GKFD=im-not-receiving-password-recovery-emails h_01HKW6K6RFQ37XXGMVY7N3AP16=how-do-i-enable-the-appsflyer-audience-integration h_01HKW6K6RF50HWPS1E3KPYWQN0=how-do-i-enable-advanced-privacy Why-can%27t-advertisers-find-my-account%3F=Why-can-t-advertisers-find-my-account h_01HW8HSMSX2RJZQ6ABXE4WRW00=Why-can-t-advertisers-find-my-account why-don%E2%80%99t-i-see-event-data-on-the-dashboard=why-don-t-i-see-event-data-on-the-dashboard h_01KDHYCJ8W5A32MBP183F448TZ=why-don-t-i-see-event-data-on-the-dashboard partner-permissions=%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E6%A8%A9%E9%99%90 h_01HW8J4Q9J83ANG3VX2T2V0JMH=%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%AE%E6%A8%A9%E9%99%90 h_01HKW6K6RFRJXJ0JF5MPJ5SKZY=what-are-the-partner-permissions h_01HKW6K6RFX8V6AFKNBJBFZAK0=i-cant-configure-the-integration-with-the-advertiser h_01HKW6K6RFJ54162BJFWAW36DJ=what-about-agency-permissions why-can%E2%80%99t-i-redirect-users-to-a-designated-landing-page=why-can-t-i-redirect-users-to-a-designated-landing-page h_01KDHYT69MCT665SQ39EY3T1ZF=why-can-t-i-redirect-users-to-a-designated-landing-page data-postbacks-and-reports=%E3%83%87%E3%83%BC%E3%82%BF--%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%81%A8%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 h_01HKW6K6RFHBVQMMWZYCE0VWB6=%E3%83%87%E3%83%BC%E3%82%BF--%E3%83%9D%E3%82%B9%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%81%A8%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88 h_01HKW6K6RF53FWYZJDYGJ3GWA8=how-long-does-it-take-for-results-to-appear-in-the-dashboard h_01HKW6K6RGV4FJ6B0HDV0N4P37=there-are-missing-dashboard-parameters-in-the-postback h_01HKW6K6RG9Y6J5RW4AYQABX95=servertoserver-event-data-from-the-advertiser-is-missing-or-incorrect h_01HKW6K6RGV8TEJ1N6MQFMXSXX=im-not-receiving-reengagement-postbacks h_01HKW6K6RGWXBDPEFQ2T2019Y5=im-not-receiving-reattribution-postbacks h_01HKW6K6RGKQY5YS1V1PVE97ZK=im-not-receiving-correct-event-identifiers-on-event-postbacks h_01HKW6K6RGJFD51XTBBSTMAW92=i-cant-see-campaignlevel-data-for-nonattributed-traffic-on-postbacks h_01HKW6K6RG401RK36GVWGX1JNP=i-cant-export-reports h_01HKW6K6RGGD3BQR36R971C952=test-installs-dont-appear-in-the-dashboard h_01HKW6K6RGZ0F4J75RSR94S0ZP=install-postbacks-arent-sent-to-my-servers h_01HKW6K6RGR8GM3GBSNW5SE502=inapp-event-postbacks-arent-sent-to-my-servers h_01HKW6K6RGZ8J5RTYX5CZED36R=i-cant-see-the-inapp-events-postback-setup-of-agencies h_01HKW6K6RGCRPTK1B78JH94WR4=%E4%BE%8B h_01HKW6K6RGN804BA8SSTNP6SGG=click-data-is-missing h_01HKW6K6RG5HCS5XXTWJF42D89=revenue-data-is-missing h_01HKW6K6RGEYF4VZZTQW2BPMPN=dashboard-data-is-missing h_01HKW6K6RGWAEAP4YV4AWDVRKW=data-from-the-advertiser-is-missing-or-incorrect h_01HKW6K6RH18CM36N29K2QGXB7=my-agency-account-doesnt-show-skan-data protect360=%E4%B8%8D%E6%AD%A3%E5%AF%BE%E7%AD%96protect360 h_01HKW6K6RHWS457Q0DAKK0R1Q6=%E4%B8%8D%E6%AD%A3%E5%AF%BE%E7%AD%96protect360 h_01HKW6K6RHK2ZP0XHY5MWAGM42=how-can-i-investigate-fraud-from-appsflyer-dashboard h_01HKW6K6RHFV096ST796K53XQC=why-do-clicks-and-impressions-get-capped h_01KDJ4WS2ZGDM6RSCP1QHXBVJC=why-was-my-test-install-rejected-from-attribution h_01KDJ4WS2Z1CWENMY875E22QCE=what-detection-methods-are-used-to-detect-install-rejections" />

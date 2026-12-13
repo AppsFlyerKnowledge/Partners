@@ -16,107 +16,121 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2022-04-25T14:41:12Z'
-  edited_at: '2026-10-14T09:38:18Z'
+  edited_at: '2026-11-12T12:06:54Z'
   id: 5688918701073
   locale: ja
   section: Ad network onboarding
   section_id: 6551058566033
   url: https://support.appsflyer.com/hc/ja/articles/5688918701073
 ---
-> **概要**：概要： 会社とそのサービス、ソリューションに関する情報を載せるPartner Marketplaceのプロフィールページを作成しましょう。
+> **概要**：会社情報や提供するサービス・ソリューションを掲載し、Partner Marketplaceのプロフィールページを充実させます。
 
-<div id="note" />
+<div id="compliance-standards" />
+
+<div id="media--links" />
+
+<div id="partner-information" />
 
 <div id="overview" />
 
 ## 概要
 
-AppsFlyerのPartner Marketplaceは、広告主が新しいアドネットワークやマーケティングプラットフォームを見つけることができる場所です。
+AppsFlyerのPartner Marketplaceでは、広告主が新たな連携先となるアドネットワーク、代理店、各種プラットフォームを探せます。広告主が十分な情報に基づいて連携先を選べるよう、プロフィールを作成し、できるだけ詳しい情報を掲載してください。
 
-| パートナーの全プロフィール | パートナーの一部プロフィール |
+| 情報が充実したパートナープロフィール | 一部の情報のみを掲載したパートナープロフィール |
 | --- | --- |
-| [![partner-full-details.png](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png)](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) |  |
+| ![partner-full-details.png](https://files.readme.io/439cfb2013a3d154fbe7f602f9e2cd1012570bb9684a7bacba034c7286bea6ca-21537838013201.png) | ![一部の情報のみを掲載したパートナープロフィールの例3](https://files.readme.io/6e7b2e7c7febf0ce3f315aab7d5de0b12d228cc54c8c88ac0e714832dac5e318-21537838036625.png) |
 
-Partner
+**会社情報を追加・編集するには、次の手順を実行します。**
 
-<div id="general" />
+1. AppsFlyerで、右上のドロップダウンメニューをクリックします。
+2. <strong>［Partner setup（パートナー設定）］</strong>を選択します。
 
-## 概要
+<Image align="center" alt="パートナー" src="https://files.readme.io/30d89cac0f595b2202f4125b111b501a901f0883a9f241dc3ded73a01ab0ee2d-16157066059153.png" />
 
-このセクションの情報は既存のAppsFlyerとの連携情報や計測データに基づいており、適宜変更されます。
+> 📘 **注意**
+>
+> 現在保存されている下書きは、以下の手順でプレビューできます。
+>
+> * 右下の<strong>［Preview draft（下書きをプレビュー）］</strong>をクリックします。
 
-* パートナータイプ
-* 連携範囲
-* 配信地域
-* アプリのカテゴリとサブカテゴリ
+## ［General（基本情報）］
 
-<div id="profile" />
+このセクションの情報は、AppsFlyerでの現在の設定や利用状況に基づいて随時更新されます。
 
-## プロフィール
+* パートナーの種類
+* 連携で対応している機能
+* トラフィックの地域
+* 業種のカテゴリとサブカテゴリ
 
-自社の企業情報の詳細を追加または編集してください。（ロゴ画像(必須)、説明(必須)、ウェブサイトのURL、対応言語など））
+## ［Profile（プロフィール）］
 
-Partner Marketplace内の自社ページを潜在顧客にとってより魅力的なものにするために、できるだけ多くの情報を提供し、すべての項目を記入することをお勧めします。
+会社情報を追加・編集します。会社ロゴ（必須）、会社説明（必須）、Webサイト、サポート対応言語などを入力してください。
 
-<div id="your-offering" />
+見込み顧客にできるだけ多くの情報を伝え、Partner Marketplaceで自社の魅力をアピールできるよう、すべての項目を入力することをお勧めします。
 
-## 提供サービス
+## ［Your offering（提供サービス）］
 
-Parner Marketplace上での見つけやすさを向上させるために、できるかぎり多くの情報を追加することをおすすめします。
+提供するサービスの詳細を追加します。 Partner Marketplaceで見つけてもらいやすくするため、できるだけ多くの情報を追加することをお勧めします。
 
-<div id="overview-1" />
+### ［Overview（概要）］
 
-### 概要
+* **［Type of services you offer（提供するサービスの種類）］：** <Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#supported-capabilities">対応機能</Anchor>の一覧から、最大3種類を選択します。
+* **［Search tags（検索タグ）］：** 広告主が機能で検索した際に見つけてもらえるよう、キーワードやフレーズを最大5つ追加します。キーワードやフレーズを1つ入力するたびに、Enterキーを押してください。
+* **［Offering highlights（サービスの特長）］：** サービスの特長を箇条書きで入力します。
+* **［Offering description（サービスの詳細）］：** サービスについて詳しく説明します。
 
 <Image align="center" alt="partner offering.png" src="https://files.readme.io/67444ccc29c930e8e4322fb999288e459b93c6189bfae9d11821f7cebdc9bb65-21120457390993.png" />
 
-<div id="characteristics" />
+### ［Characteristics（サービスの特性）］
 
-### 特徴
+サービスに関する情報を入力します。広告主がPartner Marketplaceを検索する際の絞り込み条件として使われるため、該当する項目はすべて選択してください。
 
-自社サービスに関する情報を記載してください。
-
-* 課金形態
-* 対応している広告タイプ
-* トラフィックの種類
-* サービスタイプ
-* サポートされているプラットフォーム
-* コンプライアンス基準
+* **［Pricing models（課金モデル）］：** 料金に関する条件を詳しく入力します。
+* **［Supported ad types（対応する広告の種類）］：** 対応している広告の種類をすべて選択します。
+* **［Traffic types（トラフィックの種類）］：** ［Non-incentivized（インセンティブなし）］、［Incentivized（インセンティブあり）］、［Preload（プリロード）］から、該当するものを選択します。
+* **［Service types（サービスの提供形態）］：** ［Managed（運用代行型）］または［Self-served（セルフ運用型）］を選択します。
+* **［Supported platforms（対応プラットフォーム）］：** 対応しているプラットフォームをすべて選択します。
+* **［Compliance standards（準拠する基準）］：** 準拠している基準を選択します。
 
 <Image align="center" alt="" src="https://files.readme.io/f1b09efb8d30971a57eccbd22bec78ead2021ee230fa34f19c643d29247dc01f-21120473538321.png" />
 
-<div id="sales" />
+### ［Sales（販売条件）］
 
-### 営業
-
-販売条件の詳細を入力してください。
+サービスの販売条件として、以下を入力します。
 
 * 利用規約へのリンク
-* 最低出稿金額
+* サービスの利用に必要な最低予算
 
-<div id="marketing-collateral" />
+### ［Marketing collateral（マーケティング資料）］
 
-### 概要資料
-
-提供しているサービスの追加情報を追加してください。
+サービスに関する追加のマーケティング情報を掲載します。
 
 * 画像
-* 紹介資料
-* 成功事例
+* マーケティングキット
+* 顧客の成功事例
 * 動画
+
+<div id="save-your-changes" />
+
+<div id="tip" />
+
+<div id="note" />
 
 <div id="contacts" />
 
-## Contacts/連絡先
+## ［Contacts（連絡先）］
 
-* **注：**
-* ヒント
+広告主がPartner Marketplaceから<Anchor target="_blank" href="/marketers/ja/docs/partner-integrations#contact-details">自社に連絡する方法</Anchor>として、以下のいずれかを選択します。
 
-<div id="offices" />
+* **［Sales contact（営業窓口）］：** AppsFlyerが広告主に代わって送信する紹介メールの宛先を入力します。メールアドレスは必須です。広告主がPartner Marketplaceの自社の詳細ページで<strong>［Introduce me（紹介を依頼）］</strong>をクリックすると、このメールが送信されます。   
+  **注意：** 連絡先が入力されていない場合、Partner Marketplaceの<strong>［Introduce me（紹介を依頼）］</strong>ボタンはグレー表示になります。
+* **［Link to your landing page（ランディングページへのリンク）］：** ユーザーをランディングページに直接誘導することもできます。このオプションを選択すると、広告主には<strong>［Contact Partner（パートナーに問い合わせ）］</strong>ボタンが<strong>［Introduce me（紹介を依頼）］</strong>ボタンの代わりに表示されます。クリックすると、指定したURLに移動します。  
+  **ヒント：** 自社で流入を計測するため、リンクにUTMパラメータを追加してください。
 
-## オフィス
+## ［Offices（拠点）］
 
-自社のオフィスの一覧です。  
-**注記：** 注意：この情報は、Partner Marketplace上には表示されません。
+自社の拠点の一覧です。  
+**注意：** この情報はPartner Marketplaceには表示されません。
 
-<div data-zendesk-anchors="overview::987e0cc4=%E6%A6%82%E8%A6%81 h_01HJ5S1AYH8F3M8XQG57YKQYNE=%E6%A6%82%E8%A6%81 h_01HJ5RVB4AA65W8XHW6HS1FTQ4=%E6%A6%82%E8%A6%81 general=%E6%A6%82%E8%A6%81-1 h_01HJ5RA05DJYW8BEMA9WGX63MH=%E6%A6%82%E8%A6%81-1 additional=%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB h_01HJ5RA05DDHPRWT9BXB0WSEC1=%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB your-offering=%E6%8F%90%E4%BE%9B%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9 h_01HJ5RA05D07MSH7RTCGEDPKCK=%E6%8F%90%E4%BE%9B%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9 overview=%E6%A6%82%E8%A6%81-2 h_01HJ5RA05DSR29XHT9JVCM5EST=%E6%A6%82%E8%A6%81-2 characteristics=%E7%89%B9%E5%BE%B4 h_01HJ5RA05D16NSC7RPVKV505CY=%E7%89%B9%E5%BE%B4 sales=%E5%96%B6%E6%A5%AD h_01HJ5RA05EM56DHM2TZ4V6XJJT=%E5%96%B6%E6%A5%AD marketing-collateral=%E6%A6%82%E8%A6%81%E8%B3%87%E6%96%99 h_01HJ5RA05E0FRHZSFY9QJ9DG19=%E6%A6%82%E8%A6%81%E8%B3%87%E6%96%99 contacts=contacts%E9%80%A3%E7%B5%A1%E5%85%88 h_01HJ5RA05DFHP3N6VKR4QX7EPH=contacts%E9%80%A3%E7%B5%A1%E5%85%88 offices=%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9 h_01HJ5RA05DXGVHVCDXHZ0FKY6Y=%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9" />
+<div data-zendesk-anchors="overview::987e0cc4=%E6%A6%82%E8%A6%81 h_01HJ5S1AYH8F3M8XQG57YKQYNE=%E6%A6%82%E8%A6%81 h_01HJ5RVB4AA65W8XHW6HS1FTQ4=%E6%B3%A8%E6%84%8F general=general%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1 h_01HJ5RA05DJYW8BEMA9WGX63MH=general%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1 additional=profile%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB h_01HJ5RA05DDHPRWT9BXB0WSEC1=profile%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB your-offering=your-offering%E6%8F%90%E4%BE%9B%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9 h_01HJ5RA05D07MSH7RTCGEDPKCK=your-offering%E6%8F%90%E4%BE%9B%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9 overview=overview%E6%A6%82%E8%A6%81 h_01HJ5RA05DSR29XHT9JVCM5EST=overview%E6%A6%82%E8%A6%81 characteristics=characteristics%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E7%89%B9%E6%80%A7 h_01HJ5RA05D16NSC7RPVKV505CY=characteristics%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E7%89%B9%E6%80%A7 sales=sales%E8%B2%A9%E5%A3%B2%E6%9D%A1%E4%BB%B6 h_01HJ5RA05EM56DHM2TZ4V6XJJT=sales%E8%B2%A9%E5%A3%B2%E6%9D%A1%E4%BB%B6 marketing-collateral=marketing-collateral%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%B3%87%E6%96%99 h_01HJ5RA05E0FRHZSFY9QJ9DG19=marketing-collateral%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%B3%87%E6%96%99 contacts=contacts%E9%80%A3%E7%B5%A1%E5%85%88 h_01HJ5RA05DFHP3N6VKR4QX7EPH=contacts%E9%80%A3%E7%B5%A1%E5%85%88 offices=offices%E6%8B%A0%E7%82%B9 h_01HJ5RA05DXGVHVCDXHZ0FKY6Y=offices%E6%8B%A0%E7%82%B9" />

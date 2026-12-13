@@ -11,4 +11,4 @@ x-zendesk:
   type: section
   url: https://support.appsflyer.com/hc/ja/sections/34732438397841
 ---
-- [Getting started—onboarding guide for analytics partners](/docs/getting-started-onboarding-guide-for-analytics-partners)
+- [分析パートナー向け ｜ 利用開始ガイド](/docs/getting-started-onboarding-guide-for-analytics-partners)
