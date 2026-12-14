@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-12-19T12:25:07Z'
-  edited_at: '2026-08-18T00:41:08Z'
+  edited_at: '2026-12-09T14:45:57Z'
   id: 115005874869
   locale: pt
   section: Platforms for ad networks
