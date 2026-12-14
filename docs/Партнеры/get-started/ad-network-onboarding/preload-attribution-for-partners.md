@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2023-05-15T09:45:55Z'
-  edited_at: '2026-10-19T14:35:41Z'
+  edited_at: '2026-12-10T14:31:02Z'
   id: 15321350340241
   locale: ru
   section: Ad network onboarding
@@ -24,7 +24,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Информация о компании
+## Обзор
 
 Благодаря поддержке решений AppsFlyer для атрибуции предварительной загрузки партнеры по предварительной загрузке могут атрибутировать установки приложения к кампаниям предварительной загрузки. Кампании предварительной загрузки используются, когда приложение устанавливается на устройство партнером по предварительной загрузке либо на заводе, либо при активации устройства (когда пользователь впервые включает устройство).
 
@@ -57,4 +57,4 @@ x-zendesk:
 3. Свяжитесь с командой решений для партнеров AppsFlyer через виджет поддержки чтобы завершить интеграцию и при необходимости настроить постбэки.  
    **Примечание**: Узнайте, какие макросы постбэков поддерживаются для метода предварительной загрузки в <Anchor target="_blank" href="/marketers/ru/docs/measure-preload-campaigns-with-google-play-install#постбэки-для-партнеров-по-предварительной-загрузке">Google PAI</Anchor> и <Anchor target="_blank" href="/partners/ru/docs/postback-macros-for-ad-networks">AppsFlyer referrer/файле манифеста Android</Anchor>.
 
-<div data-zendesk-anchors="organic-search-attribution=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01HQFFB20SKDVW1X3ECMZCZQW0=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 set-up-preload-attribution=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8 h_01HQFFB20S6KJH3PBF5N2190TJ=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8" />
+<div data-zendesk-anchors="organic-search-attribution=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HQFFB20SKDVW1X3ECMZCZQW0=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 set-up-preload-attribution=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8 h_01HQFFB20S6KJH3PBF5N2190TJ=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8" />

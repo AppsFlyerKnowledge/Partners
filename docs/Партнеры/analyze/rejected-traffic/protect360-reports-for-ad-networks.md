@@ -13,7 +13,7 @@ x-zendesk:
     - Protect360
     - Ad Networks
   created_at: '2022-02-08T14:53:48Z'
-  edited_at: '2026-09-02T00:36:13Z'
+  edited_at: '2026-12-10T14:29:23Z'
   id: 4420246395793
   locale: ru
   section: Rejected traffic
@@ -42,7 +42,7 @@ x-zendesk:
 * Данные поступают в формате CSV в бакет партнера по UA/ретаргетингу.
 * Содержит измерения и метрики, относящиеся к рекламной сети (то есть очищенные от всех измерений, не относящихся к рекламной сети).
 * Доступно через <Anchor target="_blank" href="/partners/ru/docs/data-locker-for-partners">Data Locker for Partners</Anchor>.
-* Актуальность данных: <Anchor target="_blank" href="/marketers/ru/docs/about-data-freshness-and-timezone-support#ad-revenue">Ежедневно, то есть данные за день 0 поступают в день 1</Anchor>. Данные записываются ежедневно в 07:00 <Anchor target="_blank" href="/marketers/ru/docs/about-data-freshness-and-timezone-support#daily">по времени UTC</Anchor> в h=23 вашего бакета Data Locker.
+* Актуальность данных: <Anchor target="_blank" href="/marketers/ru/docs/about-data-freshness-and-timezone-support#ad-revenue">Ежедневно, то есть данные за день 0 поступают в день 1</Anchor>. Данные записываются ежедневно в 07:00 <Anchor target="_blank" href="/marketers/ru/docs/about-data-freshness-and-timezone-support#daily">по времени UTC</Anchor> в h=23 вашего бакета Data Locker.  .
 * Включенные приложения: один отчет содержит данные по всем приложениям.
 
 <div id="report-types" />
@@ -53,24 +53,24 @@ x-zendesk:
 
 <Accordion title="Заблокированные клики и показы">
 
-Этот отчет содержит агрегированные данные о кликах и показах, которые блокируются из-за ограничения или по любой другой причине.  
+Этот отчет содержит агрегированные данные о кликах и показах, которые блокируются из-за ограничения или по любой другой причине.  .
 
 <div id="report-structure-fieldsdimensions" />
 
 #### Структура отчета: Поля/измерения
 
-| **Поле** | **Специфика** |
+| **Поле** | **Примечания** |
 | --- | --- |
-| app\_id (идентификатор приложения) | Идентификатор приложения на платформе AppsFlyer. |
-| site\_id (идентификатор сайта) | Идентификатор ID, который определяет паблишера, показывающего рекламу. |
+| app\_id | Идентификатор приложения на платформе AppsFlyer. |
+| site\_id | Идентификатор ID, который определяет паблишера, показывающего рекламу. |
 | дата | Заблокированная дата |
-| agency (агентство) | <ul><li>Агентство, которое привело трафик через эту рекламную сеть.</li><li>Возвращается как null, если агентство не задействовано.</li></ul> |
+| agency | <ul><li>Агентство, которое привело трафик через эту рекламную сеть.</li><li>Возвращается как null, если агентство не задействовано.</li></ul> |
 
 <div id="report-structure-metrics" />
 
 #### Структура отчета: метрики
 
-| **Поле** | **Специфика** |
+| **Поле** | **Примечания** |
 | --- | --- |
 | number\_of\_blocked\_clicks | Общее число заблокированных кликов сети |
 | number\_of\_blocked\_impressions | Общее число заблокированных показов сети |
@@ -89,9 +89,9 @@ x-zendesk:
 
 #### Структура отчета: поля/измерения
 
-| **Поле** | **Специфика** |
+| **Поле** | **Примечания** |
 | --- | --- |
-| время\_события |  |
+| event\_time |  |
 | original\_url |  |
 | failed\_signing\_reason | Например:<ul><li>Недопустимая подпись</li><li>Отсутствующая подпись</li><li>Просроченная подпись</li><li>Истек срок действия секретного ключа</li></ul> |
 | is\_blocking\_enabled | Относится к режиму конфигурации <Anchor target="_blank" href="/partners/ru/docs/click-signing-for-ad-networks">API подписи кликов</Anchor>:<ul><li>TRUE — если включено.</li><li>FALSE — только для отчета.</li><li>Не включено в отчет, если отключено.</li></ul> |

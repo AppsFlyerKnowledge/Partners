@@ -14,7 +14,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-11-21T07:36:24Z'
-  edited_at: '2026-09-02T00:38:48Z'
+  edited_at: '2026-12-10T14:31:56Z'
   id: 115005709185
   locale: ru
   section: Platforms for ad networks
@@ -65,7 +65,7 @@ https://app.appsflyer.com/{app_id}?pid=mediaName_int&clickid={transaction_id}&af
 | --- | --- |
 | `https://app.appsflyer.com/{app_id}?` | Конечная точка AppsFlyer<br /><br />app\_id = уникальный идентификатор приложения — представляет собой идентификатор продвигаемого приложения |
 | pid= | Имя медиаисточника, объединенное с \_int для идентификации интегрированных сетей. Пример: mediaName\_int |
-| c= | Доступно только в <Anchor target="_blank" href="/marketers/ru/docs/about-data-locker-advanced-reports">расширенных отчётах</Anchor>. |
+| c= | Название кампании |
 
 Ниже приведена полная ссылка атрибуции после добавления дополнительных макросов Everflow:
 
@@ -77,7 +77,7 @@ https://app.appsflyer.com/com.appsflyer?pid=mediaName_int&clickid={transaction_i
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * Для моделей стоимости кампании, отличных от CPI, обновите параметр **&af\_cost\_model=**, указав соответствующую модель. Пример:  CPA, CPC
 > * Если вы уже являетесь партнером AppsFlyer и сейчас переходите на Everflow с другой платформы, обязательно добавьте `&af_additional_postback=1` в свои ссылки атрибуции.
@@ -92,7 +92,7 @@ https://app.appsflyer.com/com.appsflyer?pid=mediaName_int&clickid={transaction_i
 
 <div id="note-1" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > * Ниже приведено объяснение того, как форматировать постбэки по установкам и событиям в приложении для платформы Everflow.
 > * В приведенных ниже постбэках необходимо передать AppsFlyer ваш пользовательский домен Everflow вместо  [everflow\_domain\_placeholder].

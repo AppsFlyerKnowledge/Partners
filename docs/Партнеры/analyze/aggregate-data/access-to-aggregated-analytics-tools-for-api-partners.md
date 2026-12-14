@@ -17,7 +17,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2020-02-17T10:50:10Z'
-  edited_at: '2026-10-19T14:33:29Z'
+  edited_at: '2026-12-10T14:28:53Z'
   id: 360005854857
   locale: ru
   section: Aggregate data
@@ -34,7 +34,7 @@ x-zendesk:
 
 Рекламодатели могут предоставлять следующие разрешения на уровне приложения:
 
-| Тип разрешения | Инструмент отчетности | Характеристики и ограничения |
+| Тип разрешения | Инструмент отчетности | Ограничения |
 | --- | --- | --- |
 | Отчетность по агрегированной аналитике | <Anchor target="_blank" href="/marketers/ru/docs/cohort-analytics-via-data-locker">Когортные аналитические данные через Data Locker</Anchor> | Данные кампаний X Ads недоступны для API-партнеров из-за ограничений со стороны X Ads. |
 | Отчетность SKAN | <ul><li><Anchor target="_blank" href="/marketers/ru/docs/skan-aggregated-performance-report-api">Отчетность по эффективности SKAN</Anchor></li><li><Anchor target="_blank" href="/marketers/ru/docs/skan-aggregated-postback-arrival-date-api">Агрегированная отчетность о постбэках SKAN</Anchor></li></ul> | -- |
@@ -42,7 +42,7 @@ x-zendesk:
 
 <div id="considerations" />
 
-### Соображения
+### Учитывайте следующее
 
 * **С точки зрения рекламодателя**
   * Рекламодатели могут предоставлять API-партнерам разрешения, перечисленные в приведенной выше таблице.
@@ -66,11 +66,11 @@ x-zendesk:
 2. Найдите партнера и выберите его.
 3. Нажмите **Настроить интеграцию**. Вы будете перенаправлены на страницу настройки интеграции.
 4. На вкладке **Доступ к API** включите одно или несколько разрешений. Выберите один из вариантов:
-   * **Отчетность по агрегированной аналитике**
+   * **Агрегированная аналитическая отчетность**
    * **Отчетность SKAdNetwork** (для приложений iOS, не относится к Data Locker)
 5. Нажмите **Сохранить доступ к API**.
 6. Сообщите партнеру, что вы включили необходимый доступ к API.
 
 </Accordion>
 
-<div data-zendesk-anchors="api-access-permissions=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-api h_01HGG3N6KVF9MCQRW8594YG0HV=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-api considerations=%D1%81%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01HT2J7ZFVDA812R35948XXEM1=%D1%81%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F h_01KZXND2TWVKK51RH3JWNMFENK=%D1%81%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F" />
+<div data-zendesk-anchors="api-access-permissions=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-api h_01HGG3N6KVF9MCQRW8594YG0HV=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B0-api considerations=%D1%83%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B5%D0%B5 h_01HT2J7ZFVDA812R35948XXEM1=%D1%83%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B5%D0%B5 h_01KZXND2TWVKK51RH3JWNMFENK=%D1%83%D1%87%D0%B8%D1%82%D1%8B%D0%B2%D0%B0%D0%B9%D1%82%D0%B5-%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B5%D0%B5" />

@@ -14,7 +14,7 @@ x-zendesk:
     - Ad Networks
     - Data Management
   created_at: '2018-04-30T08:08:25Z'
-  edited_at: '2026-08-18T00:39:34Z'
+  edited_at: '2026-12-10T14:30:08Z'
   id: 360000807629
   locale: ru
   section: Provide data
@@ -36,7 +36,7 @@ AppsFlyer получает данные о вовлечении (кликах и
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Для SRN данные принимаются через специализированные API
 

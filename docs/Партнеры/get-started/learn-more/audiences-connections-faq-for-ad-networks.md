@@ -16,7 +16,7 @@ x-zendesk:
     - Audience Segmentation
     - Ad Networks
   created_at: '2023-11-27T08:25:39Z'
-  edited_at: '2026-10-19T14:36:10Z'
+  edited_at: '2026-12-10T14:31:31Z'
   id: 20459388348305
   locale: ru
   section: Learn more
@@ -93,7 +93,7 @@ x-zendesk:
 
 <Accordion title="Файл сжат?">
 
-№
+Нет.
 
 </Accordion>
 

@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - SKAdNetwork (SKAN)
   created_at: '2022-12-26T15:03:54Z'
-  edited_at: '2023-03-05T14:40:58Z'
+  edited_at: '2026-12-10T14:29:52Z'
   id: 11705009866001
   locale: ru
   section: End-user privacy
@@ -37,7 +37,7 @@ API возвращает данные в виде вложенного JSON. С�
 
 Чтобы использовать API, попросите своего разработчика следовать инструкциям <Anchor target="_blank" href="https://dev.appsflyer.com/hc/reference/overview">API схемы CV SKAN для рекламных сетей</Anchor>. Для получения списка ключей и их описания нажмите 200 в симуляторе.
 
-**Внимание**:
+**Примечание**:
 
 * Диапазон значений CV:
   * SKAN 4 окно 1 точное значение: 0-63.

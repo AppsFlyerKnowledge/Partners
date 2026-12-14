@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-12-19T12:25:07Z'
-  edited_at: '2026-10-19T14:36:44Z'
+  edited_at: '2026-12-10T14:32:03Z'
   id: 115005874869
   locale: ru
   section: Platforms for ad networks
@@ -39,10 +39,10 @@ x-zendesk:
 
 Ниже приведена базовая ссылка атрибуции AppsFlyer с подробным объяснением каждого макроса:
 
-| Базовый URL-адрес AppsFlyer | Description(Описание) |
+| Базовый URL-адрес AppsFlyer | Описание |
 | --- | --- |
 | https://app.appsflyer.com | Конечная точка AppsFlyer |
-| app\_id (идентификатор приложения) | Уникальный идентификатор приложения — динамическое значение, изменяемое для каждого продвигаемого приложения |
+| app\_id | Уникальный идентификатор приложения — динамическое значение, изменяемое для каждого продвигаемого приложения |
 | pid | Имя медиаисточника с добавлением \_int для идентификации интегрированных сетей |
 | c | Название кампании |
 
@@ -167,28 +167,28 @@ https://app.appsflyer.com/com.appsflyer?pid=partnername_int&clickid={transaction
 
 <div id="finalizing-your-registration" />
 
-## Завершение регистрации
+## Завершаем вашу регистрацию
 
-* Если у вас есть интеграция с AppsFlyer, свяжитесь с нами через <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">виджет помощи партнерам</Anchor>.
+* Если у вас есть интеграция с AppsFlyer, свяжитесь с нами через <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">виджет помощника для партнеров</Anchor>.
 * Если у вас нет интеграции с AppsFlyer, заполните заявку на регистрацию рекламного партнера <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">здесь</Anchor>.
 
 <div id="mapping-of-appsflyer-parameters-and-hubscale-macros" />
 
 ## Сопоставление параметров AppsFlyer и макросов Hubscale
 
-| Параметры AppsFlyer | Макросы Hubscale | Обзор |
+| Параметры AppsFlyer | Макросы Hubscale | Описание |
 | --- | --- | --- |
 | pid | pub\_id | Название медиаисточника — для интегрированных партнеров  <br />и не должно изменяться. <Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#partner-id-pid-parameter">Подробнее</Anchor>. |
 | c | campaign\_name | Имя кампании — предоставляется рекламодателем. |
 | clickid | идентификатор\_транзакции | Уникальный идентификатор кликов для рекламной сети |
 | af\_siteid | pub\_id | ID издателя в рекламной сети |
 | af\_sub\_siteid | sub\_pub\_id | ID рекламной субсети или издателя. |
-| af\_c\_id | campaign\_id (идентификатор кампании) | ID кампании — предоставляется производителем рекламы. |
+| af\_c\_id | campaign\_id | ID кампании — предоставляется производителем рекламы. |
 | af\_adset |  | Название группы объявлений — предоставляется рекламодателем. Адсет  <br />— это промежуточный уровень в иерархии между  <br />кампанией и рекламным объявлением. <Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#уровни-детализации-данных">Подробнее</Anchor> |
 | af\_ad | adv\_name | Название рекламного объявления (<Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#уровни-детализации-данных">см. подробнее</Anchor>) |
-| af\_ad\_id | adv\_id | Идентификатор |
+| af\_ad\_id | adv\_id | идентификатор рекламы |
 | af\_cost\_model | adv\_payout\_model | Модель стоимости — CPI в настоящее время является единственной поддерживаемой  <br />моделью |
 | af\_cost\_currency | adv\_payout\_currency | Код валюты (например, USD). |
-| af\_cost\_value | adv\_payout\_amount | Значение стоимости |
+| af\_cost\_value | adv\_payout\_amount | Сбрасываемый пользователем рекламный ID на устройствах Amazon. |
 
-<div data-zendesk-anchors="creating-the-attribution-link=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01JFT1EB6KZE1D6C9HMXQ5A841=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 global-postbacks-for-installs-and-inapp-events=%D0%B3%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA-%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 01JFT1EB6PH56T619J1197TAK2=%D0%B3%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA-%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 finalizing-your-registration=%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8 01JFT1EB70G5V9EBMD4XMAR3GF=%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8 mapping-of-appsflyer-parameters-and-hubscale-macros=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-appsflyer-%D0%B8-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-hubscale 01JFT1EB71F36JD4QNB8KHKZRX=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-appsflyer-%D0%B8-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-hubscale" />
+<div data-zendesk-anchors="creating-the-attribution-link=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 01JFT1EB6KZE1D6C9HMXQ5A841=%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-%D0%B0%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%86%D0%B8%D0%B8 global-postbacks-for-installs-and-inapp-events=%D0%B3%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA-%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 01JFT1EB6PH56T619J1197TAK2=%D0%B3%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA-%D0%B8-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9-%D0%B2-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8 finalizing-your-registration=%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B0%D0%B5%D0%BC-%D0%B2%D0%B0%D1%88%D1%83-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8E 01JFT1EB70G5V9EBMD4XMAR3GF=%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B0%D0%B5%D0%BC-%D0%B2%D0%B0%D1%88%D1%83-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8E mapping-of-appsflyer-parameters-and-hubscale-macros=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-appsflyer-%D0%B8-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-hubscale 01JFT1EB71F36JD4QNB8KHKZRX=%D1%81%D0%BE%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2-appsflyer-%D0%B8-%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D0%BE%D0%B2-hubscale" />

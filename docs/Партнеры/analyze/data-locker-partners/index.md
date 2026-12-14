@@ -12,7 +12,7 @@ x-zendesk:
   locale: ru
   parent_section_id: 6551515305873
   type: section
-  url: https://support.appsflyer.com/hc/ru/sections/6551591547409
+  url: https://support.appsflyer.com/hc/ru/sections/6551591547409-Data-Locker
 ---
 - [Отчет Data Locker с единым источником истины (SSOT) для рекламных сетей](/docs/single-source-of-truth-ssot-data-locker-report-for-ad-networks)
 - [Отчеты Data Locker для маркетинговых партнеров](/docs/data-locker-reports-for-api-partners)

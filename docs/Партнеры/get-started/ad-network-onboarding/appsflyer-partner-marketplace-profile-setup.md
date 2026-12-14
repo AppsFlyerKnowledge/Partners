@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2022-04-25T14:41:12Z'
-  edited_at: '2026-09-02T00:37:36Z'
+  edited_at: '2026-12-10T14:30:46Z'
   id: 5688918701073
   locale: ru
   section: Ad network onboarding
@@ -46,9 +46,9 @@ x-zendesk:
 1. В AppsFlyer кликните раскрывающееся меню в правом верхнем углу
 2. Выберите **Partner setup**.
 
-<Image align="center" alt="партнер" src="https://files.readme.io/30d89cac0f595b2202f4125b111b501a901f0883a9f241dc3ded73a01ab0ee2d-16157066059153.png" />
+<Image align="center" alt="partner" src="https://files.readme.io/30d89cac0f595b2202f4125b111b501a901f0883a9f241dc3ded73a01ab0ee2d-16157066059153.png" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Вы можете просмотреть текущий сохраненный черновик:
 >
@@ -73,7 +73,7 @@ x-zendesk:
 
 В этом разделе добавьте подробную информацию о предоставляемых вами услугах. Мы рекомендуем добавлять как можно больше информации, чтобы клиентам было легко вас найти на маркетплейсе партнеров.
 
-### Информация о компании
+### Обзор
 
 * **Тип предлагаемых услуг:** Выберите из списка до 3 <Anchor target="_blank" href="/marketers/ru/docs/partner-integrations#supported-capabilities">поддерживаемых возможностей</Anchor>.
 * **Теги для поиска:** Добавьте до 5 ключевых слов или фраз, чтобы рекламодатели могли найти вас при поиске по функциям. Нажмите Ввод после каждого ключевого слова или фразы.
@@ -84,7 +84,7 @@ x-zendesk:
 
 ### Характеристики
 
-Предоставьте информацию о своих услугах. Выберите все применимые опции (они используются в качестве фильтров на маркетплейсе партнеров):
+Предоставьте информацию о своих услугах. Выберите все применимые варианты — они используются как фильтры, когда рекламодатели ищут партнеров на маркетплейсе.
 
 * **Ценовые модели:** Предоставьте информацию о ваших ценовых требованиях.
 * **Поддерживаемые типы рекламы:** Выберите все типы рекламы, которые вы поддерживаете.
@@ -133,4 +133,4 @@ x-zendesk:
 Список офисов вашей компании.  
 **Примечание.** Эта информация не отображается на маркетплейсе партнеров.
 
-<div data-zendesk-anchors="overview::987e0cc4=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HJ5S1AYH8F3M8XQG57YKQYNE=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HJ5RVB4AA65W8XHW6HS1FTQ4=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 general=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F h_01HJ5RA05DJYW8BEMA9WGX63MH=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F additional=%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8C h_01HJ5RA05DDHPRWT9BXB0WSEC1=%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8C your-offering=%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HJ5RA05D07MSH7RTCGEDPKCK=%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01HJ5RA05DSR29XHT9JVCM5EST=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 characteristics=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8 h_01HJ5RA05D16NSC7RPVKV505CY=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8 sales=%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8 h_01HJ5RA05EM56DHM2TZ4V6XJJT=%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8 marketing-collateral=%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B-%D0%BF%D0%BE-%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D1%83 h_01HJ5RA05E0FRHZSFY9QJ9DG19=%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B-%D0%BF%D0%BE-%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D1%83 contacts=%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B h_01HJ5RA05DFHP3N6VKR4QX7EPH=%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B offices=%D0%BE%D1%84%D0%B8%D1%81%D1%8B h_01HJ5RA05DXGVHVCDXHZ0FKY6Y=%D0%BE%D1%84%D0%B8%D1%81%D1%8B" />
+<div data-zendesk-anchors="overview::987e0cc4=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HJ5S1AYH8F3M8XQG57YKQYNE=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01HJ5RVB4AA65W8XHW6HS1FTQ4=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 general=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F h_01HJ5RA05DJYW8BEMA9WGX63MH=%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F additional=%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8C h_01HJ5RA05DDHPRWT9BXB0WSEC1=%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8C your-offering=%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 h_01HJ5RA05D07MSH7RTCGEDPKCK=%D0%B2%D0%B0%D1%88%D0%B5-%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5 overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80-1 h_01HJ5RA05DSR29XHT9JVCM5EST=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80-1 characteristics=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8 h_01HJ5RA05D16NSC7RPVKV505CY=%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B8 sales=%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8 h_01HJ5RA05EM56DHM2TZ4V6XJJT=%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8 marketing-collateral=%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B-%D0%BF%D0%BE-%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D1%83 h_01HJ5RA05E0FRHZSFY9QJ9DG19=%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B-%D0%BF%D0%BE-%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B8%D0%BD%D0%B3%D1%83 contacts=%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B h_01HJ5RA05DFHP3N6VKR4QX7EPH=%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B offices=%D0%BE%D1%84%D0%B8%D1%81%D1%8B h_01HJ5RA05DXGVHVCDXHZ0FKY6Y=%D0%BE%D1%84%D0%B8%D1%81%D1%8B" />

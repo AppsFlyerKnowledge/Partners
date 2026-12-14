@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2020-04-24T21:20:47Z'
-  edited_at: '2026-09-12T00:38:21Z'
+  edited_at: '2026-12-10T14:32:18Z'
   id: 360007705617
   locale: ru
   section: Platforms for ad networks
@@ -29,7 +29,7 @@ x-zendesk:
 
 ## настройка интеграции с venedash
 
-* Если у вас уже есть интеграция с AppsFlyer, свяжитесь с нами через <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">виджет помощи партнерам</Anchor>.
+* Если у вас есть интеграция с AppsFlyer, свяжитесь с нами через <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">виджет помощника для партнеров</Anchor>.
 * Если у вас нет интеграции с AppsFlyer, заполните заявку на регистрацию рекламного партнера <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">здесь</Anchor>.
 
 **Чтобы включить интеграцию с AppsFlyer:**
@@ -42,13 +42,13 @@ x-zendesk:
 
 | Параметр AppsFlyer | параметр venedash | Описание |
 | --- | --- | --- |
-| &clickid= | `{#ydrid#}` | Request ID каждой пользовательской сессии |
+| &clickid= | `{#ydrid#}` | Идентификатор запроса для каждой пользовательской сессии |
 | &af\_siteid= | `{#ydr_pid#}` | Идентификатор ID партнера, который продвигает оффер |
 | &advertising\_id | `{#android_adv#}` | Идентификатор устройства Android |
 | &idfa= | `{#iosidfa#}` | Идентификатор устройства iOS |
 
    Обратите внимание: параметр pid заполняет команда AppsFlyer.  
-   Название группы объявлений
+   Пример:
 
    ```http
    https://app.appsflyer.com/com.appsflyer?pid=mediaName_int&clickid=#ydrid#&af_siteid=#ydr_pid#&advertising_id=advertising_id&idfa=#iosidfa#">https://app.appsflyer.com/com.appsflyer?pid=mediaName_int&clickid=#ydrid#&af_siteid=#ydr_pid#&advertising_id=advertising_id&idfa=#iosidfa#
