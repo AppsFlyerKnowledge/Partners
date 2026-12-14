@@ -23,7 +23,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-03-29T12:38:26Z'
-  edited_at: '2026-09-02T00:38:36Z'
+  edited_at: '2026-12-10T14:31:43Z'
   id: 207034146
   locale: ru
   section: Marketing partner onboarding
@@ -41,9 +41,9 @@ x-zendesk:
 | Имя параметра | Принятое обозначение параметра |
 | --- | --- |
 | Название кампании | `{campaign_name}` |
-| Строка | `{campaign_id}` |
+| Идентификатор кампании | `{campaign_id}` |
 | Название набора рекламы | `{adset_name}` |
-| Идентификатор ID набора рекламы | `{adset_id}` |
+| ID набора рекламных объявлений | `{adset_id}` |
 | Название группы объявлений | `{adgroup_name}` |
 | Идентификатор группы объявлений | `{adgroup_id}` |
 | Время события — с округлением в большую сторону | `{timestamp}` |
@@ -61,7 +61,7 @@ x-zendesk:
 
 <div id="in-app-event-postbacks" />
 
-## https://files.readme.io/8d5c3b6d1dd7542860d58b2cff8581a8eb72880764b730a4c87b8161eb04edab-360001712765.png
+## Постбэки по внутренним событиям приложения
 
 При событиях в приложении AppsFlyer может возвращать следующие параметры (в дополнение к указанным выше):
 
@@ -92,7 +92,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание:**
+> 📘 **Примечание.**
 >
 > Согласно условиям Meta, отправка постбэков доступна только для компаний, получивших следующий значок: Ad Technology
 
@@ -104,4 +104,4 @@ x-zendesk:
 >
 > Полный список партнеров Meta по управлению кампаниями доступен <Anchor target="_blank" href="https://www.facebook.com/business/partner-directory/search?programBadges=ADTECH_FB.ADTECH_IG&solution_type=campaign_management">здесь</Anchor>.
 
-<div data-zendesk-anchors="install-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA inapp-event-postbacks=httpssupportappsflyercomhcarticle_attachments360001712765 userlevel-data-policy=%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F" />
+<div data-zendesk-anchors="install-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE%D0%BA inapp-event-postbacks=%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%BF%D0%BE-%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D0%BC-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F userlevel-data-policy=%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0-%D0%B2-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D1%8F-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F" />

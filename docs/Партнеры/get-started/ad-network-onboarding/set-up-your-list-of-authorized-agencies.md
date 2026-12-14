@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-06-09T19:29:56Z'
-  edited_at: '2026-08-18T00:40:36Z'
+  edited_at: '2026-12-10T14:31:07Z'
   id: 25774607860113
   locale: ru
   section: Ad network onboarding
@@ -32,7 +32,7 @@ x-zendesk:
 
 <div id="note" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
 > * Это не относится к агентствам, работающим с <Anchor target="_blank" href="/marketers/ru/docs/self-reporting-networks-srns">SRN</Anchor>
 > * Доступ к этой странице имеют только администраторы
@@ -67,7 +67,7 @@ x-zendesk:
 
 <div id="note-1" />
 
-> 📘 **Примечание**
+> 📘 **Примечание.**
 >
 > Убедитесь, что вы ввели действительный идентификатор агентства. Например (af\_prt=) `my_agency_123`
 

@@ -13,7 +13,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2024-06-25T11:23:27Z'
-  edited_at: '2026-09-10T00:39:22Z'
+  edited_at: '2026-12-10T14:31:13Z'
   id: 26191324656145
   locale: ru
   section: Ad network onboarding
@@ -22,7 +22,7 @@ x-zendesk:
 ---
 > **Краткий обзор:** обратитесь в поддержку AppsFlyer для партнеров через чат-бот Partner Assistant, чтобы устранить неполадки, открыть тикет в поддержку или получить рекомендации по продукту.
 
-## Информация о компании
+## Обзор
 
 Чатбот «Помощник партнера» направляет ваши запросы в соответствующую команду по вопросам, связанным с приложением, рекомендациями по продукту и технической поддержкой. Шаги чатбота подскажут вам, что нужно сделать для получения точной помощи, сокращая потребность в дополнительной информации.
 
@@ -43,4 +43,4 @@ x-zendesk:
 
 Открытые вами заявки партнеров доступны в вашей переписке по электронной почте со службой поддержки AppsFlyer. Вы можете искать заявки, просматривать их и проверять их статус.
 
-<div data-zendesk-anchors="overview=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 h_01J17HPCFCATZQJF49J2T19VWM=%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8 viewing-partner-tickets=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BE%D0%BA-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 h_01J17HPCFC2QSC4899WCKD5GG2=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BE%D0%BA-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%BE%D0%B2" />
+<div data-zendesk-anchors="overview=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 h_01J17HPCFCATZQJF49J2T19VWM=%D0%BE%D0%B1%D0%B7%D0%BE%D1%80 viewing-partner-tickets=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BE%D0%BA-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 h_01J17HPCFC2QSC4899WCKD5GG2=%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-%D0%B7%D0%B0%D1%8F%D0%B2%D0%BE%D0%BA-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%BE%D0%B2" />

@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-08-08T08:11:38Z'
-  edited_at: '2026-09-02T00:35:47Z'
+  edited_at: '2026-12-10T14:28:58Z'
   id: 212955423
   locale: ru
   section: Aggregate data
@@ -33,7 +33,7 @@ x-zendesk:
 1. <Anchor target="_blank" href="https://hq1.appsflyer.com/auth/login">Войдите</Anchor> или перейдите по адресу https://hq1.appsflyer.com/auth/login  
    Отобразится список приложений.
 2. Выберите приложение или найдите его.  
-   Внимание! Если нужное приложение не отображается, попросите рекламодателя предоставить вам <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#permissions-tab">разрешения рекламной сети</Anchor>. Рекламодатель делает это в дэшборде AppsFlyer на вкладке разрешений.
+   Примечание! Если нужное приложение не отображается, попросите рекламодателя предоставить вам <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#permissions-tab">разрешения рекламной сети</Anchor>. Рекламодатель делает это в дэшборде AppsFlyer на вкладке разрешений.
 
 <div id="overview-dashboard" />
 
@@ -122,7 +122,7 @@ x-zendesk:
 * Отчет об удержании
 * Лояльные пользователи
 * События в приложении
-* Вовлечение
+* Доход
 * Дэшборд Protect360 & сырые данные — доступны только клиентам Protect360
 
 Для этого попросите клиента выбрать вас из списка активных интеграций и предоставить вам доступ к соответствующему разделу на вкладке «Разрешения».

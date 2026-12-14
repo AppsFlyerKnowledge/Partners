@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-09-02T09:33:34Z'
-  edited_at: '2026-09-02T00:38:27Z'
+  edited_at: '2026-12-10T14:31:36Z'
   id: 4406549295249
   locale: ru
   section: Learn more
@@ -67,7 +67,7 @@ x-zendesk:
 Если вы не можете добавить приложение на экран **поиска приложений**, убедитесь, что:
 
 * Рекламодатель добавил приложение на свой дэшборд
-* Рекламодатель активировал интеграцию приложения с вашей сетью и предоставил вам <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#разрешения-рекламной-сети">соответствующие разрешения</Anchor>.
+* Рекламодатель активировал интеграцию приложения с вашей сетью и предоставил вам <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#ad-network-permissions-разрешения-для-рекламной-сети">соответствующие разрешения</Anchor>.
 
 </Accordion>
 
@@ -75,7 +75,7 @@ x-zendesk:
 
 <Accordion title="Интеграция с приложением неактивна на дэшборде, хотя она определенно должна быть активна">
 
-| Если null, iOS не заполнила поле. | РЕШЕНИЕ |
+| Причина | Решение |
 | --- | --- |
 | Интеграция была активирована агентством, а не рекламодателем. Настройка рекламной сети видна рекламным сетям только в том случае, если рекламодатель (владелец приложения) настроит ее. | Никаких дополнительных действий не требуется. Как только агентство активирует интеграцию, атрибуция и постбэки работают в обычном режиме. |
 
@@ -150,7 +150,7 @@ x-zendesk:
 * Конфигурации параметров интеграции
 * Настройка постбэков для событий в приложении
 * Отчеты по удержанию
-* Оповещения Protect360 обновляются ежедневно по поясу UTC.
+* Дэшборд Protect360
 
 Дополнительные сведения см. в руководстве <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#permissions-tab">Предоставление разрешений рекламным сетям</Anchor>.
 
@@ -160,7 +160,7 @@ x-zendesk:
 
 <Accordion title="Не могу настроить интеграцию с рекламодателем">
 
-| Если null, iOS не заполнила поле. | РЕШЕНИЕ |
+| Причина | Решение |
 | --- | --- |
 | Рекламодатель не дал вам разрешения на настройку интеграции. | Попросите рекламодателя убедиться, что вам предоставлены следующие разрешения:<ul><li>Разрешения рекламной сети (основной переключатель)</li><li>Настроить интеграцию</li><li>Настройка постбэков по событиям в приложении</li></ul> |
 
@@ -202,9 +202,9 @@ x-zendesk:
 
 <Accordion title="В постбэке отсутствуют параметры дэшборда">
 
-| Если null, iOS не заполнила поле. | РЕШЕНИЕ |
+| Причина | Решение |
 | --- | --- |
-| Рекламодатель не определил значения параметров дэшборда. | <ul><li>Если у вас есть доступ к настройке приложения:<ol><li>В дэшборде AppsFlyer перейдите в раздел **Активные интеграции** и нажмите на свой логотип.</li><li>На вкладке **Integration** найдите соответствующий параметр и проверьте его значение.</li><li>Если оно не определено, свяжитесь с рекламодателем и попросите указать значение.</li></ol></li><li>Если приложение еще не настроено, попросите рекламодателя <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#разрешения-рекламной-сети">включить разрешения рекламной сети</Anchor></li></ul> |
+| Рекламодатель не определил значения параметров дэшборда. | <ul><li>Если у вас есть доступ к настройке приложения:<ol><li>В дэшборде AppsFlyer перейдите в раздел **Активные интеграции** и нажмите на свой логотип.</li><li>На вкладке **Integration** найдите соответствующий параметр и проверьте его значение.</li><li>Если оно не определено, свяжитесь с рекламодателем и попросите указать значение.</li></ol></li><li>Если приложение еще не настроено, попросите рекламодателя <Anchor target="_blank" href="/marketers/ru/docs/set-up-an-integrated-partner#ad-network-permissions-разрешения-для-рекламной-сети">включить разрешения рекламной сети</Anchor></li></ul> |
 
 </Accordion>
 
@@ -212,7 +212,7 @@ x-zendesk:
 
 <Accordion title="Данные о межсерверных событиях от рекламодателя отсутствуют или неверны">
 
-| Если null, iOS не заполнила поле. | РЕШЕНИЕ |
+| Причина | Решение |
 | --- | --- |
 | Рекламодатель неправильно настроил отправку данных S2S в AppsFlyer. | Свяжитесь с рекламодателем и попросите проверить конфигурацию. |
 
@@ -222,7 +222,7 @@ x-zendesk:
 
 <Accordion title="Я не получаю постбэки по повторному вовлечению">
 
-| Если null, iOS не заполнила поле. | РЕШЕНИЕ |
+| Причина | Решение |
 | --- | --- |
 | В бэкэнде AppsFlyer отключены постбэки о повторном вовлечении. | Используйте <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">виджет помощи партнерам</Anchor> и попросите проверить, что постбэк повторного вовлечения включен в бэкенде AppsFlyer. |
 | В вашем шаблоне постбэка нет флага с идентификатором повторного вовлечения. | Используйте <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">виджет помощи партнерам</Anchor> и попросите добавить идентификатор, если он отсутствует. |
@@ -234,7 +234,7 @@ x-zendesk:
 
 <Accordion title="Я не получаю постбэков с реатрибуцией">
 
-| Если null, iOS не заполнила поле. | РЕШЕНИЕ |
+| Причина | Решение |
 | --- | --- |
 | В вашем шаблоне постбэка нет флага с идентификатором реатрибуции. | Используйте <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">виджет помощи партнерам</Anchor> и попросите добавить идентификатор реатрибуции. |
 | Параметр ретаргетинга не включен в URL-адрес атрибуции кликов, поэтому реатрибуция не может быть записана в AppsFlyer. | Убедитесь, что параметр `is_retargeting=true` добавлен в URL-адрес атрибуции кликов. |
@@ -245,7 +245,7 @@ x-zendesk:
 
 <Accordion title="Я не получаю правильные идентификаторы событий в постбэках о событиях">
 
-| Если null, iOS не заполнила поле. | РЕШЕНИЕ |
+| Причина | Решение |
 | --- | --- |
 | Макрос `(mapped-iae)` не интегрирован в постбэк события в приложении. | Используйте <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">виджет помощи партнерам</Anchor> и запросите интеграцию макроса. Сообщите следующую информацию:<ul><li>pid или электронная почта рекламной сети</li><li>параметр получения для идентификатора события партнера</li></ul><Anchor target="_blank" href="/partners/ru/docs/postback-macros-for-ad-networks#макросы-в-постбэках">Подробнее о макросах постбэка</Anchor>. |
 | Рекламодатель или агентство неправильно настроили или вообще не настроили идентификатор события партнера. | Если URL-адрес атрибуции клика содержит `af_prt`<br /><br />попросите агентство проверить, правильно ли настроен идентификатор события партнера на дэшборде.<br /><br />Если нет,<br /><br />попросите рекламодателя проверить, правильно ли настроен идентификатор события партнера на дэшборде. |
@@ -264,7 +264,7 @@ x-zendesk:
 
 <Accordion title="Я не могу экспортировать отчеты">
 
-| Если null, iOS не заполнила поле. | РЕШЕНИЕ |
+| Причина | Решение |
 | --- | --- |
 | Чем больше указанный диапазон дат, тем больше размер созданного файла. Для загрузки больших файлов может потребоваться больше времени. | Укажите более короткий временной диапазон для отчета. |
 | Слишком большой кэш браузера может помешать отправке запроса. | Очистите кэш браузера и повторите попытку или экспортируйте отчет из другого браузера. |
@@ -278,7 +278,7 @@ x-zendesk:
 Чтобы правильно выполнить тесты интеграции с использованием тестовых приложений, следуйте руководству для соответствующей платформы:
 
 * <Anchor target="_blank" href="/partners/ru/docs/android-integration-testing-for-ad-networks">Тестирование интеграции Android для рекламных сетей</Anchor>
-* <Anchor target="_blank" href="/partners/ru/docs/ios-integration-testing-for-ad-networks">тестирование интеграции iOS для рекламных сетей</Anchor>
+* <Anchor target="_blank" href="/partners/ru/docs/ios-integration-testing-for-ad-networks">iOS: тестирование интеграции для рекламных сетей</Anchor>
 
 Чтобы выполнить тест интеграции с рекламируемым приложением, следуйте этим <Anchor target="_blank" href="/partners/ru/docs/test-marketer-campaign-integration-with-the-ad-network">рекомендациям</Anchor> и убедитесь, что рекламодатель добавил в список разрешенных устройство, используемое для тестирования.
 
@@ -314,7 +314,7 @@ x-zendesk:
 
 <div id="example" />
 
-> 📄 **Например**
+> 📄 **Пример**
 >
 > Yuval — маркетолог приложения **com.fused**, которое является клиентским приложением рекламной сети **Sonnet**. Юваль сопоставляет событие **af\_purchase**, которое будет отправляться в Sonnet в качестве постбэка, когда пользователь, атрибутированный к Sonnet, совершает покупку.
 > **Sava**, агентство, которому разрешено работать с **com.fused**, также настраивает **Sonnet** и сопоставляет событие **af\_completeregistration**, чтобы отправлять его в качестве постбэка.
@@ -446,4 +446,4 @@ AppsFlyer Protect360 оценивает несколько параметров 
 
 </Accordion>
 
-<div data-zendesk-anchors="account-and-dashboard=%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82-%D0%B8-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4 h_01HKW6K6RFAEX8SKMAWSCKC3AD=%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82-%D0%B8-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4 h_01HKW6K6RF7M3YBCAE2QWDKP81=i-want-to-become-an-integrated-partner h_01HKW6K6RF4ZFY3YDW0KR1TQP2=how-can-i-update-my-integration h_01HKW6K6RF7JAC8MKMZGS8K01C=how-do-i-change-the-login-email-of-the-account h_01HKW6K6RFEDYV0T3019THZHF7=i-cant-add-an-app-to-the-dashboard h_01HKW6K6RF81BHWCAERR50QY1E=the-integration-with-the-app-isnt-active-in-the-dashboard-when-it-definitely-should-be-active h_01HKW6K6RFTBAJ1Y2HJTR3GKFD=im-not-receiving-password-recovery-emails h_01HKW6K6RFQ37XXGMVY7N3AP16=how-do-i-enable-the-appsflyer-audience-integration h_01HKW6K6RF50HWPS1E3KPYWQN0=how-do-i-enable-advanced-privacy Why-can%27t-advertisers-find-my-account%3F=Why-can-t-advertisers-find-my-account h_01HW8HSMSX2RJZQ6ABXE4WRW00=Why-can-t-advertisers-find-my-account why-don%E2%80%99t-i-see-event-data-on-the-dashboard=why-don-t-i-see-event-data-on-the-dashboard h_01KDHYCJ8W5A32MBP183F448TZ=why-don-t-i-see-event-data-on-the-dashboard partner-permissions=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 h_01HW8J4Q9J83ANG3VX2T2V0JMH=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 h_01HKW6K6RFRJXJ0JF5MPJ5SKZY=what-are-the-partner-permissions h_01HKW6K6RFX8V6AFKNBJBFZAK0=i-cant-configure-the-integration-with-the-advertiser h_01HKW6K6RFJ54162BJFWAW36DJ=what-about-agency-permissions why-can%E2%80%99t-i-redirect-users-to-a-designated-landing-page=why-can-t-i-redirect-users-to-a-designated-landing-page h_01KDHYT69MCT665SQ39EY3T1ZF=why-can-t-i-redirect-users-to-a-designated-landing-page data-postbacks-and-reports=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5--%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HKW6K6RFHBVQMMWZYCE0VWB6=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5--%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HKW6K6RF53FWYZJDYGJ3GWA8=how-long-does-it-take-for-results-to-appear-in-the-dashboard h_01HKW6K6RGV4FJ6B0HDV0N4P37=there-are-missing-dashboard-parameters-in-the-postback h_01HKW6K6RG9Y6J5RW4AYQABX95=servertoserver-event-data-from-the-advertiser-is-missing-or-incorrect h_01HKW6K6RGV8TEJ1N6MQFMXSXX=im-not-receiving-reengagement-postbacks h_01HKW6K6RGWXBDPEFQ2T2019Y5=im-not-receiving-reattribution-postbacks h_01HKW6K6RGKQY5YS1V1PVE97ZK=im-not-receiving-correct-event-identifiers-on-event-postbacks h_01HKW6K6RGJFD51XTBBSTMAW92=i-cant-see-campaignlevel-data-for-nonattributed-traffic-on-postbacks h_01HKW6K6RG401RK36GVWGX1JNP=i-cant-export-reports h_01HKW6K6RGGD3BQR36R971C952=test-installs-dont-appear-in-the-dashboard h_01HKW6K6RGZ0F4J75RSR94S0ZP=install-postbacks-arent-sent-to-my-servers h_01HKW6K6RGR8GM3GBSNW5SE502=inapp-event-postbacks-arent-sent-to-my-servers h_01HKW6K6RGZ8J5RTYX5CZED36R=i-cant-see-the-inapp-events-postback-setup-of-agencies h_01HKW6K6RGCRPTK1B78JH94WR4=%D0%BD%D0%B0%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HKW6K6RGN804BA8SSTNP6SGG=click-data-is-missing h_01HKW6K6RG5HCS5XXTWJF42D89=revenue-data-is-missing h_01HKW6K6RGEYF4VZZTQW2BPMPN=dashboard-data-is-missing h_01HKW6K6RGWAEAP4YV4AWDVRKW=data-from-the-advertiser-is-missing-or-incorrect h_01HKW6K6RH18CM36N29K2QGXB7=my-agency-account-doesnt-show-skan-data protect360=%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%BE%D1%82-%D1%84%D1%80%D0%BE%D0%B4%D0%B0-protect360 h_01HKW6K6RHWS457Q0DAKK0R1Q6=%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%BE%D1%82-%D1%84%D1%80%D0%BE%D0%B4%D0%B0-protect360 h_01HKW6K6RHK2ZP0XHY5MWAGM42=how-can-i-investigate-fraud-from-appsflyer-dashboard h_01HKW6K6RHFV096ST796K53XQC=why-do-clicks-and-impressions-get-capped h_01KDJ4WS2ZGDM6RSCP1QHXBVJC=why-was-my-test-install-rejected-from-attribution h_01KDJ4WS2Z1CWENMY875E22QCE=what-detection-methods-are-used-to-detect-install-rejections" />
+<div data-zendesk-anchors="account-and-dashboard=%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82-%D0%B8-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4 h_01HKW6K6RFAEX8SKMAWSCKC3AD=%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82-%D0%B8-%D0%B4%D1%8D%D1%88%D0%B1%D0%BE%D1%80%D0%B4 h_01HKW6K6RF7M3YBCAE2QWDKP81=i-want-to-become-an-integrated-partner h_01HKW6K6RF4ZFY3YDW0KR1TQP2=how-can-i-update-my-integration h_01HKW6K6RF7JAC8MKMZGS8K01C=how-do-i-change-the-login-email-of-the-account h_01HKW6K6RFEDYV0T3019THZHF7=i-cant-add-an-app-to-the-dashboard h_01HKW6K6RF81BHWCAERR50QY1E=the-integration-with-the-app-isnt-active-in-the-dashboard-when-it-definitely-should-be-active h_01HKW6K6RFTBAJ1Y2HJTR3GKFD=im-not-receiving-password-recovery-emails h_01HKW6K6RFQ37XXGMVY7N3AP16=how-do-i-enable-the-appsflyer-audience-integration h_01HKW6K6RF50HWPS1E3KPYWQN0=how-do-i-enable-advanced-privacy Why-can%27t-advertisers-find-my-account%3F=Why-can-t-advertisers-find-my-account h_01HW8HSMSX2RJZQ6ABXE4WRW00=Why-can-t-advertisers-find-my-account why-don%E2%80%99t-i-see-event-data-on-the-dashboard=why-don-t-i-see-event-data-on-the-dashboard h_01KDHYCJ8W5A32MBP183F448TZ=why-don-t-i-see-event-data-on-the-dashboard partner-permissions=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 h_01HW8J4Q9J83ANG3VX2T2V0JMH=%D1%80%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D0%BE%D0%B2 h_01HKW6K6RFRJXJ0JF5MPJ5SKZY=what-are-the-partner-permissions h_01HKW6K6RFX8V6AFKNBJBFZAK0=i-cant-configure-the-integration-with-the-advertiser h_01HKW6K6RFJ54162BJFWAW36DJ=what-about-agency-permissions why-can%E2%80%99t-i-redirect-users-to-a-designated-landing-page=why-can-t-i-redirect-users-to-a-designated-landing-page h_01KDHYT69MCT665SQ39EY3T1ZF=why-can-t-i-redirect-users-to-a-designated-landing-page data-postbacks-and-reports=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5--%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HKW6K6RFHBVQMMWZYCE0VWB6=%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5--%D0%BF%D0%BE%D1%81%D1%82%D0%B1%D1%8D%D0%BA%D0%B8-%D0%B8-%D0%BE%D1%82%D1%87%D0%B5%D1%82%D1%8B h_01HKW6K6RF53FWYZJDYGJ3GWA8=how-long-does-it-take-for-results-to-appear-in-the-dashboard h_01HKW6K6RGV4FJ6B0HDV0N4P37=there-are-missing-dashboard-parameters-in-the-postback h_01HKW6K6RG9Y6J5RW4AYQABX95=servertoserver-event-data-from-the-advertiser-is-missing-or-incorrect h_01HKW6K6RGV8TEJ1N6MQFMXSXX=im-not-receiving-reengagement-postbacks h_01HKW6K6RGWXBDPEFQ2T2019Y5=im-not-receiving-reattribution-postbacks h_01HKW6K6RGKQY5YS1V1PVE97ZK=im-not-receiving-correct-event-identifiers-on-event-postbacks h_01HKW6K6RGJFD51XTBBSTMAW92=i-cant-see-campaignlevel-data-for-nonattributed-traffic-on-postbacks h_01HKW6K6RG401RK36GVWGX1JNP=i-cant-export-reports h_01HKW6K6RGGD3BQR36R971C952=test-installs-dont-appear-in-the-dashboard h_01HKW6K6RGZ0F4J75RSR94S0ZP=install-postbacks-arent-sent-to-my-servers h_01HKW6K6RGR8GM3GBSNW5SE502=inapp-event-postbacks-arent-sent-to-my-servers h_01HKW6K6RGZ8J5RTYX5CZED36R=i-cant-see-the-inapp-events-postback-setup-of-agencies h_01HKW6K6RGCRPTK1B78JH94WR4=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80 h_01HKW6K6RGN804BA8SSTNP6SGG=click-data-is-missing h_01HKW6K6RG5HCS5XXTWJF42D89=revenue-data-is-missing h_01HKW6K6RGEYF4VZZTQW2BPMPN=dashboard-data-is-missing h_01HKW6K6RGWAEAP4YV4AWDVRKW=data-from-the-advertiser-is-missing-or-incorrect h_01HKW6K6RH18CM36N29K2QGXB7=my-agency-account-doesnt-show-skan-data protect360=%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%BE%D1%82-%D1%84%D1%80%D0%BE%D0%B4%D0%B0-protect360 h_01HKW6K6RHWS457Q0DAKK0R1Q6=%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%BE%D1%82-%D1%84%D1%80%D0%BE%D0%B4%D0%B0-protect360 h_01HKW6K6RHK2ZP0XHY5MWAGM42=how-can-i-investigate-fraud-from-appsflyer-dashboard h_01HKW6K6RHFV096ST796K53XQC=why-do-clicks-and-impressions-get-capped h_01KDJ4WS2ZGDM6RSCP1QHXBVJC=why-was-my-test-install-rejected-from-attribution h_01KDJ4WS2Z1CWENMY875E22QCE=what-detection-methods-are-used-to-detect-install-rejections" />

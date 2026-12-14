@@ -13,7 +13,7 @@ x-zendesk:
     - Ad Networks
     - Data Management
   created_at: '2021-12-06T10:31:00Z'
-  edited_at: '2026-08-18T00:39:28Z'
+  edited_at: '2026-12-10T14:30:01Z'
   id: 4412938154513
   locale: ru
   section: Provide data
@@ -93,7 +93,7 @@ https://app.appsflyer.com/com.yourapp?pid=mediaName_int&clickid={clickid}&advert
 | `&c={campaign}` | Имя кампании, заданное рекламодателем. |
 | `&af_siteid={publisher_id}` | Идентификатор издателя или партнера, принесшего клик. |
 | `&af_ad_type={search_text}` | Тип рекламы. Вы можете использовать одно из следующих принятых обозначений:  <br />search\_text  <br />banner  <br />interstitial  <br />video  <br />rewarded\_video  <br />playable  <br />sponsored\_content  <br />audio |
-| `&af_adset={adsetid}` | Идентификатор рекламного блока  — предоставляется рекламодателем или издателем. Группа объявлений — это промежуточный уровень в иерархии между кампанией и рекламным объявлением. <Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#уровни-детализации-данных">Подробнее</Anchor> |
+| `&af_adset={adsetid}` | Идентификатор рекламного блока  — предоставляется рекламодателем или издателем. Группа объявлений – это промежуточный уровень в иерархии между кампанией и рекламным объявлением. <Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#уровни-детализации-данных">Подробнее</Anchor> |
 | `&af_ad={ad_id}` | Имя рекламного объявления (<Anchor target="_blank" href="/marketers/ru/docs/about-link-structure-and-parameters#уровни-детализации-данных">подробнее</Anchor>). |
 | `&is_incentivized={true}` | Бонусные кампании (Incentivized) или кампании, не предлагающие бонус за совершение действия (non-incentivized). Параметр может иметь значение true/false. |
 | `&af_cost_value={cost_value}` | Стоимость конверсии. Допустимый формат: до 4 знаков после десятичного разделителя.  <br />Используйте ТОЛЬКО цифры. Не добавляйте к ним символы денежных единиц или десятичные запятые, поскольку они не распознаются. Допускаются только десятичные точки, например «56», «2.85» и т. д. |

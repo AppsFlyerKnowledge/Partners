@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2025-12-04T09:21:41Z'
-  edited_at: '2026-09-02T00:37:46Z'
+  edited_at: '2026-12-10T14:30:56Z'
   id: 41585422141585
   locale: ru
   section: Ad network onboarding
@@ -36,7 +36,7 @@ x-zendesk:
 
 <div id="important" />
 
-> 🚧 **Двоеточие (:)**
+> 🚧 **Важно!**
 >
 > После настройки двухфакторной аутентификации (2FA) не удаляйте приложение-аутентификатор. Это приведёт к разрыву соединения с AppsFlyer, и вы не сможете войти в систему.
 
@@ -51,7 +51,7 @@ x-zendesk:
 1. Следуйте инструкциям, описанным в электронном письме, и создайте пароль.
 2. Войдите в **AppsFlyer**, после чего вы будете перенаправлены на страницу настройки 2FA.
 3. Настройте 2FA.
-   * Скачайте **Google Authenticator** и приложение для сканирования **QR-кода**.
+   * Загрузите **Google Authenticator или Microsoft Authenticator**.
    * Отсканируйте QR-код.
    * Введите код подтверждения, сгенерированный приложением **Google Authenticator**.
    * Нажмите **Verify (Подтвердить)**, затем вы будете перенаправлены на страницу **My apps (Мои приложения)**.
@@ -62,7 +62,7 @@ x-zendesk:
 
 1. Войдите в **AppsFlyer** (имя пользователя и пароль), после чего вы будете перенаправлены на страницу настройки 2FA.
 2. Настройте 2FA.
-   * Скачайте **Google Authenticator** и приложение для сканирования **QR-кода**.
+   * Загрузите **Google Authenticator или Microsoft Authenticator**.
    * Отсканируйте QR-код.
    * Введите код подтверждения, сгенерированный приложением **Google Authenticator**.
    * Нажмите **Verify (Подтвердить)**, затем вы будете перенаправлены на страницу **My apps (Мои приложения)**.
@@ -115,12 +115,12 @@ x-zendesk:
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Спецификации и ограничения">
+<Accordion title="Характеристики и ограничения">
 
-| YouTube video player | Description(Описание) |
+| Название | Описание |
 | --- | --- |
 | Приложения AppsFlyer | При включенной 2FA оба приложения AppsFlyer — **My Device ID by AppsFlyer** и **AppsFlyer** — нельзя использовать. Чтобы зарегистрировать тестовые устройства, используйте метод, описанный <Anchor target="_blank" href="/marketers/ru/docs/registering-test-devices">здесь</Anchor>. |
 
 </Accordion>
 
-<div data-zendesk-anchors="highlights=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HEHRKE8PY64KWVSSFR6T4F1Z=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01KBVXP9J12428VNPQAG7N2B52=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01KBVXHY4VHJG6CJWHFTVK4644=%D0%B4%D0%B2%D0%BE%D0%B5%D1%82%D0%BE%D1%87%D0%B8%D0%B5- h_01HEHRKE8QQTX3Y9ZY1HZ6GBAG=firsttime-setup new-account-user=%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0 h_01KBMCFPDWRBF5NPKWF3JSHBS4=%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0 existing-account-users=%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B8-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0 h_01KBMCFSS5ACAB5T6SAJ2ETNGC=%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B8-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0 h_01HEHRKE8QHWHCMNB5M7S5YVYJ=ongoing-use h_01KBMBVZX1N60YJKTJRAN66DY7=reset-a-users-2fa for-an-admin-resetting-a-users-2fa=%D0%B5%D1%81%D0%BB%D0%B8-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%81%D0%B1%D1%80%D0%B0%D1%81%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-2fa-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F h_01KBMCSYNWA41JAP498F19JQKZ=%D0%B5%D1%81%D0%BB%D0%B8-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%81%D0%B1%D1%80%D0%B0%D1%81%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-2fa-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F for-an-account-owner-resetting-their-own-2fa=%D0%B5%D1%81%D0%BB%D0%B8-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D0%B5%D1%86-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0-%D1%81%D0%B1%D1%80%D0%B0%D1%81%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-2fa h_01KBMCVPFMZAC6Z05SNW3CEHQ4=%D0%B5%D1%81%D0%BB%D0%B8-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D0%B5%D1%86-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0-%D1%81%D0%B1%D1%80%D0%B0%D1%81%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-2fa h_01KBVY16MN92WV0TC81QBWCNW4=traits-and-limitations" />
+<div data-zendesk-anchors="highlights=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01HEHRKE8PY64KWVSSFR6T4F1Z=%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5 h_01KBVXP9J12428VNPQAG7N2B52=%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5 h_01KBVXHY4VHJG6CJWHFTVK4644=%D0%B2%D0%B0%D0%B6%D0%BD%D0%BE h_01HEHRKE8QQTX3Y9ZY1HZ6GBAG=firsttime-setup new-account-user=%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0 h_01KBMCFPDWRBF5NPKWF3JSHBS4=%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0 existing-account-users=%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B8-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0 h_01KBMCFSS5ACAB5T6SAJ2ETNGC=%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B8%D0%B5-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B8-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0 h_01HEHRKE8QHWHCMNB5M7S5YVYJ=ongoing-use h_01KBMBVZX1N60YJKTJRAN66DY7=reset-a-users-2fa for-an-admin-resetting-a-users-2fa=%D0%B5%D1%81%D0%BB%D0%B8-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%81%D0%B1%D1%80%D0%B0%D1%81%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-2fa-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F h_01KBMCSYNWA41JAP498F19JQKZ=%D0%B5%D1%81%D0%BB%D0%B8-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%81%D0%B1%D1%80%D0%B0%D1%81%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-2fa-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F for-an-account-owner-resetting-their-own-2fa=%D0%B5%D1%81%D0%BB%D0%B8-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D0%B5%D1%86-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0-%D1%81%D0%B1%D1%80%D0%B0%D1%81%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-2fa h_01KBMCVPFMZAC6Z05SNW3CEHQ4=%D0%B5%D1%81%D0%BB%D0%B8-%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D0%B5%D1%86-%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%D0%B0-%D1%81%D0%B1%D1%80%D0%B0%D1%81%D1%8B%D0%B2%D0%B0%D0%B5%D1%82-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%83%D1%8E-2fa h_01KBVY16MN92WV0TC81QBWCNW4=traits-and-limitations" />

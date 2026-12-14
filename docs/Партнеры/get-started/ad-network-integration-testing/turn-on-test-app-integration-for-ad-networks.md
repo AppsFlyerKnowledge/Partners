@@ -13,7 +13,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-05-22T15:56:20Z'
-  edited_at: '2026-09-12T00:36:50Z'
+  edited_at: '2026-12-10T14:30:43Z'
   id: 360020713538
   locale: ru
   section: Ad network integration testing
@@ -34,8 +34,8 @@ x-zendesk:
 
 | Тип тестового приложения | Название приложения или идентификатор |
 | --- | --- |
-| <Anchor target="_blank" href="/partners/ru/docs/getting-started-onboarding-guide-for-ad-networks#часть-2-тестирование-при-помощи-приложений-рекламодателя">Android;</Anchor> | com.appsflyer.adNetworkTest |
-| <Anchor target="_blank" href="/partners/ru/docs/ios-integration-testing-for-ad-networks">https://files.readme.io/f28d0aac1797ee18fdc6083d9ea6d5d2f87d37a894a6c27ab0ea9b6ca51c53a1-49839256665233.png</Anchor> | id1543229303 |
+| <Anchor target="_blank" href="/partners/ru/docs/getting-started-onboarding-guide-for-ad-networks#часть-2-тестирование-при-помощи-приложений-рекламодателя">Android</Anchor> | com.appsflyer.adNetworkTest |
+| <Anchor target="_blank" href="/partners/ru/docs/ios-integration-testing-for-ad-networks">iOS</Anchor> | id1543229303 |
 | <Anchor target="_blank" href="/partners/ru/docs/skan-integration-guide-for-ad-networks">SKAdNetwork</Anchor> | <ul><li>id888707085</li><li>id888707086</li><li>id888707087</li></ul> |
 
 ### Процедура активации
@@ -52,7 +52,7 @@ x-zendesk:
    2. Установите переключатель **Активировать партнера** в положение «Включено».
    3. Нажмите **Сохранить интеграцию**.
 5. **Чтобы предоставить разрешения**:
-   1. Перейдите на вкладку **Permissions** (Разрешения).
+   1. Перейдите на вкладку **Разрешения**.
    2. Включите **Configure integration**.
    3. Включите **Настройку постбэков по событиям в приложении.**
    4. Нажмите **Сохранить разрешения**.

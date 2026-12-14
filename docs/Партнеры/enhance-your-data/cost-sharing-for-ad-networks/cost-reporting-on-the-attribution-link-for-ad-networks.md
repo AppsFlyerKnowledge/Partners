@@ -18,7 +18,7 @@ x-zendesk:
     - ROI360
     - Ad Networks
   created_at: '2017-02-12T14:54:50Z'
-  edited_at: '2026-09-02T00:36:30Z'
+  edited_at: '2026-12-09T14:44:05Z'
   id: 115000748446
   locale: ru
   section: Cost sharing for ad networks
@@ -42,8 +42,8 @@ x-zendesk:
 **Нешифрованные затраты** могут быть переданы с помощью жёсткого кодирования следующих трёх параметров в URL-адрес клика:
 
 * af\_cost\_model=CPI (в настоящее время CPI является единственной моделью, доступной к просмотру в отчётах AppsFlyer)
-* af\_cost\_ значение=`{вставьте значение CPI, например: 1.00}`   
-  **Примечание**: Если значение меньше 1, то перед десятичным разделителем необходимо ставить 0, например: 0.05.
+* af\_cost\_value=`{вставьте значение CPI, например: 1.00}`  
+  **Примечание**: Для значений меньше 1 перед десятичным разделителем необходимо ставить 0, например: 0.05.
 * af\_cost\_currency=`{вставьте трёхбуквенный код валюты. Если значение не задано, по умолчанию предполагается USD}`
 
 *ПРИМЕЧАНИЕ*: Хотя через ссылку атрибуции можно отправлять любую модель затрат, в настоящее время для представления данных о затратах на дэшборде поддерживается только CPI. Другие модели затрат доступны в отчётах о сырых данных.
@@ -61,7 +61,7 @@ A12345678910&af_siteid=12345&af_cost_model=CPI&af_cost_value=1.00&af_cost_curren
 
 Этапы шифрования:
 
-1. Запросите **ключ шифрования сети** у своей команды PSE через виджет <Anchor target="_blank" href="https://files.readme.io/17f877449c67b1cf5277187513a8002f64f7e1a2091933a8b67a4ce5ed49eccc-38468505364625.gif">ассистента для партнёров</Anchor>.
+1. Запросите **ключ шифрования сети** у своей команды PSE через <Anchor target="_blank" href="https://files.readme.io/17f877449c67b1cf5277187513a8002f64f7e1a2091933a8b67a4ce5ed49eccc-38468505364625.gif">виджет ассистента для партнеров</Anchor>.
 2. Используйте метод шифрования AES (показан ниже), чтобы зашифровать необходимые 4 значения (**ключ сети, значение затрат, модель затрат и валюту затрат**).
 3. Добавьте сгенерированное зашифрованное значение к вашему URL-адресу атрибуции AppsFlyer в параметре **af\_enc\_data=**.
 
@@ -183,8 +183,8 @@ print(urllib.quote_plus(base64.b64encode(enc)))
 
 ## Какие сети поддерживают отчётность по затратам?
 
-Полный список сетей, которые поддерживают отчёты о затратах по ссылке атрибуции, нажмите <Anchor target="_blank" href="/marketers/ru/docs/view-aggregated-cost-data-for-attribution-links#ad-networks-providing-cost-by-click-data">здесь</Anchor>.
+Чтобы посмотреть полный список сетей, которые поддерживают отчетность по стоимости по ссылке атрибуции, нажмите <Anchor target="_blank" href="/marketers/ru/docs/view-aggregated-cost-data-for-attribution-links#ad-networks-providing-cost-by-click-data">здесь</Anchor>.
 
-Полный список сетей, которые поддерживают отчёты о затратах через API, нажмите <Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">здесь</Anchor>.
+Чтобы посмотреть полный список сетей, которые поддерживают отчетность по стоимости через API, нажмите <Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">здесь</Anchor>.
 
 <div data-zendesk-anchors="how-to-share-cost=%D0%BA%D0%B0%D0%BA-%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D0%BC%D0%B8 h_01J292SNHC1B88FBJJW1PY5YT2=%D0%BA%D0%B0%D0%BA-%D0%B4%D0%B5%D0%BB%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D0%BC%D0%B8 aes-encryption-process=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D1%88%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-aes h_01J292SNHCFG8QP8KK058EVEVQ=%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81-%D1%88%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-aes which-networks-support-cost-reporting=%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D1%8E%D1%82-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BF%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D0%BC h_01J292SNHCVFR5GW4ECBYM63S6=%D0%BA%D0%B0%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%82%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D0%B2%D0%B0%D1%8E%D1%82-%D0%BE%D1%82%D1%87%D1%91%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BF%D0%BE-%D0%B7%D0%B0%D1%82%D1%80%D0%B0%D1%82%D0%B0%D0%BC" />

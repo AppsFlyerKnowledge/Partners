@@ -17,7 +17,7 @@ x-zendesk:
     - Agencies
     - ROI360
   created_at: '2020-10-04T15:07:34Z'
-  edited_at: '2026-10-19T14:34:29Z'
+  edited_at: '2026-12-10T14:29:47Z'
   id: 360014054998
   locale: ru
   section: Cost sharing for ad networks
@@ -42,6 +42,6 @@ x-zendesk:
 | Вариант | Требуется подписка на ROI360 | Описание |
 | --- | --- | --- |
 | <Anchor target="_blank" href="/marketers/ru/docs/roi360-cost-aggregation-overview#ad-networks-supporting-cost-api">Cost API</Anchor> | Да | <ul><li>Агентства используют учетные данные API своей рекламной сети, чтобы подключиться и включить Cost API в дэшборде AppsFlyer.</li><li>Данные о стоимости отображаются в соответствии с <Anchor target="_blank" href="/marketers/ru/docs/view-agency-data">прозрачностью агентства</Anchor>. (Для SRN это включает клики и показы.)</li><li>Поддерживает все модели затрат</li><li>Точность</li><li>Частота обновления данных: 6 раз в день, каждые четыре часа.</li></ul> |
-| <Anchor target="_blank" href="/partners/ru/docs/cost-reporting-on-the-attribution-link-for-ad-networks">Затраты по клику</Anchor><br /><br />(в ссылке атрибуции) | Ни один | <ul><li>Агентства передают CPI, значение и валюту стоимости по ссылке атрибуции. AppsFlyer агрегирует стоимость.</li><li>Обновление данных: почти в реальном времени</li></ul>**Ограничения:**<ul><li>Ограничено моделью затрат CPI</li><li>Если по ссылке отправлены неверные данные, их нельзя изменить задним числом.</li><li>Стоимость, передаваемая по клику, недоступна в дэшборде SKAdNetwork.</li><li>Затраты по клику менее точны, если рекламодатель использует SKAdNetwork.</li></ul> |
+| <Anchor target="_blank" href="/partners/ru/docs/cost-reporting-on-the-attribution-link-for-ad-networks">Затраты по клику</Anchor><br /><br />(в ссылке атрибуции) | Нет | <ul><li>Агентства передают CPI, значение и валюту стоимости по ссылке атрибуции. AppsFlyer агрегирует стоимость.</li><li>Обновление данных: почти в реальном времени</li></ul>**Ограничения:**<ul><li>Ограничено моделью затрат CPI</li><li>Если по ссылке отправлены неверные данные, их нельзя изменить задним числом.</li><li>Стоимость, передаваемая по клику, недоступна в дэшборде SKAdNetwork.</li><li>Затраты по клику менее точны, если рекламодатель использует SKAdNetwork.</li></ul> |
 
 <div data-zendesk-anchors="cost-reporting-for-agencies=%D0%BE%D1%82%D1%87%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BE-%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%B4%D0%BB%D1%8F-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2" />
