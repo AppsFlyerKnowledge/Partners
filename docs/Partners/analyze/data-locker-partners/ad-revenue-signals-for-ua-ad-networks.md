@@ -17,7 +17,7 @@ x-zendesk:
     - ROI360
     - Ad Networks
   created_at: '2021-06-21T13:39:13Z'
-  edited_at: '2026-08-12T12:27:19Z'
+  edited_at: '2026-12-10T14:29:00Z'
   id: 4402898251409
   locale: es
   section: Data Locker
@@ -88,7 +88,7 @@ Para configurar la salida de reportes, sigue estos pasos:
 
 <div id="report-structure" />
 
-<Accordion title="Campos del reporte">
+<Accordion title="Campos de reporte">
 
 | **Campo** | **Observaciones** |
 | --- | --- |

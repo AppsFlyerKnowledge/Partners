@@ -18,7 +18,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-01-11T14:45:34Z'
-  edited_at: '2026-08-12T12:30:12Z'
+  edited_at: '2026-12-10T14:31:46Z'
   id: 207583523
   locale: es
   section: Platforms for ad networks
@@ -37,7 +37,7 @@ A continuación tienes el enlace de atribución base con una explicación detall
 
 `https://app.appsflyer.com/app_id?pid=mediaName_int&c={campaign}`
 
-| URL base de AppsFlyer | Nota |
+| URL base de AppsFlyer | Descripción |
 | --- | --- |
 | https://app.appsflyer.com | Punto de conexión de AppsFlyer |
 | id\_aplicación | ID único de la aplicación: el valor dinámico cambiado por cada aplicación promocionada |
@@ -53,7 +53,7 @@ A continuación tienes el enlace de atribución base con una explicación detall
 
 **Parámetros recomendados de los enlaces de atribución**
 
-| Parámetro de AppsFlyer | Macros de AppNexus | Nota |
+| Parámetro de AppsFlyer | Macros de AppNexus | Descripción |
 | --- | --- | --- |
 | clickid | $`{SSP_DATA}` | ID de solicitud de cada sesión de usuario - **obligatorio** |
 | af\_siteid | $`{PUBLISHER_ID}` | ID del afiliado que promociona la oferta: **opcional** |
@@ -92,9 +92,9 @@ Se puede agregar información de atribución adicional al postback mediante soli
 
 <div id="finalizing-your-registration" />
 
-## Finalizar tu registro
+## Finaliza tu registro
 
 * Si tienes una integración con AppsFlyer, ponte en contacto con nosotros usando el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor>.
-* Si no tienes una integración con AppsFlyer, completa la solicitud de registro de ad partners <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">aquí</Anchor>.
+* Si no tienes una integración con AppsFlyer, completa la solicitud de registro de ad Partners <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">aquí</Anchor>.
 
-<div data-zendesk-anchors="starting-the-integration=comenzar-la-integraci%C3%B3n 01JFT0Z4H4N0SFK6CAKQGW41Q4=comenzar-la-integraci%C3%B3n complete-attribution-link-template=plantilla-de-enlace-de-atribuci%C3%B3n-completa 01JFT0Z4H7MA1B9FMNWKESF170=plantilla-de-enlace-de-atribuci%C3%B3n-completa install-and-inapp-event-postbacks=postbacks-de-instalaciones-y-eventos-in-app 01JFT0Z4H7TZPQCFGZCASNWHD7=postbacks-de-instalaciones-y-eventos-in-app appsflyer-install-dashboard=dashboard-de-instalaciones-de-appsflyer 01JFT0Z4H89BP3YWFRSJ69RK6D=dashboard-de-instalaciones-de-appsflyer finalizing-your-registration=finalizar-tu-registro 01JFT0Z4H9TF582WHB69MT9VP2=finalizar-tu-registro" />
+<div data-zendesk-anchors="starting-the-integration=comenzar-la-integraci%C3%B3n 01JFT0Z4H4N0SFK6CAKQGW41Q4=comenzar-la-integraci%C3%B3n complete-attribution-link-template=plantilla-de-enlace-de-atribuci%C3%B3n-completa 01JFT0Z4H7MA1B9FMNWKESF170=plantilla-de-enlace-de-atribuci%C3%B3n-completa install-and-inapp-event-postbacks=postbacks-de-instalaciones-y-eventos-in-app 01JFT0Z4H7TZPQCFGZCASNWHD7=postbacks-de-instalaciones-y-eventos-in-app appsflyer-install-dashboard=dashboard-de-instalaciones-de-appsflyer 01JFT0Z4H89BP3YWFRSJ69RK6D=dashboard-de-instalaciones-de-appsflyer finalizing-your-registration=finaliza-tu-registro 01JFT0Z4H9TF582WHB69MT9VP2=finaliza-tu-registro" />

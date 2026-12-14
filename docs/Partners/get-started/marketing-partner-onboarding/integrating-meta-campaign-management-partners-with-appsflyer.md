@@ -23,7 +23,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2015-03-29T12:38:26Z'
-  edited_at: '2026-08-12T12:30:06Z'
+  edited_at: '2026-12-10T14:31:41Z'
   id: 207034146
   locale: es
   section: Marketing partner onboarding
@@ -41,7 +41,7 @@ Tras la conversión, AppsFlyer puede devolver los siguientes parámetros:
 | Nombre de parámetro | Convención de nombre de parámetro |
 | --- | --- |
 | Nombre de la campaña | `{campaign_name}` |
-| Cadena | `{campaign_id}` |
+| ID de campaña | `{campaign_id}` |
 | Nombre de conjunto de anuncios | `{adset_name}` |
 | ID de conjunto de anuncios | `{adset_id}` |
 | Nombre del grupo de anuncios | `{adgroup_name}` |
@@ -61,7 +61,7 @@ Tras la conversión, AppsFlyer puede devolver los siguientes parámetros:
 
 <div id="in-app-event-postbacks" />
 
-## Habilitar la atribución por impresiones
+## Postbacks de eventos in-app
 
 Tras los eventos in-app, AppsFlyer puede devolver los siguientes parámetros (además de los indicados anteriormente):
 
@@ -104,4 +104,4 @@ Por ejemplo: Si una instalación se produjo a las 4.32 pm y 42 segundos, podemos
 >
 > Para consultar la lista completa de Partners de gestión de campañas de Meta, haz clic <Anchor target="_blank" href="https://www.facebook.com/business/partner-directory/search?programBadges=ADTECH_FB.ADTECH_IG&solution_type=campaign_management">aquí</Anchor>.
 
-<div data-zendesk-anchors="install-postbacks=postbacks-de-instalaciones inapp-event-postbacks=habilitar-la-atribuci%C3%B3n-por-impresiones userlevel-data-policy=pol%C3%ADtica-de-datos-a-nivel-de-usuario" />
+<div data-zendesk-anchors="install-postbacks=postbacks-de-instalaciones inapp-event-postbacks=postbacks-de-eventos-in-app userlevel-data-policy=pol%C3%ADtica-de-datos-a-nivel-de-usuario" />

@@ -13,7 +13,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-12-06T10:35:58Z'
-  edited_at: '2026-08-12T12:28:54Z'
+  edited_at: '2026-12-10T14:30:32Z'
   id: 4412945443857
   locale: es
   section: Ad network integration testing
@@ -45,11 +45,11 @@ Completa los requisitos previos y, a continuación, realiza los procedimientos d
 
 <div id="prerequisites" />
 
-<Accordion title="Prerrequisitos">
+<Accordion title="Requisitos previos">
 
 Completa los requisitos previos antes de empezar a ejecutar el procedimiento de prueba.
 
-| Prerrequisitos |
+| Requisitos previos |
 | --- |
 | <Anchor target="_blank" href="/partners/es/docs/turn-on-test-app-integration-for-ad-networks">Integra la aplicación de prueba para Android en tu cuenta.</Anchor> |
 | Verifica que la aplicación de prueba esté integrada en tu cuenta |
@@ -120,9 +120,9 @@ Prepara un enlace de atribución en el Dashboard de AppsFlyer con uno de los sig
 3. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Integraciones activas** > selecciona tu ad network > la pestaña **Enlace de atribución**.
 4. En la pestaña Enlace de atribución, configura los parámetros que se indican. Puedes añadir parámetros adicionales si es necesario. Enlace al enlace de atribución 
 
-| Parámetro | Valor de ejemplo | Nota |
+| Parámetro | Valor de ejemplo | Observación |
 | --- | --- | --- |
-| <span id="campaign"></span>Apps asociadas que pertenecen a una plantilla OneLink relacionada para atribución multiplataforma | c-test-2020-12-20 | Establece un valor que puedas identificar en tus postbacks |
+| <span id="campaign"></span>Campaña | c-test-2020-12-20 | Establece un valor que puedas identificar en tus postbacks |
 | <span id="pid"></span>PID no integrados. | pitestap |  |
 
 5. Copia el enlace resultante para usarlo más adelante.
@@ -148,7 +148,7 @@ https://app.appsflyer.com/com.appsflyer.adNetworkTest?pid=pitestap_int&c=c-test-
 
 <div id="troubleshooting" />
 
-<Accordion title="Solución de problemas">
+<Accordion title="Resolución de problemas">
 
 | Síntoma | Causa/acción correctiva |
 | --- | --- |
@@ -236,8 +236,8 @@ Los datos relacionados con las aplicaciones cuya instalación se atribuye a tu a
 
 Los datos incluyen lo siguiente:
 
-* Instalaciones asistidas
-* Eventos dentro de la aplicación
+* Instalaciones
+* Eventos in-app
 * Instalaciones de retargeting
 * Eventos in-app de aplicaciones instaladas desde campañas de retargeting
 

@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-12-19T12:25:07Z'
-  edited_at: '2026-08-12T12:30:29Z'
+  edited_at: '2026-12-10T14:32:01Z'
   id: 115005874869
   locale: es
   section: Platforms for ad networks
@@ -37,9 +37,9 @@ x-zendesk:
 
 el enlace de atribución consta del enlace de atribución base de AppsFlyer que aparece a continuación y de macros adicionales añadidas por la ad network.
 
-A continuación tienes el enlace de atribución base de AppsFlyer con una explicación detallada de cada macro:
+A continuación se muestra el enlace de atribución base de AppsFlyer con una explicación detallada por macro:
 
-| URL base de AppsFlyer | Nota |
+| URL base de AppsFlyer | Descripción |
 | --- | --- |
 | https://app.appsflyer.com | Punto de conexión de AppsFlyer |
 | id\_aplicación | ID único de la aplicación: valor dinámico que cambia según la app promocionada |
@@ -167,16 +167,16 @@ https://app.appsflyer.com/com.appsflyer?pid=partnername_int&clickid={transaction
 
 <div id="finalizing-your-registration" />
 
-## Finalización del registro
+## Finaliza tu registro
 
-* Si tienes una integración con AppsFlyer, ponte en contacto con nosotros mediante el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor>.
-* Si no tienes una integración con AppsFlyer, completa la solicitud de registro de Partners de anuncios <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">aquí</Anchor>.
+* Si tienes una integración con AppsFlyer, ponte en contacto con nosotros usando el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor>.
+* Si no tienes una integración con AppsFlyer, completa la solicitud de registro de ad Partners <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">aquí</Anchor>.
 
 <div id="mapping-of-appsflyer-parameters-and-hubscale-macros" />
 
 ## Asignación de parámetros de AppsFlyer y macros de Hubscale
 
-| Parámetros de AppsFlyer | Macros de Hubscale | Nota |
+| Parámetros de AppsFlyer | Macros de Hubscale | Descripción |
 | --- | --- | --- |
 | PID | pub\_id | Nombre de la fuente de medios: para partners integrados  <br />y no debe cambiarse. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#partner-id-pid-parameter">Más detalles</Anchor>. |
 | C | campaign\_name | Nombre de la campaña: proporcionado por el anunciante. |
@@ -186,9 +186,9 @@ https://app.appsflyer.com/com.appsflyer?pid=partnername_int&clickid={transaction
 | af\_c\_id | id\_campaña | ID de campaña: proporcionado por el anunciante |
 | af\_conjunto de anuncios |  | Nombre del conjunto de anuncios: proporcionado por el anunciante. El conjunto de anuncios  <br />es un nivel intermedio en la jerarquía entre  <br />campaña y anuncio. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">Ver más</Anchor> |
 | af\_anuncio | adv\_name | Nombre del anuncio (<Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">ver más</Anchor>) |
-| id\_del\_anuncio\_af | adv\_id | Retargeting: Primer inicio después del re-engagement o la reatribución. |
+| id\_del\_anuncio\_af | adv\_id | ID de anuncio |
 | af\_modelo\_de\_coste | adv\_payout\_model | Modelo de costo: CPI es actualmente el único  <br />modelo admitido |
 | af\_cost\_currency | adv\_payout\_currency | Código de divisa (por ejemplo: USD) |
-| af\_valor\_de\_coste | adv\_payout\_amount | Valor del coste |
+| af\_valor\_de\_coste | adv\_payout\_amount | ID publicitario restablecible por el usuario en dispositivos Amazon. |
 
-<div data-zendesk-anchors="creating-the-attribution-link=c%C3%B3mo-crear-el-enlace-de-atribuci%C3%B3n 01JFT1EB6KZE1D6C9HMXQ5A841=c%C3%B3mo-crear-el-enlace-de-atribuci%C3%B3n global-postbacks-for-installs-and-inapp-events=postbacks-globales-para-instalaciones-y-eventos-in-app 01JFT1EB6PH56T619J1197TAK2=postbacks-globales-para-instalaciones-y-eventos-in-app finalizing-your-registration=finalizaci%C3%B3n-del-registro 01JFT1EB70G5V9EBMD4XMAR3GF=finalizaci%C3%B3n-del-registro mapping-of-appsflyer-parameters-and-hubscale-macros=asignaci%C3%B3n-de-par%C3%A1metros-de-appsflyer-y-macros-de-hubscale 01JFT1EB71F36JD4QNB8KHKZRX=asignaci%C3%B3n-de-par%C3%A1metros-de-appsflyer-y-macros-de-hubscale" />
+<div data-zendesk-anchors="creating-the-attribution-link=c%C3%B3mo-crear-el-enlace-de-atribuci%C3%B3n 01JFT1EB6KZE1D6C9HMXQ5A841=c%C3%B3mo-crear-el-enlace-de-atribuci%C3%B3n global-postbacks-for-installs-and-inapp-events=postbacks-globales-para-instalaciones-y-eventos-in-app 01JFT1EB6PH56T619J1197TAK2=postbacks-globales-para-instalaciones-y-eventos-in-app finalizing-your-registration=finaliza-tu-registro 01JFT1EB70G5V9EBMD4XMAR3GF=finaliza-tu-registro mapping-of-appsflyer-parameters-and-hubscale-macros=asignaci%C3%B3n-de-par%C3%A1metros-de-appsflyer-y-macros-de-hubscale 01JFT1EB71F36JD4QNB8KHKZRX=asignaci%C3%B3n-de-par%C3%A1metros-de-appsflyer-y-macros-de-hubscale" />

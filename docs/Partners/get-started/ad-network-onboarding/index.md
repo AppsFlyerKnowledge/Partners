@@ -11,7 +11,7 @@ x-zendesk:
   parent_section_id: 6550863656977
   type: section
   url: >-
-    https://support.appsflyer.com/hc/es/sections/6551058566033-Onboarding-a-la-red-de-publicidad
+    https://support.appsflyer.com/hc/es/sections/6551058566033-Incorporaci%C3%B3n-a-la-red-publicitaria
 ---
 - [Implementando y usando el inicio de sesión 2FA](/docs/implementing-and-using-2fa-login-partners)
 - [Uso del chatbot Partner Assistant](/docs/using-the-partner-assistant-chatbot)

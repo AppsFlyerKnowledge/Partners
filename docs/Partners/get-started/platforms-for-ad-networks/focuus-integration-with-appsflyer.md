@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-10-02T05:18:19Z'
-  edited_at: '2026-08-12T12:30:24Z'
+  edited_at: '2026-12-10T14:31:56Z'
   id: 213374546
   locale: es
   section: Platforms for ad networks
@@ -39,13 +39,13 @@ A continuación se muestra el enlace de atribución base de AppsFlyer con una ex
 | https://app.appsflyer.com | Punto de conexión de AppsFlyer |
 | id\_aplicación | ID único de la aplicación |
 | PID | El nombre de la fuente de medios incluye \_int para identificar la red integrada en los servidores de AppsFlyer |
-| C | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |
+| C | Nombre de la campaña |
 
 <div id="recommended-attribution-link-parameters" />
 
 ### Parámetros recomendados de los enlaces de atribución
 
-| Parámetro de AppsFlyer | Macros de FOCUUS | Nota |
+| Parámetro de AppsFlyer | Macros de FOCUUS | Descripción |
 | --- | --- | --- |
 | **clickid** | **`{tid}`** | **ID de solicitud de cada sesión de usuario** - **Obligatorio** |
 | af\_siteid | `{publisher_id}` | ID del afiliado que promociona la oferta - Opcional |
@@ -76,7 +76,7 @@ Para crear tus postbacks de instalación y de eventos in-app en **FOCUUS**
 
 **Parámetros opcionales del postback**
 
-| Macros de FOCUUS | Nota | Ejemplo |
+| Macros de FOCUUS | Descripción | Ejemplo |
 | --- | --- | --- |
 | event\_value | Valor de payout para cada tipo de evento | `https://pixel.focuusing.com/event.php?type=cpi&tid={Your_TRANSACTION_ID}&eid=49816&event_value={25}` |
 

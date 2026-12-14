@@ -13,7 +13,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2021-12-19T11:18:09Z'
-  edited_at: '2026-08-12T12:29:44Z'
+  edited_at: '2026-12-10T14:31:20Z'
   id: 4414231896337
   locale: es
   section: Agency onboarding
@@ -33,7 +33,7 @@ Las cuentas de AppsFlyer permiten múltiples usuarios, cada uno con permisos adm
 
 Los permisos dentro de cada una de estas dimensiones se asignan de forma independiente. En otras palabras, puedes asignar a un usuario un **rol** con amplias capacidades funcionales, pero permitirles ejercer esas capacidades solo dentro de un conjunto de **aplicaciones** muy definido.
 
-La única excepción es la [función de administrador](/docs/user-management-for-agencies#administrador-un-rol-especial), como se explica a continuación, que tiene acceso a todas las funciones y aplicaciones.
+La única excepción es la [función de administrador](/docs/user-management-for-agencies#administrador--un-rol-especial), como se explica a continuación, que tiene acceso a todas las funciones y aplicaciones.
 
 <div id="predefined-roles" />
 
@@ -74,7 +74,7 @@ Aprende más sobre la [administración de roles temporales](/docs/user-managemen
 
 <div id="admina-special-role" />
 
-### Administrador: un rol especial
+### Administrador — un rol especial
 
 Una cuenta de AppsFlyer puede tener **uno o más** administradores, pero todas las cuentas tienen al menos uno. Este rol especial tiene varias características únicas:
 
@@ -87,8 +87,8 @@ Una cuenta de AppsFlyer puede tener **uno o más** administradores, pero todas l
 
   #### hash del propietario de la cuenta
 * El usuario creado en el momento en que se abrió la cuenta (el **"propietario de la cuenta"**) tiene asignado el rol de Administrador de forma predeterminada.
-  * El propietario de la cuenta no se puede eliminar, su rol de administrador no puede ser desactivado ni se puede editar de ninguna otra forma desde la página de [**Administración de usuarios.**](/docs/user-management-for-agencies#página-de-administración-de-usuarios) Asimismo, la dirección de correo electrónico del propietario de la cuenta no se puede cambiar.
-    * Si necesitas cambiar el propietario de la cuenta, sigue los [pasos que se enumeran a continuación](/docs/user-management-for-agencies#changing-the-account-owner).
+  * El propietario de la cuenta no se puede eliminar, su rol de administrador no puede ser desactivado ni se puede editar de ninguna otra forma desde la página de [**Administración de usuarios.** Asimismo, la dirección de correo electrónico del propietario de la cuenta no se puede cambiar.
+    * Si necesitas cambiar el propietario de la cuenta, sigue los [pasos que se enumeran a continuación](/docs/user-management-for-agencies#changing-the-account-owner).](/docs/user-management-for-agencies#página-de-administración-de-usuarios)
   * El propietario de la cuenta es inicialmente responsable de crear usuarios adicionales (hasta que se creen usuarios adicionales con capacidades de administración de usuarios).
 * Solo un usuario con un rol de administrador puede <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">administrar los tokens de API y S2S.</Anchor>
 * Cualquier administrador que no sea el propietario de la cuenta **puede** cambiarse a un rol diferente o eliminarse de la cuenta de AppsFlyer a través de la página de Administración de usuarios.
@@ -97,14 +97,14 @@ Una cuenta de AppsFlyer puede tener **uno o más** administradores, pero todas l
 
 ## Página de administración de usuarios
 
-**Para acceder a la página de Administración de usuarios:**
+**Para acceder a la página de administración de usuarios:**
 
 1. En la barra de menús superior, haz clic en y abre el menú de la cuenta (menú desplegable de direcciones de correo electrónico).
 2. Selecciona **Administración de usuarios.**
 
 <div id="users-tab" />
 
-### Pestaña usuarios
+### Pestaña de usuarios
 
 La pestaña **Usuarios** muestra una tabla de todos los usuarios existentes en tu cuenta. Es el punto de partida para crear, administrar y eliminar usuarios.
 
@@ -148,7 +148,7 @@ Haz clic en el nombre de cualquier rol en el panel izquierdo para ver:
 
    > 🚧 **Importante:**
    >
-   > La dirección de correo electrónico de un usuario es la que los identifica en la plataforma AppsFlyer, lo que significa:
+   > La dirección de correo electrónico de un usuario es la que los identifica en la plataforma de AppsFlyer, lo que significa:
    >
    > * No se puede cambiar más tarde sin eliminar y volver a crear el usuario.
    > * Debe ser una dirección de correo electrónico válida en la que el usuario pueda recibir el correo electrónico.
@@ -358,4 +358,4 @@ En el caso de las cuentas que utilizan una autenticación de dos factores, puede
 
 </Accordion>
 
-<div data-zendesk-anchors="background=funciones-de-usuario-y-permisos-de-acceso h_01HC72J0H988V27YCTWPFGF7EP=funciones-de-usuario-y-permisos-de-acceso predefined-roles=roles-predefinidos h_01HC72J0H98447W34RD0ND2MC0=roles-predefinidos predefined-roles-hash=hash-de-roles-predefinidos h_01HC72J0H9RVA83J9F5QN4YS79=hash-de-roles-predefinidos h_01HC72J0H9Y54Q2Y6AGP6H1DG0=ejemplo temp-roles%E2%80%94an-exception-to-the-rule=roles-temporales-excepci%C3%B3n-a-la-regla h_01HC72J0H9NXMKJN64C73ZXZN1=roles-temporales-excepci%C3%B3n-a-la-regla admin%E2%80%94a-special-role=administrador-un-rol-especial h_01HC72J0HANGXV4GVJCQ5X2T84=administrador-un-rol-especial account-owner-hash=hash-del-propietario-de-la-cuenta h_01HC72J0HA5RFZE1G0KNKR30KV=hash-del-propietario-de-la-cuenta user-management-page=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios h_01HC72J0HANQ3Z6FCWXA0TF3TN=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios users-tab=pesta%C3%B1a-usuarios h_01HC72J0HAFBMYM792GXMCEY3T=pesta%C3%B1a-usuarios roles-tab=pesta%C3%B1a-roles h_01HC72J0HAXC2NAVQC4J2PMB0Z=pesta%C3%B1a-roles creating-a-user=crear-un-usuario h_01HC72J0HATN656W4B9DT82M60=crear-un-usuario h_01HC72J0HAP1GDH8JKGMT6XH67=importante account-activation-hash=hash-de-activaci%C3%B3n-de-cuenta h_01HC72J0HA3QJ2CH8TGEMJBY3A=hash-de-activaci%C3%B3n-de-cuenta editing-users=edici%C3%B3n-de-usuarios h_01HC72J0HAG2XF42NSYRZDEKVN=edici%C3%B3n-de-usuarios individual-editing=edici%C3%B3n-individual h_01HC72J0HAF739MQPF482T0WVA=edici%C3%B3n-individual multiuser-editing=edici%C3%B3n-multiusuario h_01HC72J0HA3BKXJCAVRQ5SJYYE=edici%C3%B3n-multiusuario h_01HC72J0HAZM2NBXN5ZHZET4BS=nota h_01HC72J0HAE70AMWSDP5BXGWK9=ejemplo-1 deleting-users=eliminar-usuarios h_01HC72J0HAQFD33VT0ARRWG0ZF=eliminar-usuarios special-situations-and-additional-procedures=situaciones-especiales-y-procedimientos-adicionales h_01HC72J0HAF5QFC5ZR7EHFMBM6=situaciones-especiales-y-procedimientos-adicionales h_01HC72J0HAD8JXPPFET4N2P3EK=managing-temp-roles temp-role-limitations=limitaciones-de-los-roles-temporales h_01HC72J0HA8PP79VV1F03E5AXV=limitaciones-de-los-roles-temporales h_01HC72J0HAJES0N195DZ797C4V=ejemplo-2 h_01HC72J0HAVXK83AK99NQVDT8T=changing-the-account-owner h_01HC72J0HANXBK4T1SD6V2KHE4=importante-1 1%E2%80%93send-an-email-request=1--env%C3%ADa-tu-solicitud-a-trav%C3%A9s-del-widget-de-chat h_01HC72J0HAJ3C8WJ767KG2307C=1--env%C3%ADa-tu-solicitud-a-trav%C3%A9s-del-widget-de-chat 2%E2%80%93next-steps=2--pr%C3%B3ximos-pasos h_01HC72J0HAM13NY9EKNKG8R1CA=2--pr%C3%B3ximos-pasos troubleshooting-can%E2%80%99t-create-this-user=troubleshooting-can-t-create-this-user h_01HC72J0HAWRBVWGVT12W6M711=troubleshooting-can-t-create-this-user h_01HC72J0HANPD39FRCWSPMRY5D=resending-a-user-invitation h_01HC72J0HARYRSXHKX41A41MPG=resetting-twofactor-authentication-2fa" />
+<div data-zendesk-anchors="background=funciones-de-usuario-y-permisos-de-acceso h_01HC72J0H988V27YCTWPFGF7EP=funciones-de-usuario-y-permisos-de-acceso predefined-roles=roles-predefinidos h_01HC72J0H98447W34RD0ND2MC0=roles-predefinidos predefined-roles-hash=hash-de-roles-predefinidos h_01HC72J0H9RVA83J9F5QN4YS79=hash-de-roles-predefinidos h_01HC72J0H9Y54Q2Y6AGP6H1DG0=ejemplo temp-roles%E2%80%94an-exception-to-the-rule=roles-temporales-excepci%C3%B3n-a-la-regla h_01HC72J0H9NXMKJN64C73ZXZN1=roles-temporales-excepci%C3%B3n-a-la-regla admin%E2%80%94a-special-role=administrador--un-rol-especial h_01HC72J0HANGXV4GVJCQ5X2T84=administrador--un-rol-especial account-owner-hash=hash-del-propietario-de-la-cuenta h_01HC72J0HA5RFZE1G0KNKR30KV=hash-del-propietario-de-la-cuenta user-management-page=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios h_01HC72J0HANQ3Z6FCWXA0TF3TN=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios users-tab=pesta%C3%B1a-de-usuarios h_01HC72J0HAFBMYM792GXMCEY3T=pesta%C3%B1a-de-usuarios roles-tab=pesta%C3%B1a-roles h_01HC72J0HAXC2NAVQC4J2PMB0Z=pesta%C3%B1a-roles creating-a-user=crear-un-usuario h_01HC72J0HATN656W4B9DT82M60=crear-un-usuario h_01HC72J0HAP1GDH8JKGMT6XH67=importante account-activation-hash=hash-de-activaci%C3%B3n-de-cuenta h_01HC72J0HA3QJ2CH8TGEMJBY3A=hash-de-activaci%C3%B3n-de-cuenta editing-users=edici%C3%B3n-de-usuarios h_01HC72J0HAG2XF42NSYRZDEKVN=edici%C3%B3n-de-usuarios individual-editing=edici%C3%B3n-individual h_01HC72J0HAF739MQPF482T0WVA=edici%C3%B3n-individual multiuser-editing=edici%C3%B3n-multiusuario h_01HC72J0HA3BKXJCAVRQ5SJYYE=edici%C3%B3n-multiusuario h_01HC72J0HAZM2NBXN5ZHZET4BS=nota h_01HC72J0HAE70AMWSDP5BXGWK9=ejemplo-1 deleting-users=eliminar-usuarios h_01HC72J0HAQFD33VT0ARRWG0ZF=eliminar-usuarios special-situations-and-additional-procedures=situaciones-especiales-y-procedimientos-adicionales h_01HC72J0HAF5QFC5ZR7EHFMBM6=situaciones-especiales-y-procedimientos-adicionales h_01HC72J0HAD8JXPPFET4N2P3EK=managing-temp-roles temp-role-limitations=limitaciones-de-los-roles-temporales h_01HC72J0HA8PP79VV1F03E5AXV=limitaciones-de-los-roles-temporales h_01HC72J0HAJES0N195DZ797C4V=ejemplo-2 h_01HC72J0HAVXK83AK99NQVDT8T=changing-the-account-owner h_01HC72J0HANXBK4T1SD6V2KHE4=importante-1 1%E2%80%93send-an-email-request=1--env%C3%ADa-tu-solicitud-a-trav%C3%A9s-del-widget-de-chat h_01HC72J0HAJ3C8WJ767KG2307C=1--env%C3%ADa-tu-solicitud-a-trav%C3%A9s-del-widget-de-chat 2%E2%80%93next-steps=2--pr%C3%B3ximos-pasos h_01HC72J0HAM13NY9EKNKG8R1CA=2--pr%C3%B3ximos-pasos troubleshooting-can%E2%80%99t-create-this-user=troubleshooting-can-t-create-this-user h_01HC72J0HAWRBVWGVT12W6M711=troubleshooting-can-t-create-this-user h_01HC72J0HANPD39FRCWSPMRY5D=resending-a-user-invitation h_01HC72J0HARYRSXHKX41A41MPG=resetting-twofactor-authentication-2fa" />

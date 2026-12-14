@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-05-31T08:47:36Z'
-  edited_at: '2026-08-12T12:30:32Z'
+  edited_at: '2026-12-10T14:32:04Z'
   id: 209074606
   locale: es
   section: Platforms for ad networks
@@ -47,12 +47,12 @@ El enlace de atribución consta del enlace de atribución base de AppsFlyer que 
 
 A continuación puedes ver el enlace de atribución base de AppsFlyer con una explicación detallada de cada macro:
 
-| URL base de AppsFlyer | Nota | Offerslook |
+| URL base de AppsFlyer | Descripción | Offerslook |
 | --- | --- | --- |
-| http://app.appsflyer.com | Endpoint de AppsFlyer |  |
-| id\_aplicación | ID único de la aplicación: valor dinámico que cambia según la aplicación promocionada |  |
+| http://app.appsflyer.com | Punto de conexión de AppsFlyer |  |
+| id\_aplicación | ID único de la aplicación: valor dinámico que cambia según la app promocionada |  |
 | pid= | Nombre de la fuente de medios concatenado con \_int para identificar redes integradas |  |
-| c= | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. | `{offer_id}` |
+| c= | Nombre de la campaña | `{offer_id}` |
 
 A continuación puedes ver un ejemplo de un enlace de atribución una vez que hayas añadido macros adicionales de Offerslook:
 
@@ -74,10 +74,10 @@ Macros disponibles en los enlaces de atribución de AppsFlyer
 
 Las siguientes macros están disponibles para usarlas en el enlace generado:
 
-| **Nombre de la macro** | **Nota** | **Offerslook** |
+| **Nombre de la macro** | **Descripción** | **Offerslook** |
 | --- | --- | --- |
 | PID | Nombre de la fuente de medios: lo proporciona AppsFlyer y no debe cambiarse |  |
-| C | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |  |
+| C | Nombre de la campaña |  |
 | clickid | El identificador de clics exclusivo de la red de publicidad | `{click_id}` |
 | af\_siteid | ID de publisher de Ad network | `{aff_id}` |
 
@@ -87,23 +87,23 @@ Las siguientes macros están disponibles para usarlas en el enlace generado:
 
 El nuevo conjunto de macros añade una serie de parámetros adicionales de forma clara, estandarizada y estructurada. Recomendamos encarecidamente usar estas macros antes de volver a las macros af\_sub1-5.
 
-| **Nombre de la macro** | **Nota** | **Offerslook** |
+| **Nombre de la macro** | **Descripción** | **Offerslook** |
 | --- | --- | --- |
 | af\_c\_id | ID de campaña: proporcionado por el anunciante | `{adv_sub1}`<br /><br />`{adv_sub2}`<br /><br />`{adv_sub3}` |
 | af\_conjunto de anuncios | Nombre del conjunto de anuncios: proporcionado por el anunciante. El conjunto de anuncios es un nivel intermedio en la jerarquía entre **Campaña** y **Anuncio**. |  |
-| af\_adset\_id | ID del adset |  |
+| af\_adset\_id | ID de conjunto de anuncios |  |
 | af\_anuncio | Nota |  |
-| id\_del\_anuncio\_af | Retargeting: Primer inicio después del re-engagement o la reatribución. |  |
+| id\_del\_anuncio\_af | ID de anuncio |  |
 | af\_ad\_type | Tipo de anuncio: usa cualquier valor que «describa» el formato del anuncio (por ejemplo: vídeo o banner, tamaño mediano o grande) |  |
 | af\_canal | El canal a través del que se distribuyen los anuncios (por ejemplo: YouTube frente a Google Search) |  |
-| af\_palabras\_clave | Lista de palabras clave para campañas orientadas a texto |  |
+| af\_palabras\_clave | Lista de palabras clave para campañas dirigidas por texto. |  |
 | af\_modelo\_de\_coste | Modelo de costo: actualmente se admite CPI y es el modelo predeterminado. Los valores CPC y CPA también son válidos. | `{pricing_type}` |
-| af\_cost\_currency | Código de moneda (ejemplo: USD) | `{currency}` |
-| af\_valor\_de\_coste | Valor del coste | `{revenue}` |
+| af\_cost\_currency | Código de divisa (por ejemplo: USD) | `{currency}` |
+| af\_valor\_de\_coste | ID publicitario restablecible por el usuario en dispositivos Amazon. | `{revenue}` |
 
 **Macros específicas de Android**
 
-| **Nombre de la macro** | **Nota** | **Offerslook** |
+| **Nombre de la macro** | **Descripción** | **Offerslook** |
 | --- | --- | --- |
 | android\_id | Dispositivo Android\_id: requiere soporte de ad network | `{android_id}` |
 | sha1\_android\_id | Dispositivo Android\_id encriptado con SHA1: requiere soporte de ad network |  |
@@ -114,7 +114,7 @@ El nuevo conjunto de macros añade una serie de parámetros adicionales de forma
 
 **Macros específicas de iOS**
 
-| **Nombre de la macro** | **Nota** | **Offerslook** |
+| **Nombre de la macro** | **Descripción** | **Offerslook** |
 | --- | --- | --- |
 | idfa | ID de anunciante de Apple: debe proporcionarse en mayúsculas; requiere soporte de ad network | `{idfa}` |
 | sha1\_idfa | ID de anunciante de Apple con hash SHA1: requiere soporte de ad network |  |

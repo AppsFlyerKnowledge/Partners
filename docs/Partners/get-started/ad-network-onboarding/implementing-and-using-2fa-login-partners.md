@@ -12,7 +12,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2025-12-04T09:21:41Z'
-  edited_at: '2026-08-12T12:29:16Z'
+  edited_at: '2026-12-10T14:30:53Z'
   id: 41585422141585
   locale: es
   section: Ad network onboarding
@@ -115,9 +115,9 @@ Nota: Si eres el propietario de una cuenta, puedes restablecer tu propia 2FA en 
 
 <div id="traits-and-limitations" />
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| Nombre | Nota |
+| Nombre | Descripción |
 | --- | --- |
 | Apps de AppsFlyer | Con la 2FA activada, no se pueden usar ambas apps de AppsFlyer, **My Device ID by AppsFlyer** y **AppsFlyer**. Para registrar dispositivos de prueba, usa el método que se describe <Anchor target="_blank" href="/marketers/es/docs/registering-test-devices">aquí</Anchor>. |
 

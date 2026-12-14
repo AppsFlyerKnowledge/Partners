@@ -14,7 +14,7 @@ x-zendesk:
     - Ad Networks
     - Data Management
   created_at: '2018-04-30T08:08:25Z'
-  edited_at: '2026-08-12T12:28:26Z'
+  edited_at: '2026-12-10T14:30:05Z'
   id: 360000807629
   locale: es
   section: Provide data
@@ -25,7 +25,7 @@ x-zendesk:
 
 <div id="overview" />
 
-## Descripción general
+## Visión general
 
 AppsFlyer recibe los datos de engagement (clics e impresiones) para su atribución de varias maneras:
 
@@ -80,4 +80,4 @@ Para evitar la pérdida de atribuciones e ingresos para la red publicitaria, los
 * Las **URL de impresiones** deben reportarse una vez que se publica un anuncio.
 * Las **URL de clics** deben reportarse cuando un usuario hace clic en el anuncio.
 
-<div data-zendesk-anchors="overview=descripci%C3%B3n-general h_01HDY3CARC0A9504XGMJHYHGY4=descripci%C3%B3n-general h_01HDY3CARCZK06C5XHEQFQYA8W=nota redirect-users-via-appsflyer=usuarios-redirigidos-a-trav%C3%A9s-de-appsflyer 01HDYFGYW3FDR64C54KKPXRHDF=usuarios-redirigidos-a-trav%C3%A9s-de-appsflyer send-users-directly-by-the-ad-network=usuarios-enviados-directamente-por-la-red-publicitaria 01HDYFH8ZCSP2SN4ZYQQVG7EED=usuarios-enviados-directamente-por-la-red-publicitaria send-engagement-data-to-appsflyer=env%C3%ADo-de-los-datos-de-engagement-a-appsflyer h_01HDYGSEFHVF8ZD43XCVNGYT9N=env%C3%ADo-de-los-datos-de-engagement-a-appsflyer timing-of-sending-redirects=tiempo-de-env%C3%ADo-de-redireccionamientos h_01HDXXDDXDEP43YHE3GF81BSKV=tiempo-de-env%C3%ADo-de-redireccionamientos" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HDY3CARC0A9504XGMJHYHGY4=visi%C3%B3n-general h_01HDY3CARCZK06C5XHEQFQYA8W=nota redirect-users-via-appsflyer=usuarios-redirigidos-a-trav%C3%A9s-de-appsflyer 01HDYFGYW3FDR64C54KKPXRHDF=usuarios-redirigidos-a-trav%C3%A9s-de-appsflyer send-users-directly-by-the-ad-network=usuarios-enviados-directamente-por-la-red-publicitaria 01HDYFH8ZCSP2SN4ZYQQVG7EED=usuarios-enviados-directamente-por-la-red-publicitaria send-engagement-data-to-appsflyer=env%C3%ADo-de-los-datos-de-engagement-a-appsflyer h_01HDYGSEFHVF8ZD43XCVNGYT9N=env%C3%ADo-de-los-datos-de-engagement-a-appsflyer timing-of-sending-redirects=tiempo-de-env%C3%ADo-de-redireccionamientos h_01HDXXDDXDEP43YHE3GF81BSKV=tiempo-de-env%C3%ADo-de-redireccionamientos" />

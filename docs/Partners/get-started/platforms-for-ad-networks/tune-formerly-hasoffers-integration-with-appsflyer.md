@@ -17,7 +17,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2015-12-22T14:55:13Z'
-  edited_at: '2026-08-12T12:30:43Z'
+  edited_at: '2026-12-10T14:32:13Z'
   id: 207034806
   locale: es
   section: Platforms for ad networks
@@ -39,12 +39,12 @@ El enlace de atribución consta del enlace de atribución base de AppsFlyer y de
 
 Consulta el siguiente enlace de atribución base de AppsFlyer con una explicación detallada de cada macro:
 
-| URL base de AppsFlyer | Nota |
+| URL base de AppsFlyer | Descripción |
 | --- | --- |
 | https://app.appsflyer.com | Punto de conexión de AppsFlyer |
 | id\_aplicación | ID único de la aplicación: valor dinámico que cambia según la aplicación promocionada |
 | pid= | Nombre de la fuente de medios concatenado con `_int` para identificar las redes integradas |
-| c= | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |
+| c= | Nombre de la campaña |
 
 <div id="example-attribution-link-after-adding-tune-macros" />
 
@@ -115,9 +115,9 @@ Saber más sobre <Anchor target="_blank" href="/partners/es/docs/dynamic-event-m
 
 <div id="finalizing-your-registration" />
 
-## Finalizando tu registro
+## Finaliza tu registro
 
-* Si tienes una integración con AppsFlyer, ponte en contacto con nosotros utilizando el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor>.
-* Si no tienes una integración con AppsFlyer, completa la solicitud de registro de anuncios de Partners <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">aquí</Anchor>.
+* Si tienes una integración con AppsFlyer, ponte en contacto con nosotros usando el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor>.
+* Si no tienes una integración con AppsFlyer, completa la solicitud de registro de ad Partners <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">aquí</Anchor>.
 
-<div data-zendesk-anchors="create-attribution-link=crea-un-enlace-de-atribuci%C3%B3n h_01ET22GJ5N67DKECBQ41QEPEAT=crea-un-enlace-de-atribuci%C3%B3n example-attribution-link-after-adding-tune-macros=ejemplo-de-enlace-de-atribuci%C3%B3n-despu%C3%A9s-de-a%C3%B1adir-macros-de-tune 01JFT1MXJJF3C17B3Y9Q8604BM=ejemplo-de-enlace-de-atribuci%C3%B3n-despu%C3%A9s-de-a%C3%B1adir-macros-de-tune create-install-and-inapp-event-postbacks=crea-postbacks-de-instalaci%C3%B3n-y-de-eventos-in-app h_01ET22H0A0MQ3HH30AJ1TMFNTQ=crea-postbacks-de-instalaci%C3%B3n-y-de-eventos-in-app sample-postbacks=postbacks-de-muestra 01JFT1MXJNSTV7YRVX3BPZ50CY=postbacks-de-muestra global-install-postback=postback-de-instalaci%C3%B3n-global 01JFT1MXJNJBY1P51JQ3ES7QYS=postback-de-instalaci%C3%B3n-global inapp-event-postback=postback-de-eventos-in-app 01JFT1MXJNMF0FWJ2RFER3E316=postback-de-eventos-in-app finalizing-your-registration=finalizando-tu-registro 01JFT1MXJQAXV53RKACW0VAS6E=finalizando-tu-registro" />
+<div data-zendesk-anchors="create-attribution-link=crea-un-enlace-de-atribuci%C3%B3n h_01ET22GJ5N67DKECBQ41QEPEAT=crea-un-enlace-de-atribuci%C3%B3n example-attribution-link-after-adding-tune-macros=ejemplo-de-enlace-de-atribuci%C3%B3n-despu%C3%A9s-de-a%C3%B1adir-macros-de-tune 01JFT1MXJJF3C17B3Y9Q8604BM=ejemplo-de-enlace-de-atribuci%C3%B3n-despu%C3%A9s-de-a%C3%B1adir-macros-de-tune create-install-and-inapp-event-postbacks=crea-postbacks-de-instalaci%C3%B3n-y-de-eventos-in-app h_01ET22H0A0MQ3HH30AJ1TMFNTQ=crea-postbacks-de-instalaci%C3%B3n-y-de-eventos-in-app sample-postbacks=postbacks-de-muestra 01JFT1MXJNSTV7YRVX3BPZ50CY=postbacks-de-muestra global-install-postback=postback-de-instalaci%C3%B3n-global 01JFT1MXJNJBY1P51JQ3ES7QYS=postback-de-instalaci%C3%B3n-global inapp-event-postback=postback-de-eventos-in-app 01JFT1MXJNMF0FWJ2RFER3E316=postback-de-eventos-in-app finalizing-your-registration=finaliza-tu-registro 01JFT1MXJQAXV53RKACW0VAS6E=finaliza-tu-registro" />

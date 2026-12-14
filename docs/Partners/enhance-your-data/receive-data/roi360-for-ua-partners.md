@@ -13,7 +13,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2023-08-12T17:09:08Z'
-  edited_at: '2026-08-12T12:28:42Z'
+  edited_at: '2026-12-10T14:30:21Z'
   id: 17735150011921
   locale: es
   section: Receive data
@@ -140,7 +140,7 @@ Los datos se escriben diariamente en la carpeta h=23 de tu bucket de Data Locker
 | Versión | Marca de tiempo de Unix en segundos. Ejemplo: 1661315124 |
 | id\_aplicación | ID de aplicación en la plataforma AppsFlyer |
 | hora\_de\_instalación | • Marca de tiempo de instalación: AAAA-MM-DD HH: MM:SS Ejemplo: 2020-08-16 11:22:33 • Para dispositivos iOS 14+ y usuarios que no consienten, o si el anunciante tiene la Privacidad avanzada activada, el tiempo de instalación se redondea a la hora más cercana. |
-| campaign, campaign\_id, adset\_name, adset\_id, ad\_name, ad\_name, ad\_id, site\_id | Solo se rellenan si UA se atribuye al partner que recibe los datos. |
+| campaign, campaign\_id, adset\_name, adset\_id, ad\_name, ad\_name, ad\_id, site\_id | Solo se rellenan si la UA se atribuye al partner que recibe los datos. |
 | idfa, idfv, advertising\_id | • El mismo ID de dispositivo, como IDFA, IDFV o advertiser\_id, podría mostrarse en varias filas si hay más de un evento de monetización de ingresos por publicidad. • Para dispositivos iOS 14+ y usuarios que no consienten, o si el anunciante tiene la Privacidad avanzada activada, esto no se muestra. |
 | Identificador de origen | Plataforma del dispositivo: iOS, Android o Windows Mobile |
 | País | Código de país con [ISO 3166 (alfa-2)](https://www.iso.org/iso-3166-country-codes.html) Ejemplo: |

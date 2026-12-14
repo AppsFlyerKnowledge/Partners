@@ -14,7 +14,7 @@ x-zendesk:
     - Marketers
     - Data Management
   created_at: '2024-10-15T10:54:29Z'
-  edited_at: '2026-08-12T12:28:23Z'
+  edited_at: '2026-12-10T14:30:03Z'
   id: 29221265052433
   locale: es
   section: Provide data
@@ -197,7 +197,7 @@ La lista de redes permitidas incluye partners cuyos eventos de tipo de engagemen
 | Kuaishou |
 | Liftoff |
 | Linea |
-| Meta Ads |
+| Meta ads |
 | Mintegral |
 | Mistplay |
 | Motorola preinstalado |

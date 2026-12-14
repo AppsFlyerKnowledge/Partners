@@ -12,8 +12,7 @@ x-zendesk:
   locale: es
   parent_section_id: 6550863656977
   type: section
-  url: >-
-    https://support.appsflyer.com/hc/es/sections/6551121200017-M%C3%A1s-informaci%C3%B3n
+  url: https://support.appsflyer.com/hc/es/sections/6551121200017-Saber-m%C3%A1s
 ---
 - [Preguntas frecuentes sobre los partners integrados](/docs/integrated-partners-faq)
 - [Protect360: preguntas frecuentes para partners](/docs/protect360-faq-for-partners)

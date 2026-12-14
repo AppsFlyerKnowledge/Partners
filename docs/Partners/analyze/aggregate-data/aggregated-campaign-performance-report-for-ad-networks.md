@@ -13,7 +13,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2021-05-30T12:34:03Z'
-  edited_at: '2026-08-12T12:27:11Z'
+  edited_at: '2026-12-10T14:28:52Z'
   id: 360020834237
   locale: es
   section: Aggregate data
@@ -41,7 +41,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
 * Ingresos
 * Cantidad de veces que se realizó un evento
 * Cantidad de usuarios únicos que realizan un evento
-* <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vS89RlkFIss7uARroJcOcX1rU6gUmZ2ySYwfTprg9GaA2BYnvDPVqWmOicea1wrBnNuGgEuLPwzL_ac/pub?gid=0&single=true&output=csv">Ejemplo de informe</Anchor>
+* <Anchor target="_blank" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vS89RlkFIss7uARroJcOcX1rU6gUmZ2ySYwfTprg9GaA2BYnvDPVqWmOicea1wrBnNuGgEuLPwzL_ac/pub?gid=0&single=true&output=csv">Ejemplo de reporte</Anchor>
 
 **¿Cómo se obtiene el reporte?**
 
@@ -54,7 +54,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
 
 <div id="report-structure" />
 
-<Accordion title="Estructura del informe">
+<Accordion title="Estructura del reporte">
 
 <div id="dimensions" />
 
@@ -64,7 +64,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
   <thead>
     <tr>
       <th>
-        Nombre del campo
+        Nombre de campo
       </th>
       <th>
         Observaciones
@@ -83,7 +83,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
     </tr>
     <tr>
       <td>
-        fuente\_medios
+        fuente\_de\_medios
       </td>
       <td>
 
@@ -103,7 +103,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
         tipo\_táctil\_atribuido
       </td>
       <td>
-        Valores posibles: click, impressions, pre-install, unknown, tv, null
+        Valores posibles: clic, impresiones, preinstalación, desconocido, tv, nulo
       </td>
     </tr>
     <tr>
@@ -111,10 +111,9 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
         días\_post\_atribución
       </td>
       <td>
-        La cantidad de días transcurridos desde el evento de atribución.  
-        La cantidad máxima de días es de 180.
+        La cantidad de días transcurridos desde el evento de atribución.La cantidad máxima de días es de 180.
 
-        Consejo: Consejo! Utiliza esto para calcular los días de retención y KPI
+        Consejo: ¡Consejo! Utiliza esto para calcular los días de retención y KPI
       </td>
     </tr>
     <tr>
@@ -142,20 +141,20 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
       <td>
         Identifica el evento. Algunos nombres de eventos tienen un significado específico, mientras que otros se relacionan con eventos in-app establecidos por el anunciante en la aplicación.
 
-        | nombre\_del\_evento | ¿Qué hizo el usuario? |
+        | nombre\_del\_evento | Qué hizo el usuario |
         | --- | --- |
-        | af\_conversion | Usuario convertido. Utiliza conversion\_type para identificar si se trata de una instalación, un reengagement o una reatribución. |
-        | af\_sessions | Abrió la aplicación. |
-        | af\_uninstall | Desinstaló la aplicación. |
-        | Evento dentro de la aplicación definido por el anunciante. | Realizó un evento in-app en la aplicación. Los nombres de eventos in-app no se asignan a los nombres de eventos del socio. |
+        | af\_conversion | Usuario convertido. Utilice conversion\_type para identificar si se trata de una instalación, un re-engagement o una reatribución. |
+        | af\_sessions | Abre la aplicación |
+        | af\_uninstall | Desinstaló la aplicación |
+        | Evento in-app definido por el anunciante | Realizó un evento in-app en la aplicación. Los nombres de eventos in-app no se asignan a los nombres de eventos del socio. |
       </td>
     </tr>
     <tr>
       <td>
-        campaña
+        campaña única
       </td>
       <td>
-        Jerarquía de campaña.
+        Jerarquía de campañas
       </td>
     </tr>
     <tr>
@@ -163,7 +162,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
         id\_campaña
       </td>
       <td>
-        Jerarquía de campaña.
+        Jerarquía de campañas
       </td>
     </tr>
     <tr>
@@ -171,7 +170,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
         conjunto de anuncios
       </td>
       <td>
-        Jerarquía de campaña.
+        Jerarquía de campañas
       </td>
     </tr>
     <tr>
@@ -179,7 +178,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
         id\_anuncio
       </td>
       <td>
-        Jerarquía de campaña.
+        Jerarquía de campañas
       </td>
     </tr>
     <tr>
@@ -187,7 +186,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
         anuncio
       </td>
       <td>
-        Jerarquía de campaña.
+        Jerarquía de campañas
       </td>
     </tr>
     <tr>
@@ -195,15 +194,15 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
         id\_adset
       </td>
       <td>
-        Jerarquía de campaña.
+        Jerarquía de campañas
       </td>
     </tr>
     <tr>
       <td>
-        canal
+        channel
       </td>
       <td>
-        Jerarquía de campaña.
+        Jerarquía de campañas
       </td>
     </tr>
     <tr>
@@ -211,7 +210,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
         id\_sitio
       </td>
       <td>
-        Jerarquía de campaña.
+        Jerarquía de campañas
       </td>
     </tr>
     <tr>
@@ -243,7 +242,7 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
         Palabras clave
       </td>
       <td>
-        [Disponible a partir del 27 de abril de 2022] Palabra(s) utilizada(s) en la búsqueda en línea del usuario. Según lo reportado por la red de publicidad.
+        [Disponible a partir del 27 de abril de 2022] Palabra(s) utilizada(s) en la búsqueda en línea del usuario. reporte de la ad network.
       </td>
     </tr>
     <tr>
@@ -271,9 +270,9 @@ Las métricas se proporcionan con la mejor granularidad posible usando las dimen
 
 <div id="bi-developer-considerations" />
 
-<Accordion title="Consideraciones para desarrolladores de BI">
+<Accordion title="Consideraciones del desarrollador de BI">
 
-**Alcance de los datos en el informe**
+**Alcance de los datos en el reporte**
 
 El reporte contiene atribuciones, instalaciones, reatribuciones y re-engagements, y sus eventos in-app relacionados.
 
@@ -281,9 +280,9 @@ En tu proceso de consumo de datos, debes utilizar la lógica para dividir los da
 
 **Consideraciones a nivel de campo**
 
-* Usa los días post-atribución para facilitar el cálculo de métricas de retención.
-* Cálculo de usuarios únicos usando las dimensiones de nombre de campaña y ID de campaña: Si puedes ignorar la precisión del nombre de la campaña, puedes sumar el recuento único por ID de campaña y las métricas serán correctas.
-* Puedes agregar los datos usando los campos de jerarquía de la campaña.
+* Usa los días posteriores a la atribución para permitir un cálculo sencillo de las métricas de retención.
+* Cálculo de usuarios únicos usando las dimensiones de nombre de campaña e ID de campaña: Si puedes ignorar la precisión del nombre de la campaña, puedes sumar el recuento único por ID de campaña y las métricas serán correctas.
+* Puedes agregar los datos utilizando los campos de jerarquía de campaña.
 * Los eventos in-app usan el nombre del evento del anunciante y no se asignan a los nombres de tus eventos. Pide al anunciante que te proporcione las asignaciones o que las vea en el dashboard. <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#g-in-app-event-postback-configuration">Asignación de eventos in-app para socios</Anchor>.
 * Los ingresos en USD se calculan usando el tipo de cambio del día del evento.
 * Los eventos de ingresos por publicidad se incluyen cuando están disponibles, pero se actualizan con un retraso de hasta 5 días.
@@ -330,9 +329,9 @@ Redes de publicidad designadas (activadas) por las agencias: La agencia no puede
 
 1. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > Partners integrados.
 2. Busque al socio y selecciónelo.
-3. Haz clic en **Configurar integración**. Se te dirigirá a la página de configuración de la integración.
+3. Haz clic en **Configurar integración**. Se te dirigirá a la página de configuración de la integración.
 4. Verifica que **Activar Partner** esté encendido. De lo contrario, los datos no se comparten.
-5. Ve a la pestaña **Permissions** (Permisos).
+5. Ve a la pestaña **Permisos**.
 6. Activa los siguientes permisos de red de publicidad:
    * **Acceder a datos agregados de conversiones**.
    * **Acceder a datos agregados de eventos in-app**.

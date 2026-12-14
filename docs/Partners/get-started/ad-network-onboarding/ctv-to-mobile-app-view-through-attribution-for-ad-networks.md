@@ -15,7 +15,7 @@ x-zendesk:
     - CTV Attribution
     - Ad Networks
   created_at: '2022-08-21T06:49:24Z'
-  edited_at: '2026-08-28T00:37:41Z'
+  edited_at: '2026-12-10T14:30:48Z'
   id: 8528418936977
   locale: es
   section: Ad network onboarding
@@ -34,7 +34,7 @@ Con las URL de impresiones multiplataforma de AppsFlyer, puedes atribuir instala
 
 La atribución view-through de CTV a aplicación móvil usa una <Anchor target="_blank" href="/marketers/es/docs/set-up-cross-platform-links-for-multi-device-campaigns#setup">URL de impresión OneLink</Anchor> basada en una plantilla OneLink multiplataforma (con un ID de plantilla) creada por los anunciantes. Esto permite a los anunciantes agrupar varias apps de diferentes plataformas (por ejemplo, apps para Android e iOS) utilizando una única URL.
 
-Cuando los usuarios ven el anuncio en CTV, envías a AppsFlyer la URL de impresión en tiempo real. 
+Cuando los usuarios ven el anuncio en CTV, envías a AppsFlyer la URL de la impresión en tiempo real. 
 
 URL de ejemplo:
 
@@ -83,24 +83,24 @@ Los siguientes parámetros se utilizan para proporcionar datos de atribución y
 | Parámetro | Obligatorio | Descripción |
 | --- | --- | --- |
 | template\_id | ✓ | El ID de la <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template">plantilla OneLink</Anchor>. La plantilla contiene configuraciones básicas de predicción para las aplicaciones del anunciante y es la base para crear otros enlaces. Nota: No codifiques nunca el valor de `template_id`. |
-| pid | ✓ | El identificador del partner, asignado por AppsFlyer a la fuente de medios (ad network) que publica el anuncio. |
+| PID | ✓ | El identificador del partner, asignado por AppsFlyer a la fuente de medios (ad network) que publica el anuncio. |
 | af\_xplatform | ✓ | <ul><li>Lo establece el anunciante para indicar si el enlace admite la atribución multiplataforma.</li><li>Valores: true/false</li></ul> |
-| af\_xplatform\_vt\_lookback | - | Ventana configurable que indica el número de horas tras la impresión durante las cuales la instalación de la app puede atribuirse a la impresión. Valores de parámetros disponibles: 1h - 72h (horas). El valor predeterminado es 24 h. |
+| af\_xplatform\_vt\_lookback | - | Ventana configurable que indica el número de horas tras la impresión durante las cuales la instalación de la app puede atribuirse a la impresión. Valores de parámetros disponibles: 1h - 72h (horas). El valor predeterminado es 24h. |
 | af\_ip | ✓ | <ul><li>La dirección IP del dispositivo CTV que muestra el anuncio.</li><li>Si la dirección IP no se envía en la URL, debe enviarse en los encabezados de la solicitud para que AppsFlyer pueda realizar la atribución de CTV a aplicación móvil.</li></ul> |
 | af\_ua | ✓ | <ul><li>El agente de usuario del dispositivo CTV que muestra el anuncio.</li><li>Si el agente de usuario no se envía en la URL, debe enviarse en los encabezados de la solicitud para que AppsFlyer pueda realizar la atribución de CTV a aplicación móvil.</li></ul> |
-| af\_source\_platform | - | <ul><li>Una lista fija de valores para representar el sistema operativo donde ocurre la impresión.</li><li>Valores:<ul><li>Android</li><li>ios</li><li>tizen</li><li>webos</li><li>smartcast</li><li>roku</li><li>Windows Phone</li><li>vidaa</li><li>PlayStation</li><li>sitio web</li></ul></li></ul> |
+| af\_source\_platform | - | <ul><li>Una lista fija de valores para representar el sistema operativo donde ocurre la impresión.</li><li>ID de cuenta del anunciante en la ad network<ul><li>Android</li><li>ios</li><li>tizen</li><li>webos</li><li>smartcast</li><li>roku</li><li>Windows Phone</li><li>vidaa</li><li>PlayStation</li><li>sitio web</li></ul></li></ul> |
 | af\_source\_device\_category | - | <ul><li>Lista predefinida de valores para representar el tipo de dispositivo donde se produce la impresión.<ul><li>tv</li><li>mobile\_phone</li><li>Escritorio</li><li>tablet</li><li>set\_top\_box</li><li>games\_console</li><li>unknown\_device\_category</li><li>media\_player</li></ul></li></ul> |
 
 Otros parámetros que se pueden añadir a la URL se encuentran en el <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">artículo sobre la estructura y los parámetros del enlace de atribución</Anchor>.
 
 </Accordion>
 
-<Accordion title="Características y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| Caducado | Description |
+| Caducado | Descripción |
 | --- | --- |
 | Ventana de atribución | Entre 1 y 72 horas, según el parámetro de ventana de lookback `af_xplatform_vt_lookback`. |
-| Reorientación | <ul><li>Reatribución: Compatible con multiplataforma a dispositivos móviles. No es compatible con otras plataformas.</li><li>Re-engagement: No compatible</li></ul> |
+| Reorientación | <ul><li>Reatribución: Compatible con cross-platform-to-mobile. No para otras plataformas.</li><li>Reengagement: No compatible</li></ul> |
 | Método de atribución | Atribución por visualización mediante modelado probabilístico (dirección IP) |
 | Atribución por hogar | Compatible. Es decir, se pueden atribuir múltiples instalaciones dentro del mismo hogar a la misma impresión de anuncio de CTV. |
 | Probar la integración del partner | No disponible para redes publicitarias que han sido señaladas por altas tasas de fraude de app móvil a app móvil o están afiliadas a diferentes fuentes de medios señaladas. |

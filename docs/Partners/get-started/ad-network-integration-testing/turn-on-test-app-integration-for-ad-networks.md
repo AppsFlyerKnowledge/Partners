@@ -13,7 +13,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-05-22T15:56:20Z'
-  edited_at: '2026-11-13T01:46:44Z'
+  edited_at: '2026-12-10T14:30:40Z'
   id: 360020713538
   locale: es
   section: Ad network integration testing
@@ -44,8 +44,8 @@ Actualmente, el acceso a las aplicaciones de prueba se concede de forma manual. 
 
 Una vez que tengas acceso, sigue los pasos de prueba correspondientes a tu plataforma:
 
-* <Anchor target="_blank" href="/partners/es/docs/ios-integration-testing-for-ad-networks">iOS: pruebas de integración para ad network</Anchor>
-* <Anchor target="_blank" href="/partners/es/docs/android-integration-testing-for-ad-networks">Pruebas de integración para ad network en Android</Anchor>
+* <Anchor target="_blank" href="/partners/es/docs/ios-integration-testing-for-ad-networks">iOS integration testing for ad networks</Anchor>
+* <Anchor target="_blank" href="/partners/es/docs/android-integration-testing-for-ad-networks">Pruebas de integración de Android para ad networks</Anchor>
 
 <div id="option-2-use-an-advertisers-app" />
 
@@ -53,7 +53,7 @@ Una vez que tengas acceso, sigue los pasos de prueba correspondientes a tu plata
 
 Usa esta opción si trabajas con un anunciante dispuesto a colaborar que tenga una aplicación disponible para hacer pruebas. Después, sigue los pasos de prueba correspondientes a tu plataforma:
 
-* <Anchor target="_blank" href="/partners/es/docs/ios-integration-testing-for-ad-networks">iOS: pruebas de integración para ad network</Anchor>
-* <Anchor target="_blank" href="/partners/es/docs/android-integration-testing-for-ad-networks">Pruebas de integración para ad network en Android</Anchor>
+* <Anchor target="_blank" href="/partners/es/docs/ios-integration-testing-for-ad-networks">iOS integration testing for ad networks</Anchor>
+* <Anchor target="_blank" href="/partners/es/docs/android-integration-testing-for-ad-networks">Pruebas de integración de Android para ad networks</Anchor>
 
 <div data-zendesk-anchors="test-your-integration-ios-and-android=prueba-tu-integraci%C3%B3n-ios-y-android h_01HKA15VM7FM69X0AZ1V2H5XPJ=prueba-tu-integraci%C3%B3n-ios-y-android h_01M74ZAR1H65Y8SJC1E927M3ZZ=opci%C3%B3n-1-usa-las-aplicaciones-de-prueba-de-appsflyer h_01M74ZAR1H3S73ZHJBT6DK3810=opci%C3%B3n-2-usa-la-aplicaci%C3%B3n-de-un-anunciante" />

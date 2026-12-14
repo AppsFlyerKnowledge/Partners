@@ -16,25 +16,25 @@ x-zendesk:
     - SKAdNetwork (SKAN)
     - Ad Networks
   created_at: '2024-07-31T19:51:34Z'
-  edited_at: '2026-08-12T12:27:33Z'
+  edited_at: '2026-12-10T14:29:14Z'
   id: 27168206416017
   locale: es
   section: Data Locker
   section_id: 6551591547409
   url: https://support.appsflyer.com/hc/es/articles/27168206416017
 ---
-> **En resumen:** El reporte de Data Locker de Single Source of Truth (SSOT) ofrece una vista general unificada y precisa del rendimiento de las campañas de aplicaciones mediante la combinación de datos de varios métodos de atribución, como la coincidencia de ID y SKAN.  Proporciona una forma de cargar datos en tus sistemas de BI para obtener la máxima precisión de los datos.
+> **En resumen:** El reporte de Single Source of Truth (SSOT) en Data Locker ofrece una vista general unificada y precisa del rendimiento de las campañas de aplicaciones mediante la combinación de datos de varios métodos de atribución, como la coincidencia de ID y SKAN.  Proporciona una forma de cargar datos en tus sistemas de BI para obtener la máxima precisión de los datos.
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Antes de empezar a compartir los datos contigo, los anunciantes deben [otorgar permisos](/docs/single-source-of-truth-ssot-data-locker-report-for-ad-networks#permissions) en el dashboard.
-> * El reporte de SSOT Data Locker contiene datos basados en el LTV, no en actividades. Esto significa que los datos reflejan el lifetime value de los usuarios en todos los puntos de contacto, en lugar de su actividad in-app o de eventos.
+> * El reporte de SSOT Data Locker contiene datos basados en el LTV, no en actividades. Esto significa que los datos reflejan el lifetime value de los usuarios en todos los puntos de contacto, en lugar de su actividad o eventos in-app.
 
 <div id="what-is-data-locker" />
 
-## ¿Qué es Data Locker?
+## Qué es Data Locker
 
 Data Locker es una solución segura que entrega datos directamente a las principales plataformas en la nube, como AWS, GCS y Snowflake. Esto te permite integrar y consumir datos fácilmente en tus sistemas de BI internos para realizar análisis y reportes completos. <Anchor target="_blank" href="/partners/es/docs/data-locker-for-partners">Saber más</Anchor>
 
@@ -42,7 +42,7 @@ Data Locker es una solución segura que entrega datos directamente a las princip
 
 ## ¿Qué es Single Source of Truth (SSOT)?
 
-Tiene como objetivo resolver los problemas de fragmentación de datos al ofrecer una vista general unificada y precisa del rendimiento de las campañas de aplicaciones mediante la combinación de datos de varios métodos de atribución, como la coincidencia de ID y SKAN. <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-guide-for-ios-attribution">Saber más</Anchor>
+Tiene como objetivo resolver los problemas de fragmentación de datos al ofrecer una vista general unificada y precisa del rendimiento de las campañas de aplicaciones mediante la combinación de datos de varios métodos de atribución, como la coincidencia de ID y SKAN. <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-guide-for-ios-attribution">Saber más</Anchor>.
 
 <div id="benefits-of-ssot-reports-in-data-locker" />
 
@@ -59,7 +59,7 @@ El reporte de Single Source of Truth proporciona la misma visibilidad que utiliz
 
 Usa este procedimiento para configurar Data Locker. Los cambios en la configuración tienen efecto en 3 horas.
 
-**Requisitos previos:**
+**Requisito previo:**
 
 Completa uno o más de los siguientes procedimientos de almacenamiento:
 
@@ -82,37 +82,37 @@ Completa uno o más de los siguientes procedimientos de almacenamiento:
 
 <Accordion title="Permisos">
 
-Ad networks designadas (activadas) por las agencias: La agencia no puede conceder el permiso. La agencia debe pedirle al anunciante que le otorgue los permisos.
+Redes de publicidad designadas (activadas) por las agencias: La agencia no puede conceder el permiso. La agencia debe pedirle al anunciante que le otorgue los permisos.
 
 **Para permitir que la ad networks obtenga datos de Single Source of Truth (SSOT):**
 
 1. En AppsFlyer, en el menú lateral, selecciona **Colaborar** > **Partners integrados**.
-2. Busca al partner y selecciónalo.
+2. Busque al socio y selecciónelo.
 3. Haz clic en **Configurar integración**. Se te dirigirá a la página de configuración de la integración.
 4. Verifica que **Activar partner** esté encendido. De lo contrario, los datos no se comparten.
 5. Ve a la pestaña **Permisos** .
-6. Activa los siguientes permisos de ad network:
+6. Activa los siguientes permisos de red de publicidad:
    * **Acceder a datos agregados de conversiones**.
    * **Acceder a datos agregados de eventos in-app**.
    * **Acceder a datos agregados de ingresos**.
 7. Haz clic en **Guardar permisos**.
-8. Notifica a la ad network que has concedido los permisos.
+8. Notifica a la red publicitaria que has concedido los permisos.
 9. Si tienes varias aplicaciones, repite el procedimiento para cada aplicación integrada con el partner.
 
 </Accordion>
 
 <div id="ssot-report-facts" />
 
-<Accordion title="Reportar hechos de SSOT">
+<Accordion title="Datos de los reportes de SSOT">
 
 | Nombre | Descripción |
 | --- | --- |
-| Reportes disponibles | Los siguientes reportes están disponibles:<ul><li>Adquisición de usuarios: atribuye las conversiones a los canales de adquisición de usuarios. Esto incluye la actividad posterior a la instalación que se produce durante las ventanas de reengagement.</li><li>Retargeting: atribuye las conversiones a los canales de retargeting para los eventos que ocurren:<ul><li>Como resultado de reatribuciones.</li><li>Durante una ventana de reengagement.</li></ul></li><li>Unificado: atribuye las conversiones al canal de último contacto, de acuerdo con las reglas de <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">doble atribución</Anchor> de AppsFlyer. Esto significa que la actividad posterior a la instalación que se produce durante los reengagements se muestra en la fuente de medios de retargeting y no en la fuente multimedia de UA.</li></ul> |
+| Reportes disponibles | Los siguientes reportes están disponibles:<ul><li>Adquisición de usuarios: atribuye las conversiones a los canales de adquisición de usuarios. Esto incluye la actividad posterior a la instalación que se produce durante las ventanas de re-engagement.</li><li>Retargeting: atribuye las conversiones a los canales de retargeting para los eventos que ocurren:<ul><li>Como resultado de las reatribuciones.</li><li>Durante una ventana de re-engagement.</li></ul></li><li>Unificado: atribuye las conversiones al canal de último contacto, de acuerdo con las reglas de <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">doble atribución</Anchor> de AppsFlyer. Esto significa que la actividad posterior a la instalación que se produce durante los re-engagements se muestra en la fuente de medios de retargeting y no en la fuente multimedia de UA.</li></ul> |
 | Período de reporte | El reporte proporciona métricas de cohorte hasta 7 días después de la instalación. |
 | Estructura de directorios | La estructura de directorios está organizada por fecha de instalación. Cada carpeta de fecha de instalación incluye varias versiones creadas a diario. Cada versión refleja los datos acumulativos actualizados para esta fecha de instalación. Esto significa que solo debes procesar la última versión del reporte disponible. <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-data-locker-report-for-marketers#estructura-de-directorios">Saber más</Anchor> |
 | Estructura del reporte | El esquema del reporte (incluidas las dimensiones y las métricas) es fijo y no se puede modificar. |
 | Zona horaria | UTC |
-| Actualización de datos | <ul><li>A diario.</li><li>Las métricas se calculan con los datos disponibles a medianoche UTC, que es el final del día.</li><li>SLA: Los nuevos reportes estarán disponibles en Data Locker antes de las 16:00 UTC. Cada día se crea una nueva versión para las últimas 15 fechas de instalación. <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-data-locker-report-for-marketers#report-folder-hierarchy">Ver más</Anchor></li></ul> |
+| Actualización de los datos | <ul><li>A diario.</li><li>Las métricas se calculan con los datos disponibles a medianoche en UTC, que es el final del día.</li><li>SLA: Los nuevos reportes estarán disponibles en Data Locker antes de las 16:00 UTC. Cada día se crea una nueva versión para las últimas 15 fechas de instalación. <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-data-locker-report-for-marketers#report-folder-hierarchy">Ver más</Anchor></li></ul> |
 
 </Accordion>
 
@@ -225,7 +225,7 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
   <thead>
     <tr>
       <th>
-        Nombre del campo
+        Nombre de campo
       </th>
       <th>
         Descripción
@@ -242,7 +242,7 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
         id\_del\_anuncio\_af
       </td>
       <td>
-        Identificador de anuncios. Jerarquía de campañas.
+        Identificador de anuncios. Jerarquía de campañas
       </td>
       <td>
         string
@@ -264,7 +264,7 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
         af\_adset\_id
       </td>
       <td>
-        Identificador del conjunto de anuncios. Jerarquía de campañas.
+        Identificador del conjunto de anuncios. Jerarquía de campañas
       </td>
       <td>
         string
@@ -353,11 +353,11 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
         nombre\_del\_evento
       </td>
       <td>
-        Identifica el evento. Algunos nombres de eventos tienen un significado específico, mientras que otros se refieren a eventos in-app establecidos por el anunciante.
+        Identifica el evento. Algunos nombres de eventos tienen un significado específico, mientras que otros se relacionan con eventos in-app establecidos por el anunciante en la aplicación.
 
-        | nombre\_del\_evento | ¿Qué hizo el usuario? |
+        | nombre\_del\_evento | Qué hizo el usuario |
         | --- | --- |
-        | af\_conversion | Usuario convertido. Utiliza conversion\_type para identificar si se trata de una instalación, una descarga repetida, una reatribución o un reengagement. o re-engagement. |
+        | af\_conversion | Usuario convertido. Utiliza conversion\_type para identificar si se trata de una instalación, una descarga repetida, una reatribución o un re-engagement. o re-engagement. |
         | Evento in-app definido por el anunciante | Realizó un evento in-app en la aplicación. |
       </td>
       <td>
@@ -369,7 +369,7 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
         geolocalización
       </td>
       <td>
-        El código ISO de país. Los datos se derivan de la dirección IP del usuario en los métodos de atribución clásicos de AppsFlyer, mientras que en SKAN los datos se enriquecen a partir de ad networks o se modelan.
+        El código ISO del país. Los datos se derivan de la dirección IP del usuario en los métodos de atribución clásicos de AppsFlyer, mientras que en SKAN los datos se enriquecen a partir de ad networks o se modelan.
       </td>
       <td>
         string
@@ -385,7 +385,7 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
         AF:
 
         * UA: La primera apertura después de la instalación.
-        * Retargeting: La primera apertura después del reengagement o la reatribución
+        * Tipo de app
       </td>
       <td>
         string
@@ -431,7 +431,7 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
         tipo\_de\_conversión
       </td>
       <td>
-        Valores posibles:  
+        Posibles valores:  
         Instalación: El usuario descarga y abre una aplicación por primera vez.  
         Reatribución: El usuario vuelve a instalar la app y se atribuye a una nueva campaña.  
         Vuelve a descargar la aplicación (SKAN): El usuario vuelve a instalar la aplicación después de desinstalarla.  
@@ -466,10 +466,10 @@ Las métricas cubren los datos de las atribuciones, los ingresos y los usuarios 
 
 AppsFlyer modela datos que los reportes básicos de SKAdNetwork no pueden proporcionar.
 
-* Valores de conversión nulos (CV): En SKAN, Apple puede reemplazar los datos reales por un valor "Nulo" para mantener la privacidad del usuario. Para garantizar que no se omita ningún dato, estos valores nulos se modelan en SSOT. <Anchor target="_blank" href="/marketers/es/docs/skan-modeled-data#null-conversion-values">Saber más</Anchor>
-* Métricas posteriores a la instalación más largas: La granularidad de los datos de SKAN para los períodos posteriores a la instalación más allá de los dos primeros días es limitada, lo que puede generar imprecisiones. Para mantener una alta calidad de los datos, modelamos los ingresos y los usuarios únicos de eventos in-app para days\_post\_attribution superiores a 2. <Anchor target="_blank" href="/marketers/es/docs/skan-modeled-data#revenue-ltv">Saber más</Anchor>
+* Valores de conversión nulos (CV): En SKAN, Apple puede reemplazar los datos reales por un valor "Nulo" para mantener la privacidad del usuario. Para garantizar que no se omita ningún dato, estos valores nulos se modelan en SSOT. <Anchor target="_blank" href="/marketers/es/docs/skan-modeled-data#null-conversion-values">Saber más</Anchor>.
+* Métricas posteriores a la instalación más largas: La granularidad de los datos de SKAN para los períodos posteriores a la instalación más allá de los dos primeros días es limitada, lo que puede generar imprecisiones. Para mantener una alta calidad de los datos, modelamos los ingresos y los usuarios únicos de eventos in-app para days\_post\_attribution superiores a 2. <Anchor target="_blank" href="/marketers/es/docs/skan-modeled-data#revenue-ltv">Saber más</Anchor>.
 
-Datos de geolocalización: SKAN limita la granularidad de los datos y, a menudo, hace que los datos de geolocalización no estén disponibles. En estos casos, modelamos los datos para permitir un análisis de rendimiento eficiente. <Anchor target="_blank" href="/marketers/es/docs/skan-modeled-data#geo">Saber más</Anchor>
+Datos de geolocalización: SKAN limita la granularidad de los datos y, a menudo, hace que los datos de geolocalización no estén disponibles. En estos casos, modelamos los datos para permitir un análisis de rendimiento eficiente. <Anchor target="_blank" href="/marketers/es/docs/skan-modeled-data#geo">Saber más</Anchor>.
 
 </Accordion>
 
@@ -518,7 +518,7 @@ Ejemplos (suponiendo que la fecha de instalación sea el 1 de enero):
 * Los reportes incluirán todos los datos disponibles para la fecha de instalación. Por ejemplo, el 18 de abril, la versión más reciente de cada fecha de instalación contiene todos los datos hasta ese momento del 18 de abril.
 * Consejo: Procesa siempre la última versión del reporte disponible para garantizar la precisión.
 
-Cada fecha de instalación está limitada a un máximo de 15 versiones. Después de 15 días, todas las métricas están completamente corregidas y completadas. <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-data-locker-report-for-marketers#partial-data">Saber más</Anchor>
+Cada fecha de instalación está limitada a un máximo de 15 versiones. Después de 15 días, todas las métricas están completamente corregidas y completadas. <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-data-locker-report-for-marketers#partial-data">Saber más</Anchor>.
 
 </Accordion>
 
@@ -570,11 +570,11 @@ Leyenda:
 
 <div id="bi-developer-considerations" />
 
-## Consideraciones para desarrolladores de BI
+## Consideraciones del desarrollador de BI
 
 **Alcance de los datos en el reporte:**
 
-Los reportes contienen datos sobre las instalaciones de adquisición de usuarios, las reatribuciones de retargeting (descargas repetidas en SKAN) y los reengagements, junto con sus eventos in-app relacionados.
+Los reportes contienen datos sobre las instalaciones de adquisición de usuarios, las reatribuciones de retargeting (descargas repetidas en SKAN) y los re-engagements, junto con sus eventos in-app relacionados.
 
 <div id="loading-reports" />
 
@@ -598,7 +598,7 @@ Puedes cargar reportes unificados, de adquisición de usuarios y de retargeting 
 
 <div id="important" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Dos puntos (:)**
 >
 > El reporte incluye una dimensión, days\_post\_attribution, que asocia los ingresos y los datos de usuario únicos con el número específico de días posteriores a la instalación.
 
@@ -613,7 +613,7 @@ Un ejemplo de error común es aplicar una lógica simplificada que suma la colum
 
 <div id="considerations" />
 
-<Accordion title="Consideraciones">
+<Accordion title="consideraciones">
 
 **Consejos y consideraciones:**
 
@@ -647,7 +647,7 @@ En esta consulta, hacemos lo siguiente:
 SELECT install_date, SUM(unique_users) AS total_attributions
 FROM ssot_unified
 WHERE event_name = 'af_conversion'
-    AND af_c_id = '4475903638579'  -- Cambia a tu campaña específica
+    AND af_c_id = '4475903638579'  -- Cámbialo por tu campaña específica
     AND app_id = 'YOUR_APP'
 GROUP BY install_date;
 ```
@@ -852,7 +852,7 @@ GROUP BY install_date, media_source;
 
 <Accordion title="Rasgos y limitaciones">
 
-| Caducado | Nota |
+| Caducado | Observación |
 | --- | --- |
 | Disponibilidad de reporte por día | Solo los días de instalación en los que el selector de SSOT estaba activado al final del día tendrán un reporte de SSOT para ese día. |
 | Métricas de dos días post-instalación | <ul><li>Para SKAN 4 en Conversion Studio: Los datos son de 2 días posteriores a la instalación.</li><li>Para SKAN 3 en Conversion Studio: Los datos se basan en la ventana de actividad de SKAN definida.<br />Ejemplo: Si el período de actividad es de 24 horas, se cuentan los eventos que ocurren dentro de este período (incluso el día X+1).</li></ul> |
@@ -863,10 +863,10 @@ GROUP BY install_date, media_source;
 | Datos orgánicos | <ul><li>Disponibles para las métricas de 7 días posteriores a la instalación.</li></ul> |
 | Datos sobre los días posteriores a la conversión (instalación, reatribución y reengagement) | Limitado a 7 días después de la conversión |
 | Transparencia de agencia | Compatible |
-| Cambios de nombre de la campaña | No se admiten. Utiliza el ID de campaña para agrupar y filtrar si se cambiaron los nombres de las campañas. |
+| Multiplataforma | No es compatible. Utiliza el ID de campaña para agrupar y filtrar si se cambiaron los nombres de las campañas. |
 | Redes publicitarias | <ul><li>Puedes acceder a los reportes de SSOT de Data Locker para ver los datos atribuidos a su fuente de medios si:<ul><li>El anunciante tiene SSOT activado en Conversion Studio.</li><li>La ad network está ejecutando campañas de SKAN.</li><li>La ad network tiene los [permisos](/docs/single-source-of-truth-ssot-data-locker-report-for-ad-networks#permissions) necesarios del anunciante para acceder a los datos agregados.</li></ul></li></ul> |
 | Acceso de agencias | No disponible. Los usuarios de agencias pueden ver los datos de SSOT en el dashboard SSOT. |
-| Métricas D7 | <ul><li>Las métricas del D7 para el tráfico orgánico están disponibles a partir del 16 de febrero de 2025.</li><li>Es posible que falten o que sean inferiores a las métricas del D2 si:<ul><li>El intervalo de fechas incluye fechas en las que no han pasado 8 días.</li><li>Los datos modelados no están disponibles (p. ej., menos de 14 días de datos de ingresos). <Anchor target="_blank" href="/marketers/es/docs/skan-modeled-data#revenue-ltv">Saber más</Anchor></li><li>La configuración de SKAN Conversion Studio ha cambiado en los últimos 14 días.</li><li>Hay menos de 10 instalaciones para una fecha determinada.</li></ul></li></ul> |
+| Métricas D7 | <ul><li>Las métricas D7 para el tráfico orgánico están disponibles a partir del 16 de febrero de 2025.</li><li>Es posible que falten o que sean inferiores a las métricas del D2 si:<ul><li>El intervalo de fechas incluye fechas en las que no han pasado 8 días.</li><li>Los datos modelados no están disponibles (p. ej., menos de 14 días de datos de ingresos). <Anchor target="_blank" href="/marketers/es/docs/skan-modeled-data#revenue-ltv">Saber más</Anchor>.</li><li>La configuración de SKAN Conversion Studio ha cambiado en los últimos 14 días.</li><li>Hay menos de 10 instalaciones para una fecha determinada.</li></ul></li></ul> |
 | Nombres de eventos predefinidos | Dado que el nombre del evento 'af\_conversion' se usa para indicar diferentes tipos de conversiones, las aplicaciones que tienen un evento llamado específicamente 'af\_conversion' verán su evento original renombrado como 'af\_conversion\_event'. |
 | Diferencia en moneda local | Como el dashboard de SSOT y el reporte de SSOT de Data Locker no se calculan simultáneamente, pueden producirse pequeñas discrepancias al comparar los ingresos en moneda local del dashboard con la moneda seleccionada en el reporte. Esto se debe a los tipos de cambio ligeramente diferentes utilizados en el momento en que se calcularon los datos. |
 | Datos parciales del D7 de SKAN | A medida que se modelen los datos del D7 de SKAN y la versión inicial esté lista 7 días después de la instalación, al analizar las métricas del D7 durante los últimos 7 días, los datos D7 serán parciales. Para los registros en los que el método de atribución es SKAN, las métricas D7 serán más bajas que las métricas D2. |
@@ -875,4 +875,4 @@ GROUP BY install_date, media_source;
 
 </Accordion>
 
-<div data-zendesk-anchors="h_01J455DHWAB1J9611A4KA40PZM=nota ssot-reports-in-data-locker=qu%C3%A9-es-data-locker h_01J454K90GWKME8F4JCDQKM3CK=qu%C3%A9-es-data-locker what-is-single-source-of-truth-ssot=qu%C3%A9-es-single-source-of-truth-ssot h_01J454K90GRCFR3PSAQRTX98B4=qu%C3%A9-es-single-source-of-truth-ssot benefits-of-ssot-reports-in-data-locker=ventajas-de-los-reportes-ssot-en-data-locker h_01J454PANH9J6ZZ069RS6FVWZM=ventajas-de-los-reportes-ssot-en-data-locker h_01J46C54ZB4YYTZ6CDHHC0EC8P=setting-up-data-locker h_01J455Q07J5XPYEBVP3BZ1FMVH=permissions h_01J29BTC9CESJF592P616WMK46=ssot-report-facts report-structure::673746b9=estructura-del-reporte h_01J29CQ5K4JBEP4X8YQ0V32WYR=estructura-del-reporte h_01J29CHBX2QNFTAQSA1W01PFH0=field-formats h_01J29BTC9CJ8GZDDCHK9NBZ4YX=dimensions h_01J29BTC9C86YMVEY17QQZNZCV=metrics h_01J29BTC9CH3DAA7ZRHG8C04MF=modeled-data h_01J29M72WAPH3KEW9N60JHTT3W=partial-data directory-structure=estructura-de-directorios h_01J29MB7B7Q3PJ9YWFQESWN0KD=estructura-de-directorios h_01J29MCSH4V41CPB7ZG41751QW=report-folder-hierarchy h_01J29MCSH40ATHNAJMY8KR7ANZ=directory-and-filename-structure bi-developer-considerations=consideraciones-para-desarrolladores-de-bi h_01J29MS6XV7XYTA9Q81454WEQN=consideraciones-para-desarrolladores-de-bi h_01J2F4HG8YHDGYFKHBBC5KSN2G=loading-reports h_01J2F4HG8YKNEVGEWTR91ADSDS=days-postattribution h_01J3YT1X908JVMDXKRQBCRD1JR=importante h_01J2F4HG8YAAE0E04Y6Q9Z62NZ=considerations h_01J3A82HZF14CCS027FE991M0T=example-use-cases h_01J3A883DQFQE0WTTY4FMX3AQ4=calculating-total-attributions-per-campaign h_01J3A883DQ82K71XY408M2BW0B=calculating-conversions-installs-redownloads-to-compare-to-the-installs-in-the-dashboard-per-unique-campaign h_01J3A883DQ5QAVH6AX7CGCBSWG=calculating-retargeting-conversions-per-geo h_01J3A883DQE25X31SPPF166BRH=calculating-installs-by-attribution-method-per-media-source h_01J3A883DQ8QVR8WKPPX1QF414=calculating-cumulative-revenue-of-7-days-postinstall-for-facebook-per-adset h_01J3A883DQ51T3Z6H239P5JDJ1=calculating-cumulative-revenue-for-selected-postinstall-periods h_01J3A883DQXRCQ4NWY0BCX886E=calculating-revenue-from-a-specific-inapp-event-purchase-per-media-source h_01J3A883DQRR62BWQ6JBTZ7238=calculating-inapp-event-conversion-rate-for-2-days-postinstalls h_01J3A883DRPEVDQCWKCT9M3EC1=calculating-arpu-for-7-days-and-2-days-postinstall-per-campaign-id h_01J3A883DRRZ9Y8F3KNAAPZT2S=calculating-amount-of-duplicates-per-media-source-in-this-query h_01J29MV69M667QDHMS5WGYKPCZ=traits-and-limitations" />
+<div data-zendesk-anchors="h_01J455DHWAB1J9611A4KA40PZM=advertencia ssot-reports-in-data-locker=qu%C3%A9-es-data-locker h_01J454K90GWKME8F4JCDQKM3CK=qu%C3%A9-es-data-locker what-is-single-source-of-truth-ssot=qu%C3%A9-es-single-source-of-truth-ssot h_01J454K90GRCFR3PSAQRTX98B4=qu%C3%A9-es-single-source-of-truth-ssot benefits-of-ssot-reports-in-data-locker=ventajas-de-los-reportes-ssot-en-data-locker h_01J454PANH9J6ZZ069RS6FVWZM=ventajas-de-los-reportes-ssot-en-data-locker h_01J46C54ZB4YYTZ6CDHHC0EC8P=setting-up-data-locker h_01J455Q07J5XPYEBVP3BZ1FMVH=permissions h_01J29BTC9CESJF592P616WMK46=ssot-report-facts report-structure::673746b9=estructura-del-reporte h_01J29CQ5K4JBEP4X8YQ0V32WYR=estructura-del-reporte h_01J29CHBX2QNFTAQSA1W01PFH0=field-formats h_01J29BTC9CJ8GZDDCHK9NBZ4YX=dimensions h_01J29BTC9C86YMVEY17QQZNZCV=metrics h_01J29BTC9CH3DAA7ZRHG8C04MF=modeled-data h_01J29M72WAPH3KEW9N60JHTT3W=partial-data directory-structure=estructura-de-directorios h_01J29MB7B7Q3PJ9YWFQESWN0KD=estructura-de-directorios h_01J29MCSH4V41CPB7ZG41751QW=report-folder-hierarchy h_01J29MCSH40ATHNAJMY8KR7ANZ=directory-and-filename-structure bi-developer-considerations=consideraciones-del-desarrollador-de-bi h_01J29MS6XV7XYTA9Q81454WEQN=consideraciones-del-desarrollador-de-bi h_01J2F4HG8YHDGYFKHBBC5KSN2G=loading-reports h_01J2F4HG8YKNEVGEWTR91ADSDS=days-postattribution h_01J3YT1X908JVMDXKRQBCRD1JR=dos-puntos- h_01J2F4HG8YAAE0E04Y6Q9Z62NZ=considerations h_01J3A82HZF14CCS027FE991M0T=example-use-cases h_01J3A883DQFQE0WTTY4FMX3AQ4=calculating-total-attributions-per-campaign h_01J3A883DQ82K71XY408M2BW0B=calculating-conversions-installs-redownloads-to-compare-to-the-installs-in-the-dashboard-per-unique-campaign h_01J3A883DQ5QAVH6AX7CGCBSWG=calculating-retargeting-conversions-per-geo h_01J3A883DQE25X31SPPF166BRH=calculating-installs-by-attribution-method-per-media-source h_01J3A883DQ8QVR8WKPPX1QF414=calculating-cumulative-revenue-of-7-days-postinstall-for-facebook-per-adset h_01J3A883DQ51T3Z6H239P5JDJ1=calculating-cumulative-revenue-for-selected-postinstall-periods h_01J3A883DQXRCQ4NWY0BCX886E=calculating-revenue-from-a-specific-inapp-event-purchase-per-media-source h_01J3A883DQRR62BWQ6JBTZ7238=calculating-inapp-event-conversion-rate-for-2-days-postinstalls h_01J3A883DRPEVDQCWKCT9M3EC1=calculating-arpu-for-7-days-and-2-days-postinstall-per-campaign-id h_01J3A883DRRZ9Y8F3KNAAPZT2S=calculating-amount-of-duplicates-per-media-source-in-this-query h_01J29MV69M667QDHMS5WGYKPCZ=traits-and-limitations" />

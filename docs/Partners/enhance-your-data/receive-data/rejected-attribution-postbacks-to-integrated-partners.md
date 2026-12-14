@@ -14,7 +14,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-09-19T07:03:47Z'
-  edited_at: '2026-08-12T12:28:39Z'
+  edited_at: '2026-12-10T14:30:18Z'
   id: 115004744123
   locale: es
   section: Receive data
@@ -50,14 +50,14 @@ La siguiente tabla enumera la razón del rechazo, el valor de la razón del rech
 | --- | --- | --- | --- |
 | anomalías en ctit | El tiempo medido de clic a instalación en segundos | . | Las anomalías de CTIT son clics atribuidos que han sido bloqueados debido a CTIT irrazonable (tiempo de clic a instalación). |
 | store\_install\_validation | N/D | . | Instalaciones que fallaron la validación en el App Store |
-| lista negra de sitios | ID del sitio | . | Instalaciones procedentes de IDs de sitios que AppsFlyer bloqueó debido a una alta densidad de actividad fraudulenta. Determinado por nuestros algoritmos internos. |
+| lista negra de sitios | ID de sitio | . | Instalaciones procedentes de IDs de sitios que AppsFlyer bloqueó debido a una alta densidad de actividad fraudulenta. Determinado por nuestros algoritmos internos. |
 | Bots | N/D | . | Intentos de instalación bloqueados realizados por Bots |
 | inundación de clics | ID del sitio o vacío | . | Instalaciones provenientes de clusters bloqueados por AppsFlyer debido a un gran número de instalaciones con un alto CTIT y una baja tasa de conversión. |
 | anomalías en el comportamiento | N/D | . | Anomalías de comportamiento siendo fraude de instalación bloqueadas debido a un comportamiento posterior a la instalación inconsistente y anormal. |
 | secuestro de instalación | N/D | . | La instalación de secuestro se atribuye a clics bloqueados en función de un tiempo de clic y de instalación irrazonable, basado en la API del lado del servidor de Google Play. |
-| validación\_bots | Nombres de reglas u vacío | ✓ | Regla definida por el cliente. |
-| validación\_secuestro | Nombres de reglas | ✓ | Regla definida por el cliente. |
-| capa\_ai | N/D | . | Se utilizan modelos de AI para analizar grandes cantidades de puntos de datos, mejorando las capacidades de detección para identificar actividades fraudulentas en dispositivos e instalaciones. |
+| bots de validación | Nombres de reglas u vacío | ✓ | Regla definida por el cliente. |
+| secuestro durante la validación | Nombres de reglas | ✓ | Regla definida por el cliente. |
+| capa\_ai | N/D | . | Los modelos de inteligencia artificial se emplean para analizar grandes volúmenes de datos, mejorando las capacidades de detección para identificar actividades fraudulentas en dispositivos e instalaciones. |
 
 <div id="reject-reasons-for-in-app-events" />
 
@@ -66,7 +66,7 @@ La siguiente tabla enumera la razón del rechazo, el valor de la razón del rech
 | Razón del rechazo | Valor de la razón del rechazo | Explicación |
 | --- | --- | --- |
 | Hereda de la instalación | Hereda de la instalación | Instalación inicial identificada como falsa basada en<Anchor target="_blank" href="/marketers/es/docs/protect360-raw-data-reports#motivos-de-bloqueo">instalación</Anchor> o<Anchor target="_blank" href="/marketers/es/docs/protect360-raw-data-reports#motivos-de-bloqueo"> motivo de lista denegada</Anchor> |
-| inapps\_bots | parámetros\_de\_dispositivo\_falso | el algoritmo de AppsFlyer detecta fraude |
+| inapps\_bots | parámetros de dispositivo falso | El algoritmo de AppsFlyer detecta el fraude |
 | validación\_inapps | nombre\_de\_evento\_inválido | Basado en la regla de validación solicitada o definida manualmente |
 | validación\_inapps | valor\_de\_evento\_inválido | Basado en la regla de validación solicitada o definida manualmente |
 | validación\_inapps | Nombre/s\_de\_la\_regla | Basado en reglas definidas manualmente |
