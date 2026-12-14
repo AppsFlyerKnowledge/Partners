@@ -13,7 +13,7 @@ x-zendesk:
     - Protect360
     - Ad Networks
   created_at: '2017-09-19T08:27:29Z'
-  edited_at: '2026-08-12T12:27:36Z'
+  edited_at: '2026-12-10T14:29:17Z'
   id: 115004745523
   locale: es
   section: Rejected traffic
@@ -75,7 +75,7 @@ Limitaciones:
 
 <div id="raw-data-reports" />
 
-### Informes de datos sin procesar
+### Reportes de raw data
 
 **Requisitos previos: Permiso del anunciante para acceder a ProtectLITE y Protect360.**
 
@@ -106,13 +106,13 @@ Obtenga más información sobre los <Anchor target="_blank" href="/marketers/es/
 
 #### Informes de la API de Protect360
 
-| Informe | Actualización de datos | Descripción |
+| Reporte | Actualización de los datos | Descripción |
 | --- | --- | --- |
 | Fraude en eventos dentro de la aplicación posteriores a la atribución | Diariamente a las 10:00 UTC | <ul><li>Eventos dentro de la aplicación llevados a cabo por instalaciones identificadas como fraudulentas.</li><li>Cualquier otro evento dentro de la aplicación que se considere fraudulento independientemente de la instalación.</li></ul>El informe puede filtrarse opcionalmente por tipo de evento en la aplicación, como se describe en la tabla de parámetros que se presenta a continuación.<br /><br />Tema del informe: `fraud-post-inapps` |
 | Instalaciones posteriores a la atribución | Diariamente a las 10:00 UTC | <ul><li>Instalaciones identificadas como fraudulentas después de la atribución.</li><li>El informe puede filtrarse opcionalmente por la fecha de detección, como se describe en la sección siguiente.</li></ul>Tema del informe:  detección |
-| Instalaciones | En tiempo real | Instalaciones bloqueadas con motivo del bloqueo<br /><br />Tema del informe:  blocked\_installs\_report |
-| Evento en la aplicación | En tiempo real | Eventos dentro de la aplicación realizados por usuarios bloqueados<br /><br />Tema del informe: `blocked_in-app_events_report` |
-| Clics | En tiempo real | Clics realizados por usuarios bloqueados<br /><br />Tema del informe: `blocked_clicks_report` |
+| Instalaciones | Tiempo real | Instalaciones bloqueadas con motivo del bloqueo<br /><br />Tema del informe:  blocked\_installs\_report |
+| Evento in-app | Tiempo real | Eventos dentro de la aplicación realizados por usuarios bloqueados<br /><br />Tema del informe: `blocked_in-app_events_report` |
+| Clics | Tiempo real | Clics realizados por usuarios bloqueados<br /><br />Tema del informe: `blocked_clicks_report` |
 
 <div id="procedure-for-ad-networks-to-get-protect360-reports-by-download" />
 
@@ -123,7 +123,7 @@ Obtenga más información sobre los <Anchor target="_blank" href="/marketers/es/
 1. Identifique el informe necesario de la lista anterior.
 2. Utilice el ejemplo relevante de curl (en la siguiente sección) para preparar su script.
 3. Asegúrese de reemplazar los siguientes marcadores de posición:
-   1. ID de la aplicación
+   1. Entero
    2. Desde la fecha
    3. Hasta la fecha
    4. Token de portador (token de autenticación de AppsFlyer <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">V2.0</Anchor>)
@@ -214,7 +214,7 @@ Conceptos básicos de la API de la red publicitaria Protect360:
 | Parámetros de ruta (obligatorios) | <ul><li>`app_id`:<ul><li>El identificador de la aplicación, tal como aparece en el panel de AppsFlyer. Insértelo tal cual se muestra en el tablero.</li><li>Asegúrese de usar el prefijo **id.** para las aplicaciones iOS.</li></ul></li><li>P: ¿Las redes reciben correos electrónicos de notificación sobre la limitación de clics?</li></ul> |
 | Tipos de contenido aceptados | `application/json` |
 | Autorización | <ul><li>Token portador en el encabezado de la solicitud.</li><li>![AppsFlyerAdmin_us-en.png](https://files.readme.io/d67fdedd94c56e8da776e590b12883503f47d36f0d58b996c4c64cc5d0e9c675-16281491712785.png)Solicite al administrador el token V2.0 de la página de <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">tokens</Anchor>. Este token tiene aproximadamente 700 caracteres.</li></ul> |
-| Limitación de velocidad | <Anchor target="_blank" href="/marketers/es/docs/report-generation-quotas-rate-limitations">Limitaciones de velocidad</Anchor> |
+| Limitación de tasa | <Anchor target="_blank" href="/marketers/es/docs/report-generation-quotas-rate-limitations">Limitaciones de velocidad</Anchor> |
 | Limitación del rango de fechas | <ul><li>La fecha más antigua admitida: 90 días antes de los datos actuales</li><li>31 días de los 90 días anteriores</li></ul> |
 | Limitaciones de filas | 200K filas |
 | Características del informe | <ul><li>Cadena</li><li>Moneda: USD</li></ul> |
@@ -223,18 +223,18 @@ Conceptos básicos de la API de la red publicitaria Protect360:
 
 <div id="api-parameters" />
 
-<Accordion title="Parámetros de la API">
+<Accordion title="Parámetros de API">
 
 Parámetros de la API de Protect360:
 
 | Parámetro | Descripción | Formato | Obligatorio |
 | --- | --- | --- | --- |
 | id\_aplicación | ID de la aplicación tal como aparece en AppsFlyer | Cadena | Sí |
-| desde | Inicio del rango de fechas:<ul><li>Para las instalaciones, es la fecha de instalación.</li><li>Para eventos dentro de la aplicación, es la fecha del evento.</li></ul> | AAAA-MM-DD | Sí |
-| hasta | Fin del rango de fechas:<ul><li>Para las instalaciones, es la fecha de instalación.</li><li>Para eventos dentro de la aplicación, es la fecha del evento.</li></ul> | AAAA-MM-DD | Sí |
-| nombre\_del\_evento | [Opcional para fraudes en eventos dentro de la aplicación tras la atribución]<br /><br />Filtrar eventos por evento en la aplicación. Limite el informe a eventos específicos. Se pueden incluir uno o más eventos.<br /><br />Ejemplo de uso: `&event_name=af_purchase,af_login` | Cadena | No |
-| detectar desde | [Opcional para instalaciones posteriores a la atribución]<br /><br />Inicio del rango de fechas para la detección de fraude. (Por defecto es 'desde'). | AAAA-MM-DD | No |
-| detectar-hasta | [Opcional para instalaciones posteriores a la atribución]<br /><br />Fin del rango de fechas para la detección de fraude. (Por defecto es 'hasta'.) | AAAA-MM-DD | No |
+| desde | Inicio del rango de fechas:<ul><li>Para las instalaciones, esta es la fecha de instalación.</li><li>Para los eventos dentro de la aplicación, esta es la fecha del evento.</li></ul> | AAAA-MM-DD | Sí |
+| a | Fin del rango de fechas:<ul><li>Para las instalaciones, esta es la fecha de instalación.</li><li>Para los eventos dentro de la aplicación, esta es la fecha del evento.</li></ul> | AAAA-MM-DD | Sí |
+| nombre\_del\_evento | [Opcional para fraudes en eventos dentro de la aplicación posteriores a la atribución]<br /><br />Filtre eventos por evento en la aplicación. Limite el informe a eventos específicos. Se pueden incluir uno o más eventos.<br /><br />Ejemplo de uso: `&event_name=af_purchase,af_login` | Cadena | No |
+| detectar desde | [Opcional para instalaciones posteriores a la atribución]<br /><br />Inicio del rango de fechas para la detección de fraude. (El valor predeterminado es de). | AAAA-MM-DD | No |
+| detectar-a | [Opcional para instalaciones posteriores a la atribución]<br /><br />Fin del rango de fechas de detección de fraude. (El valor predeterminado es.) | AAAA-MM-DD | No |
 
 </Accordion>
 
@@ -286,8 +286,8 @@ Preguntas frecuentes sobre umbrales de impresiones y clics:
 | **Q**: Esto no es fraude. La red trabaja con fuentes económicas y a veces su calidad es baja.<br /><br />**R**: El bajo rendimiento a una escala normal de fuentes no sospechosas no desencadena la limitación de clics. El algoritmo detecta un rendimiento que no podría ser humano. |
 | **Q**: Esto nos impide escalar campañas y no queremos que se bloqueen estas impresiones o clics.<br /><br />**R**: El algoritmo de protección contra fraudes de AppsFlyer protege a los clientes de casos extremos y claros de inundación. No afecta la capacidad de crecimiento, ya que se dirige a impresiones o clics no humanos, donde la mayoría de los bloqueos solo causan problemas. Si tiene preocupaciones, por favor comuníquese con AppsFlyer para tratar sus problemas. |
 | **Q**: Esto no es fraude. ¿Podría ser que AppsFlyer tenga dificultades para manejar el volumen de impresiones o clics?<br /><br />**R**: No tenemos problemas para gestionar el volumen. Damos soporte a algunos de los anunciantes de mayor escala del mundo y procesamos miles de millones de puntos de datos en tiempo real diariamente, incluyendo una gran cantidad de clics legítimos. Como parte de nuestro compromiso de apoyar un crecimiento a gran escala con datos ricos y precisos, actuamos en el mejor interés de nuestros clientes y bloqueamos casos claros de inundación de clics. |
-| P: ¿Qué podemos hacer si prevemos un aumento considerable en el tráfico y el volumen de impresiones/clics, por ejemplo, debido a nuevas campañas? ¿Cómo podemos prevenir el bloqueo? ¿Qué se puede hacer para evitar que te bloqueen?<br /><br />R:**El algoritmo es dinámico y se actualiza de forma horaria para considerar las diferentes tendencias. Es suficientemente sofisticado para gestionar picos y no se activa con fluctuaciones normales de actividad, incluso con incrementos súbitos y significativos en el volumen. Dicho esto, los colaboradores pueden utilizar sus datos e informes de impresiones/clicks para identificar fuentes sospechosas y detener esas campañas.** |
-| P: ¿Cómo podemos detectar tráfico problemático y mejorar el rendimiento de las campañas?<br /><br />R:**Los socios pueden utilizar sus datos e informes de impresiones y clics para identificar fuentes sospechosas y detener esas campañas. Adicionalmente, pueden ver datos de clics e impresiones bloqueados en el panel de control de Protect360/ProtectLITE en las columnas dedicadas, siempre que el anunciante les haya concedido el permiso necesario para ver los datos de fraude en el panel.** |
+| P: ¿Qué podemos hacer si prevemos un aumento considerable en el tráfico y el volumen de impresiones/clics, por ejemplo, debido a nuevas campañas? ¿Cómo podemos prevenir el bloqueo? ¿Qué se puede hacer para evitar que te bloqueen?<br /><br />**R: El algoritmo es dinámico y se actualiza cada hora, para tomar en consideración diferentes tendencias. Es suficientemente sofisticado para gestionar picos y no se activa con fluctuaciones normales de actividad, incluso con incrementos súbitos y significativos en el volumen. Dicho esto, los colaboradores pueden utilizar sus datos e informes de impresiones/clicks para identificar fuentes sospechosas y detener esas campañas.** |
+| **P: ¿Cómo podemos comprobar el tráfico problemático y mejorar el rendimiento de la campaña?**<br /><br />R:** Los socios pueden utilizar sus datos e informes de impresiones y clics para identificar fuentes sospechosas y detener esas campañas. Adicionalmente, pueden ver datos de clics e impresiones bloqueados en el panel de control de Protect360/ProtectLITE en las columnas dedicadas, siempre que el anunciante les haya concedido el permiso necesario para ver los datos de fraude en el panel.** |
 
 </Accordion>
 
@@ -304,4 +304,4 @@ Estas firmas permiten a AppsFlyer validar los clics, asegurándose de que la inf
   * Se incluyen en los informes de Protect360 que están disponibles para la red publicitaria (excluyendo a los anunciantes).
   * No afectan la tasa de conversión ni el umbral de limitación de clics de la red publicitaria
 
-<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HGSXTKYQB4Q1QQX4ZQS60AAJ=visi%C3%B3n-general h_01HGSXTKYQN42EEMPSZMWVAMWD=nota dashboard-view=vista-del-panel-de-control h_01HGSXTKYQPQP72R2VJB68ZDRZ=vista-del-panel-de-control rawdata-reports=informes-de-datos-sin-procesar h_01HGSXTKYQWRZECN905RGSEQ42=informes-de-datos-sin-procesar protect360-ad-network-reporting-api=api-de-informes-de-redes-publicitarias-de-protect360 h_01HGSXTKYQ9388SCQTT2MX59Q9=api-de-informes-de-redes-publicitarias-de-protect360 protect360-api-reports=informes-de-la-api-de-protect360 h_01HGSXTKYQXZN2DMNZ09HE7355=informes-de-la-api-de-protect360 procedure-for-ad-networks-to-get-protect360-reports-by-download=procedimiento-para-que-las-redes-publicitarias-obtengan-informes-de-protect360-a-trav%C3%A9s-de-descarga h_01HGSXTKYQ913MF0G38B23NYBG=procedimiento-para-que-las-redes-publicitarias-obtengan-informes-de-protect360-a-trav%C3%A9s-de-descarga curl-examples=ejemplos-de-curl h_01HGSXTKYQX3VN5NRMNQWW4AE4=ejemplos-de-curl h_01HGSXTKYQQBJTM4ZMMQZ0VZNH=installs-blocked_installs_report h_01HGSXTKYQ5KTCD7K63DSVS6E2=postattribution-installs-detection h_01HGSXTKYQ6MA96W8E6R2SXBS5=inapp-event-blocked_in_app_events_report h_01HGSXTKYQMMC0WNWP56Q9J0ZS=postattribution-inapp-events-fraud-fraud_post_inapps h_01HGSXTKYQEG0JXJHS7QBAEBCA=clicks-blockedclicks_report protect360-ad-network-api-reference-guide=gu%C3%ADa-de-referencia-de-la-api-de-la-red-publicitaria-protect360 h_01HGSXTKYQJRE1Y9C5RSCANWT2=gu%C3%ADa-de-referencia-de-la-api-de-la-red-publicitaria-protect360 h_01HGSXTKYQE24FAPYHHMFP0B3X=api-basics h_01HGSXTKYRFSZRPHNPDHNREDH2=api-parameters h_01HGSXTKYRGSQ230NVN06SP6DG=protect360-api-http-return-codes impression-and-click-capping=umbral-de-impresiones h_01HGSXTKYRN6TP3KDYX5YZJV7N=umbral-de-impresiones h_01HGSXTKYR8BK5A2J6TJECMKZA=faq click-signing=firma-de-clics h_01HGSXTKYR915V6E4NWGWR61PG=firma-de-clics" />
+<div data-zendesk-anchors="overview=visi%C3%B3n-general h_01HGSXTKYQB4Q1QQX4ZQS60AAJ=visi%C3%B3n-general h_01HGSXTKYQN42EEMPSZMWVAMWD=nota dashboard-view=vista-del-panel-de-control h_01HGSXTKYQPQP72R2VJB68ZDRZ=vista-del-panel-de-control rawdata-reports=reportes-de-raw-data h_01HGSXTKYQWRZECN905RGSEQ42=reportes-de-raw-data protect360-ad-network-reporting-api=api-de-informes-de-redes-publicitarias-de-protect360 h_01HGSXTKYQ9388SCQTT2MX59Q9=api-de-informes-de-redes-publicitarias-de-protect360 protect360-api-reports=informes-de-la-api-de-protect360 h_01HGSXTKYQXZN2DMNZ09HE7355=informes-de-la-api-de-protect360 procedure-for-ad-networks-to-get-protect360-reports-by-download=procedimiento-para-que-las-redes-publicitarias-obtengan-informes-de-protect360-a-trav%C3%A9s-de-descarga h_01HGSXTKYQ913MF0G38B23NYBG=procedimiento-para-que-las-redes-publicitarias-obtengan-informes-de-protect360-a-trav%C3%A9s-de-descarga curl-examples=ejemplos-de-curl h_01HGSXTKYQX3VN5NRMNQWW4AE4=ejemplos-de-curl h_01HGSXTKYQQBJTM4ZMMQZ0VZNH=installs-blocked_installs_report h_01HGSXTKYQ5KTCD7K63DSVS6E2=postattribution-installs-detection h_01HGSXTKYQ6MA96W8E6R2SXBS5=inapp-event-blocked_in_app_events_report h_01HGSXTKYQMMC0WNWP56Q9J0ZS=postattribution-inapp-events-fraud-fraud_post_inapps h_01HGSXTKYQEG0JXJHS7QBAEBCA=clicks-blockedclicks_report protect360-ad-network-api-reference-guide=gu%C3%ADa-de-referencia-de-la-api-de-la-red-publicitaria-protect360 h_01HGSXTKYQJRE1Y9C5RSCANWT2=gu%C3%ADa-de-referencia-de-la-api-de-la-red-publicitaria-protect360 h_01HGSXTKYQE24FAPYHHMFP0B3X=api-basics h_01HGSXTKYRFSZRPHNPDHNREDH2=api-parameters h_01HGSXTKYRGSQ230NVN06SP6DG=protect360-api-http-return-codes impression-and-click-capping=umbral-de-impresiones h_01HGSXTKYRN6TP3KDYX5YZJV7N=umbral-de-impresiones h_01HGSXTKYR8BK5A2J6TJECMKZA=faq click-signing=firma-de-clics h_01HGSXTKYR915V6E4NWGWR61PG=firma-de-clics" />

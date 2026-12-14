@@ -19,7 +19,7 @@ x-zendesk:
     - Platform essentials
     - Agencies
   created_at: '2019-09-02T12:50:49Z'
-  edited_at: '2026-11-26T01:27:03Z'
+  edited_at: '2026-12-10T14:31:17Z'
   id: 360002381617
   locale: es
   section: Agency onboarding
@@ -118,7 +118,7 @@ Cuando obtienes permiso de un marketer:
 
   <div id="note" />
 
-  > 📘 **Nota**
+  > 📘 **Nota:**
   >
   > Como agencia, solo puedes controlar el interruptor principal de **permisos de ad network**. Tú y el anunciante compartís este interruptor, y ambos podéis cambiarlo. Permite que la ad network vea la aplicación y consulte su propio tráfico en su dashboard. Los permisos individuales que aparecen debajo solo los gestiona el anunciante. Las agencias no pueden verlos y permanecen desactivados a menos que el anunciante los active.
 
@@ -141,8 +141,8 @@ La página de aplicaciones de tu cuenta enumera hasta 1000 aplicaciones. Si la 
 
 1. En tu cuenta, en el menú superior, selecciona **Mis apps**.
 2. En el campo de búsqueda, ingresa el término de búsqueda, por ejemplo:
-   * Nombre de aplicación
-   * ID de aplicación
+   * Nombre de la aplicación
+   * Entero
    * Correo electrónico del propietario de la aplicación
 
 <div id="agency-dashboard" />
@@ -155,8 +155,8 @@ Haz clic en cualquier aplicación de la lista de aplicaciones para acceder a su 
 
 El panel de control de la cuenta de agencia incluye acceso predeterminado a:
 
-* Panel de Control con Información General sobre el Valor de Vida Útil
-* Panel de Control de Eventos In-App
+* Panel de vista general del valor de vida útil
+* Panel de control de eventos in-app
 * Panel de Control de Retargeting
 
 <div id="running-campaigns" />
@@ -195,7 +195,7 @@ En AppsFlyer, en el menú lateral, selecciona **Configuración** > **Configuraci
 * guion bajo,
 * el nombre de tu campaña que sigue la convención de denominación de tu agencia.
 
-Si ejecutas campañas en medios que no sean redes de publicidad (redes sociales, correos electrónicos, blogs, SMS), puedes usar <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template">enlaces personalizados</Anchor> para ellas.
+Por ejemplo, si tu af\_prt es AgenciaX, el nombre de tu campaña podría verse así:
 
 `Comenzar`
 
@@ -213,7 +213,7 @@ La infraestructura SKAdNetwork, parte de iOS de Apple, permite a los marketers m
 
 <div id="campaign-naming-1" />
 
-#### Nombres de las campañas
+#### Introducción: onboarding de agencias
 
 Para ver tus campañas en el panel de control de AppsFlyer SKAdNetwork, los nombres de las campañas que configures con SKAdNetwork deben incluir tu identificador de partner y estar estructurados de la siguiente manera:
 
@@ -221,7 +221,7 @@ Para ver tus campañas en el panel de control de AppsFlyer SKAdNetwork, los nomb
 * guion bajo,
 * el nombre de tu campaña que sigue la convención de denominación de tu agencia.
 
-Si ejecutas campañas en medios que no sean redes de publicidad (redes sociales, correos electrónicos, blogs, SMS), puedes usar <Anchor target="_blank" href="/marketers/es/docs/create-a-onelink-template">enlaces personalizados</Anchor> para ellas.
+Por ejemplo, si tu af\_prt es AgenciaX, el nombre de tu campaña podría verse así:
 
 `Comenzar`
 
@@ -262,7 +262,7 @@ Para incluir el indicador SSOT en tu panel de control, el marketer debe activar 
 
 **Lectura adicional:**
 
-* <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-guide-for-ios-attribution">Guía de la Única fuente de verdad (SSOT) para la atribución de iOS</Anchor>
+* <Anchor target="_blank" href="/marketers/es/docs/single-source-of-truth-ssot-guide-for-ios-attribution">Guía de Fuente Única de Verdad (SSOT) para atribución en iOS</Anchor>
 
 <div id="what-else-you-can-do" />
 
@@ -281,4 +281,4 @@ Puedes encontrar más información sobre el uso avanzado de la cuenta de agencia
 
 ¿Tienes una pregunta técnica urgente? Busca en nuestro Centro de ayuda: probablemente tengamos una respuesta. Si no es así, ponte en contacto con nuestro equipo de soporte en la esquina inferior derecha de tu panel de control.
 
-<div data-zendesk-anchors="appsflyer-attribution-model=modelo-de-atribuci%C3%B3n-de-appsflyer h_01HFXXKCMW7EREMC7KEYTF3ERH=modelo-de-atribuci%C3%B3n-de-appsflyer h_01KZTW5D6QWFP2Z3J31M9B6QKR=modelo-de-atribuci%C3%B3n-de-appsflyer agency-role-in-mobile-attribution-chain=rol-de-la-agencia-en-la-cadena-de-atribuci%C3%B3n-m%C3%B3vil h_01HFXXKCMW987FV2PB4EPXH92Z=rol-de-la-agencia-en-la-cadena-de-atribuci%C3%B3n-m%C3%B3vil pricing=precios h_01HFXXKCMWPN6AN98A5RD5YXW7=precios getting-started=primeros-pasos h_01HFXXKCMWRXVBYTW9RYEX7X8F=primeros-pasos adding-team-members=agregar-miembros-al-equipo h_01HFXXKCMWB6ZG3PSHDSETC4XC=agregar-miembros-al-equipo adding-apps-to-your-account=agregar-aplicaciones-a-tu-cuenta h_01HFXXKCMWBZVTHAEKED1Q27M3=agregar-aplicaciones-a-tu-cuenta what-does-it-mean-to-get-permission-from-a-marketer=qu%C3%A9-significa-obtener-el-permiso-de-un-marketer h_01HFXXKCMWYNNZWTKP9KEQ4VCD=qu%C3%A9-significa-obtener-el-permiso-de-un-marketer h_01JV9KR17EEHA6F2F8J13AEZEV=nota app-list=lista-de-aplicaciones h_01HFXXKCMWKW78TMC76F40PY2C=lista-de-aplicaciones searching-for-apps=b%C3%BAsqueda-de-aplicaciones h_01HFXXKCMW8S93N577393QZTYX=b%C3%BAsqueda-de-aplicaciones agency-dashboard=panel-de-control-de-agencia h_01HFXXKCMWPZVADY15DKATJ7Z4=panel-de-control-de-agencia running-campaigns=campa%C3%B1as-en-ejecuci%C3%B3n h_01HFXXKCMWFB9RXY7AVBX5CGB9=campa%C3%B1as-en-ejecuci%C3%B3n selfreporting-networks-srns=redes-de-autorreporte-srn h_01HFXXKCMW1Z7FWHDJ3Y6G0NYD=redes-de-autorreporte-srn nonsrns=no-srn h_01HFXXKCMWPAMZ373D5AVD5EJF=no-srn sandbox-attribution-agency-campaigns=campa%C3%B1as-de-agencia-en-la-atribuci%C3%B3n-de-sandbox h_01J6PCDYM2W1X6EMMEE7SFB3VE=campa%C3%B1as-de-agencia-en-la-atribuci%C3%B3n-de-sandbox campaign-naming=introducci%C3%B3n-onboarding-de-agencias h_01HFXXKCMWMW1AHXMS19CYD4VC=introducci%C3%B3n-onboarding-de-agencias h_01HFXXKCMWEQ41A7TZ2K6DE424=nota-1 skadnetwork-agency-campaigns=campa%C3%B1as-de-agencias-de-skadnetwork h_01HFXXKCMWZ19E0QR1VE977BTS=campa%C3%B1as-de-agencias-de-skadnetwork 01J6PCG6JGY2R8T5DDCR8APM66=nombres-de-las-campa%C3%B1as 01J6PCG6JHK9TGX93SD4DRP393=nota-2 access-to-skan-conversion-studio=acceso-a-skan-conversion-studio h_01HFXXKCMWX53HMRG2ZTD9FYQE=acceso-a-skan-conversion-studio skadnetwork-dashboard=panel-de-control-de-skadnetwork h_01HFXXKCMW1HHMSS3XAXJKME29=panel-de-control-de-skadnetwork single-source-of-truth-ssot-for-agencies=fuente-%C3%BAnica-de-verdad-ssot-para-agencias h_01HFXXKCMX1E8GZKHJG7EEJ5Y1=fuente-%C3%BAnica-de-verdad-ssot-para-agencias what-else-you-can-do=qu%C3%A9-m%C3%A1s-puedes-hacer h_01HFXXKCMXQ2JT63GBMC74PWBA=qu%C3%A9-m%C3%A1s-puedes-hacer" />
+<div data-zendesk-anchors="appsflyer-attribution-model=modelo-de-atribuci%C3%B3n-de-appsflyer h_01HFXXKCMW7EREMC7KEYTF3ERH=modelo-de-atribuci%C3%B3n-de-appsflyer h_01KZTW5D6QWFP2Z3J31M9B6QKR=modelo-de-atribuci%C3%B3n-de-appsflyer agency-role-in-mobile-attribution-chain=rol-de-la-agencia-en-la-cadena-de-atribuci%C3%B3n-m%C3%B3vil h_01HFXXKCMW987FV2PB4EPXH92Z=rol-de-la-agencia-en-la-cadena-de-atribuci%C3%B3n-m%C3%B3vil pricing=precios h_01HFXXKCMWPN6AN98A5RD5YXW7=precios getting-started=primeros-pasos h_01HFXXKCMWRXVBYTW9RYEX7X8F=primeros-pasos adding-team-members=agregar-miembros-al-equipo h_01HFXXKCMWB6ZG3PSHDSETC4XC=agregar-miembros-al-equipo adding-apps-to-your-account=agregar-aplicaciones-a-tu-cuenta h_01HFXXKCMWBZVTHAEKED1Q27M3=agregar-aplicaciones-a-tu-cuenta what-does-it-mean-to-get-permission-from-a-marketer=qu%C3%A9-significa-obtener-el-permiso-de-un-marketer h_01HFXXKCMWYNNZWTKP9KEQ4VCD=qu%C3%A9-significa-obtener-el-permiso-de-un-marketer h_01JV9KR17EEHA6F2F8J13AEZEV=nota app-list=lista-de-aplicaciones h_01HFXXKCMWKW78TMC76F40PY2C=lista-de-aplicaciones searching-for-apps=b%C3%BAsqueda-de-aplicaciones h_01HFXXKCMW8S93N577393QZTYX=b%C3%BAsqueda-de-aplicaciones agency-dashboard=panel-de-control-de-agencia h_01HFXXKCMWPZVADY15DKATJ7Z4=panel-de-control-de-agencia running-campaigns=campa%C3%B1as-en-ejecuci%C3%B3n h_01HFXXKCMWFB9RXY7AVBX5CGB9=campa%C3%B1as-en-ejecuci%C3%B3n selfreporting-networks-srns=redes-de-autorreporte-srn h_01HFXXKCMW1Z7FWHDJ3Y6G0NYD=redes-de-autorreporte-srn nonsrns=no-srn h_01HFXXKCMWPAMZ373D5AVD5EJF=no-srn sandbox-attribution-agency-campaigns=campa%C3%B1as-de-agencia-en-la-atribuci%C3%B3n-de-sandbox h_01J6PCDYM2W1X6EMMEE7SFB3VE=campa%C3%B1as-de-agencia-en-la-atribuci%C3%B3n-de-sandbox campaign-naming=introducci%C3%B3n-onboarding-de-agencias h_01HFXXKCMWMW1AHXMS19CYD4VC=introducci%C3%B3n-onboarding-de-agencias h_01HFXXKCMWEQ41A7TZ2K6DE424=nota-1 skadnetwork-agency-campaigns=campa%C3%B1as-de-agencias-de-skadnetwork h_01HFXXKCMWZ19E0QR1VE977BTS=campa%C3%B1as-de-agencias-de-skadnetwork 01J6PCG6JGY2R8T5DDCR8APM66=introducci%C3%B3n-onboarding-de-agencias-1 01J6PCG6JHK9TGX93SD4DRP393=nota-2 access-to-skan-conversion-studio=acceso-a-skan-conversion-studio h_01HFXXKCMWX53HMRG2ZTD9FYQE=acceso-a-skan-conversion-studio skadnetwork-dashboard=panel-de-control-de-skadnetwork h_01HFXXKCMW1HHMSS3XAXJKME29=panel-de-control-de-skadnetwork single-source-of-truth-ssot-for-agencies=fuente-%C3%BAnica-de-verdad-ssot-para-agencias h_01HFXXKCMX1E8GZKHJG7EEJ5Y1=fuente-%C3%BAnica-de-verdad-ssot-para-agencias what-else-you-can-do=qu%C3%A9-m%C3%A1s-puedes-hacer h_01HFXXKCMXQ2JT63GBMC74PWBA=qu%C3%A9-m%C3%A1s-puedes-hacer" />

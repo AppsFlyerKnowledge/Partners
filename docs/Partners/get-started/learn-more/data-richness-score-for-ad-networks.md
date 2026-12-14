@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2020-06-03T09:27:03Z'
-  edited_at: '2026-08-12T12:29:54Z'
+  edited_at: '2026-12-10T14:31:30Z'
   id: 360009443338
   locale: es
   section: Learn more
@@ -56,16 +56,16 @@ Para ver la calificación en cada categoría de datos incluida en la calificaci�
 Para recibir una calificación alta, una ad network debe proporcionar los siguientes parámetros en todos los clics y visualizaciones:
 
 * Datos de la campaña:
-  * Cadena
-  * Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>.
+  * ID de campaña
+  * Nombre de la campaña
 * Datos del anuncio:  
-  * ID del adset
+  * ID de conjunto de anuncios
+  * web: El enlace está disponible dentro de un sitio web móvil.
+  * ID de anuncio
   * Nota
-  * Retargeting: Primer inicio después del re-engagement o la reatribución.
-  * Nota
-  * Tipo de anuncio
+  * Los ingresos del evento convertidos a la moneda preferida del cliente; consulta currency\_customer.
 * Datos del publisher
-  * Parámetros de seguimiento adicionales utilizados para la atribución.
+  * ID de sitio
   * ID de sub sitio
   * Ejemplo
 

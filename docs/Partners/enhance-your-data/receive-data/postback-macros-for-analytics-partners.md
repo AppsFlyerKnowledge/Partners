@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-01-04T04:44:40Z'
-  edited_at: '2026-08-22T00:37:15Z'
+  edited_at: '2026-12-10T14:30:11Z'
   id: 360016751637
   locale: es
   section: Receive data
@@ -50,48 +50,48 @@ Cuando se incluyen en un postback, las macros se sustituyen por datos relevantes
 
 #### Macros: instalaciones y eventos in-app
 
-| Macro de postback (nombre) | Fuente | Nota | [Base] Macros para todos los postbacks | [Opcional] Eventos in-app |
+| Macro de postback (nombre) | Comentario | Descripción | [Base] Macros para todos los postbacks | [Opcional] Eventos in-app |
 | --- | --- | --- | --- | --- |
 | advertising\_id | SDK | ID del dispositivo que puede ser restablecido por el usuario, también conocido como GAID. También disponible como: (sha1-advertiserId) | Sí |  |
 | nombre\_del\_evento | SDK | Nombre asignado a un evento |  | Sí |
 | event\_revenue\_USD | AF | Valor del evento en USD |  | Sí |
 | ingresos\_evento | SDK | Valor de evento reportado por SDK usando event\_revenue\_currency o la divisa que has seleccionado. |  | Sí |
 | moneda\_ingresos\_evento | SDK | El código de divisa de los ingresos del evento reportado en el evento o la divisa que has seleccionado. |  | Sí |
-| event\_time | SDK | gp\_referrer (Google Play Referrer string) |  | Sí |
+| event\_time | SDK | Hora del evento |  | Sí |
 | event\_value | SDK | El evento in-app incluye atributos con valores, que se pueden enviar por completo en el postback en formato JSON. URL codificada mediante la macro (encode). |  | Sí |
 | partner\_event\_id | AF | Nombre/ID del evento correspondiente en la plataforma del partner |  | Sí |
 | nombre\_aplicación | SDK | Nombre de la aplicación configurado por el anunciante | Sí |  |
 | appsflyer\_id | SDK | Identificador único de AppsFlyer, registrado en la conversión | Sí |  |
 | tipo\_táctil\_atribuido | AF | Indicador que marca si la atribución se produjo debido a una impresión (1 = impresión, 0 = clic) | Sí |  |
-| código\_de\_país | AF | Código de país con ISO 3166 (alfa-2) Ejemplo: US, CN. | Sí |  |
+| código\_de\_país | AF | Código de país con ISO 3166 (alfa-2) Ejemplo: US, CN | Sí |  |
 | idfa | SDK | ID de publicidad que el usuario puede restablecer y que se encuentra en dispositivos iOS. También disponible como: (sha1-idfa) | Sí |  |
 | idfv | SDK | Identificador único por usuario y por proveedor en los dispositivos iOS | Sí |  |
 | hora\_de\_instalación | SDK | Marca de tiempo de instalación | Sí |  |
 | install\_unix\_ts | SDK | Marca de tiempo de instalación en formato unix | Sí |  |
-| es\_lat | SDK | Limit ad tracking (LAT): iOS: Desde iOS 14, Apple retiró LAT. Determina el estado de privacidad del usuario usando ATT. En este caso, ignora is\_lat. Antes de iOS 14, si es verdadero, el IDFA no está disponible y se establece en 0. Android: Cuando es verdadero, el usuario ha optado por no participar en anuncios basados en intereses. Esto no impide que se recopile el ID de publicidad de Google (GAID). | Sí |  |
+| es\_lat | SDK | Limit ad tracking (LAT): iOS: Desde iOS 14, Apple retiró LAT. Determina el estado de privacidad del usuario utilizando ATT. En este caso, ignora is\_lat. Antes de iOS 14, si es verdadero, el IDFA no está disponible y se establece en 0. Android: Cuando es verdadero, el usuario ha optado por no participar en anuncios basados en intereses. Esto no impide que se recopile el ID de publicidad de Google (GAID). | Sí |  |
 | Indicador de atribución AF | SDK | Idioma (configuración regional) reportado por el dispositivo y establecido por el sistema operativo del dispositivo. | Sí |  |
 | id\_aplicación | SDK | Identificador único de aplicación en Appsflyer. | Sí |  |
 | app-version-name | SDK | Versión de la aplicación establecida por el desarrollador de la aplicación en el código de la aplicación | Sí |  |
 | tiempo\_de\_toque\_atribuido | AF | Hora del toque al que AppsFlyer atribuyó | Sí |  |
-| tipo\_de\_dispositivo | SDK | Nombre del modelo comercial del dispositivo. Ejemplo: SM-GM284 o iPhone7 | Sí |  |
+| tipo\_de\_dispositivo | SDK | El nombre comercial del modelo del dispositivo. Ejemplo: SM-GM284 o iPhone7 | Sí |  |
 | ip | AF | IP del dispositivo del usuario que reporta el evento | Sí |  |
 | match\_type | AF | Tipo de método de atribución. Por ejemplo, srn, id\_matching, probabilistic | Sí |  |
 | versión\_sistema\_operativo | SDK | Versión del sistema operativo del dispositivo | Sí |  |
 | agente\_usuario | SDK | El agente de usuario de la URL | Sí |  |
 | wifi | SDK | Si es true, la conexión era wifi en el momento de la conversión | Sí |  |
-| oaid | SDK | ID que el usuario puede restablecer en algunos dispositivos Android, generalmente como alternativa a GAID | Sí |  |
+| oaid | SDK | Canal | Sí |  |
 | Identificador de origen | SDK | Plataforma del dispositivo: iOS, Android o Windows Mobile | Sí |  |
 | tipo\_conversion\_retargeting | SDK | Un indicador que marca si se trata de una reatribución o un re-engagement | Sí |  |
 | PID | AF | Ad network a la que se atribuye la instalación o el evento in-app | Sí |  |
-| af\_anuncio | Atribución | Nombre del anuncio (<Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">ver más</Anchor>) proporcionado por el anunciante/publisher | Sí | Sí |
-| id\_del\_anuncio\_af | Atribución | Proporcionado por el anunciante/publisher | Sí | Sí |
-| af\_conjunto de anuncios | Atribución | <ul><li>Proporcionado por el anunciante/publisher.</li><li>El conjunto de anuncios representa un nivel intermedio en la jerarquía entre campaña y anuncio. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">Ver más</Anchor></li></ul> | Sí | Sí |
-| af\_adset\_id | Atribución | Proporcionado por el anunciante/publisher | Sí | Sí |
-| C | Atribución | Proporcionado por el anunciante/publisher. Los nombres de campaña que superan los 100 caracteres de longitud se muestran en el dashboard como “c\_name\_exceeded\_max\_length” | Sí | Sí |
-| af\_c\_id | Atribución | Proporcionado por el anunciante/publisher | Sí | Sí |
-| af\_siteid | Atribución | <ul><li>ID único que identifica al publisher que muestra el anuncio. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#site-id-parameter">Saber más</Anchor></li></ul> | Sí | Sí |
-| af\_subsite\_id | Atribución | <ul><li>ID de subred publicitaria/ID del publisher.</li><li>Si, además del editor principal (ID del sitio), hay un subeditor o deseas incluir información adicional, como tipo de anuncio/ubicación dentro de la aplicación, como banner, intersticial, vídeo, etc., utiliza af\_sub\_siteid. Por ejemplo: af\_sub\_siteid =ABCD\_4567</li></ul> | Sí | Sí |
-| af\_ad\_type | Atribución | Usa la siguiente convención de nomenclatura:<ul><li>**text:** una unidad de anuncio que contiene solo texto, por ejemplo, un resultado de búsqueda</li><li>**banner:** un formato básico que aparece en la parte superior o inferior de la pantalla del dispositivo</li><li>**interstitial:** un anuncio de página completa que aparece durante las pausas de la experiencia actual</li><li>**video:** un video estándar, es decir, no recompensado</li><li>**rewarded\_video:** una unidad de anuncio que ofrece recompensas in-app a cambio de ver un video</li><li>**playable:** una unidad de anuncio que contiene una vista previa interactiva de la experiencia de la aplicación</li><li>**sponsored\_content:** un enlace incluido en una pieza de contenido patrocinado, como un artículo publicitario</li><li>**audio:** un anuncio de audio</li></ul> | Sí | Sí |
+| af\_anuncio | Enlace | Nombre del anuncio (<Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">ver más</Anchor>) proporcionado por el anunciante/publisher | Sí | Sí |
+| id\_del\_anuncio\_af | Enlace | Proporcionado por el anunciante/publisher | Sí | Sí |
+| af\_conjunto de anuncios | Enlace | <ul><li>Proporcionado por el anunciante/publisher.</li><li>El conjunto de anuncios es un nivel intermedio en la jerarquía entre Campaña y Anuncio. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">Ver más</Anchor></li></ul> | Sí | Sí |
+| af\_adset\_id | Enlace | Proporcionado por el anunciante/publisher | Sí | Sí |
+| C | Enlace | Proporcionado por el anunciante/publisher. Los nombres de campaña que superan los 100 caracteres de longitud se muestran en el dashboard como “c\_name\_exceeded\_max\_length” | Sí | Sí |
+| af\_c\_id | Enlace | Proporcionado por el anunciante/publisher | Sí | Sí |
+| af\_siteid | Enlace | <ul><li>ID único que identifica al publisher que muestra el anuncio. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#site-id-parameter">Saber más</Anchor></li></ul> | Sí | Sí |
+| af\_subsite\_id | Enlace | <ul><li>ID de subred publicitaria/ID del publisher.</li><li>Si, además del publisher principal (ID del sitio), hay un subeditor o deseas incluir información adicional, como tipo de anuncio/ubicación dentro de la aplicación, como banner, intersticial, vídeo, etc., utiliza af\_sub\_siteid. Por ejemplo: af\_sub\_siteid =ABCD\_4567</li></ul> | Sí | Sí |
+| af\_ad\_type | Enlace | Usa la siguiente convención de nomenclatura:<ul><li>**text:** una unidad de anuncio que contiene solo texto, por ejemplo, un resultado de búsqueda</li><li>**banner:** un formato básico que aparece en la parte superior o inferior de la pantalla del dispositivo</li><li>**interstitial:** un anuncio de página completa que aparece durante las pausas de la experiencia actual</li><li>**video:** un video estándar, es decir, no recompensado</li><li>**rewarded\_video:** una unidad de anuncio que ofrece recompensas in-app a cambio de ver un video</li><li>**playable:** una unidad de anuncio que contiene una vista previa interactiva de la experiencia de la aplicación</li><li>**sponsored\_content:** un enlace incluido en una pieza de contenido patrocinado, como un artículo publicitario</li><li>**audio:** un anuncio de audio</li></ul> | Sí | Sí |
 
 <div id="in-app-event-only-macros" />
 

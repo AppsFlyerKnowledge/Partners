@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-12-19T11:16:28Z'
-  edited_at: '2026-08-12T12:29:30Z'
+  edited_at: '2026-12-10T14:31:06Z'
   id: 4414238502289
   locale: es
   section: Ad network onboarding
@@ -37,7 +37,7 @@ El rol de **administrador** tiene acceso a todas las capacidades. El rol de **ma
 
 ## Aprende más sobre roles
 
-Como regla general, todos los roles están predefinidos y las capacidades funcionales de cada rol están fijas: no se permite "mezclar y hacer coincidir". Sin embargo, puedes cambiar las capacidades funcionales de un usuario en cualquier momento cambiando su rol (excepto el [propietaria de la cuenta](/docs/user-management-for-ad-networks#administrador-un-rol-especial), como se explica a continuación).
+Como regla general, todos los roles están predefinidos y las capacidades funcionales de cada rol están fijas: no se permite "mezclar y hacer coincidir". Sin embargo, puedes cambiar las capacidades funcionales de un usuario en cualquier momento cambiando su rol (excepto el [propietaria de la cuenta](/docs/user-management-for-ad-networks#administrador--un-rol-especial), como se explica a continuación).
 
 <div id="example" />
 
@@ -59,7 +59,7 @@ Aprende más sobre la [administración de roles temporales](/docs/user-managemen
 
 <div id="admina-special-role" />
 
-### Administrador: un rol especial
+### Administrador — un rol especial
 
 Una cuenta de AppsFlyer puede tener **uno o más** administradores, pero todas las cuentas tienen al menos uno. Este rol especial tiene varias características únicas:
 
@@ -81,14 +81,14 @@ Una cuenta de AppsFlyer puede tener **uno o más** administradores, pero todas l
 
 ## Página de administración de usuarios
 
-**Para acceder a la página de Administración de usuarios:**
+**Para acceder a la página de administración de usuarios:**
 
 1. En la barra de menú superior, haz clic en el menú desplegable de direcciones de correo electrónico.
 2. Selecciona **Administración de usuarios.**
 
 <div id="users-tab" />
 
-### Pestaña usuarios
+### Pestaña de usuarios
 
 La pestaña **Usuarios** muestra una tabla de todos los usuarios existentes en tu cuenta. Es el punto de partida para crear, administrar y eliminar usuarios.
 
@@ -131,9 +131,9 @@ Haz clic en el nombre de cualquier rol en el panel izquierdo para ver:
 
    <div id="important" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Importante:**
    >
-   > La dirección de correo electrónico de un usuario es la que los identifica en la plataforma AppsFlyer, lo que significa:
+   > La dirección de correo electrónico de un usuario es la que los identifica en la plataforma de AppsFlyer, lo que significa:
    >
    > * No se puede cambiar más tarde sin eliminar y volver a crear el usuario.
    > * Debe ser una dirección de correo electrónico válida en la que el usuario pueda recibir el correo electrónico.
@@ -190,7 +190,7 @@ La edición multiusuario es una forma eficaz de cambiar el rol de varios usuario
 
 1. En la pestaña **Usuarios**, selecciona las casillas de verificación del usuario o de los usuarios que deseas editar.
    * Selecciona la casilla de verificación en el encabezado de la columna para seleccionar todos los usuarios visibles.
-   * El número de usuarios seleccionados actualmente se muestra en el lado derecho del cuadro de búsqueda. Ten en cuenta que el [propietario de la cuenta](/docs/user-management-for-ad-networks#administrador-un-rol-especial) no se puede seleccionar y no se incluye en la cantidad de usuarios seleccionados.
+   * El número de usuarios seleccionados actualmente se muestra en el lado derecho del cuadro de búsqueda. Ten en cuenta que el [propietario de la cuenta](/docs/user-management-for-ad-networks#administrador--un-rol-especial) no se puede seleccionar y no se incluye en la cantidad de usuarios seleccionados.
 2. Haz clic en el botón **Rol** que aparece en la parte superior derecha de la tabla.
 3. Realiza los cambios necesarios. ¡Recuerda que tus cambios se aplican a todos los usuarios seleccionados!
 4. Los usuarios editados se resaltan en la tabla y los usuarios aparecen como aparecerán una vez que se guarden los cambios. Sin embargo, aún tienes la oportunidad de revisar tus cambios y confirmarlos o cancelarlos en el siguiente paso.
@@ -248,7 +248,7 @@ Como todos los administradores tienen los mismos permisos que el propietario de 
 
 <div id="important-1" />
 
-> 🚧 **¡Importante!**
+> 🚧 **Importante:**
 >
 > Algunas cosas a considerar antes de comenzar:
 >
@@ -270,7 +270,7 @@ Para comenzar el proceso de cambiar el propietario de la cuenta, abre el widget 
 Una vez que se haya procesado el cambio, recibirás una notificación por correo electrónico de AppsFlyer.
 
 * Si deseas que el propietario anterior de la cuenta continúe usando tu cuenta de AppsFlyer, <Anchor target="_blank" href="/marketers/es/docs/user-management#creating-users">crea un nuevo usuario</Anchor> para él y asígnale un nuevo rol.
-* Las API que usan el token v2 no se ven afectadas por cambiar el propietario de la cuenta.  Aprender más sobre cómo administrar tokens<Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">.</Anchor>
+* Las API que usan el token v2 no se ven afectadas por cambiar el propietario de la cuenta.  <Anchor target="_blank" href="/marketers/es/docs/managing-appsflyer-tokens">Saber más sobre cómo administrar tokens</Anchor>.
 
 </Accordion>
 
@@ -299,7 +299,7 @@ Si el correo electrónico del usuario se utiliza en una cuenta diferente o no pu
 
 Si un nuevo usuario no recibió su [invitación de activación de cuenta](/docs/user-management-for-ad-networks#convertirse-en-un-usuario-activo) o si no se activó dentro de las 48 horas, puedes volver a enviar el correo electrónico de la siguiente manera:
 
-1. En la pestaña **Usuarios**, haz clic en el botón <Image alt="actions_icon.png" src="https://files.readme.io/24ad987d1e77d9dfa8559a370733a7b62a6d86954ec1d552eac9c406445ed927-16162502616593.png" width="25px" /> en el extremo derecho de la fila del usuario.
+1. En la pestaña **Usuarios**, haz clic en el botón **Acciones** <Image alt="actions_icon.png" src="https://files.readme.io/24ad987d1e77d9dfa8559a370733a7b62a6d86954ec1d552eac9c406445ed927-16162502616593.png" width="25px" /> en el extremo derecho de la fila del usuario.
    * Ten en cuenta que el usuario todavía se muestra con un icono de sobre ![pending_invitation_icon.png](https://files.readme.io/68ac08ab6e52191a592350f82996f7ade9d181773d0bdbc6e2cb60315b60a8f2-16162502609553.png), lo que indica que aún no ha activado su cuenta).
 2. Selecciona **Reenviar invitación por correo electrónico** en el menú.
 
@@ -314,10 +314,10 @@ Si tu cuenta usa 2FA, puede haber ocasiones en las que necesites restablecer la 
 1. En la pestaña **Usuarios**, haz clic en el botón <Image alt="" src="https://files.readme.io/24ad987d1e77d9dfa8559a370733a7b62a6d86954ec1d552eac9c406445ed927-16162502616593.png" width="25px" />**Acciones** altactions\_icon.pngalt en el extremo derecho de la fila del usuario.
 2. Selecciona **Restablecer 2FA** en el menú.
 
-**Nota:** Un administrador puede restablecer la 2FA de cualquier otro administrador que no sea la suya o la del [propietario de la cuenta](/docs/user-management-for-ad-networks#administrador-un-rol-especial). Para restablecer la autenticación de dos factores del propietario de la cuenta, comunícate con el equipo de soporte de AppsFlyer.
+**Nota:** Un administrador puede restablecer la 2FA de cualquier otro administrador que no sea la suya o la del [propietario de la cuenta](/docs/user-management-for-ad-networks#administrador--un-rol-especial). Para restablecer la autenticación de dos factores del propietario de la cuenta, comunícate con el equipo de soporte de AppsFlyer.
 
 </Accordion>
 
 </Accordion>
 
-<div data-zendesk-anchors="background=antecedentes h_01HEN51924E23493MKXPEKHS03=antecedentes more-about-roles=aprende-m%C3%A1s-sobre-roles h_01HEN51924R007XNM3N45CA73A=aprende-m%C3%A1s-sobre-roles h_01HEN51924WBY63ASRGH7ZQFP4=ejemplo temp-roles%E2%80%94an-exception-to-the-rule=roles-temporales-excepci%C3%B3n-a-la-regla h_01HEN51924DT5GVPMJBQD3ZY9R=roles-temporales-excepci%C3%B3n-a-la-regla admin%E2%80%94a-special-role=administrador-un-rol-especial h_01HEN51924G6GXVH8HH5DAWZ26=administrador-un-rol-especial user-management-page=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios h_01HEN51924PQEM4R974HMWPH98=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios users-tab=pesta%C3%B1a-usuarios h_01HEN51924RDZFSJN0KN0YJFND=pesta%C3%B1a-usuarios roles-tab=pesta%C3%B1a-roles h_01HEN519249AHVKGM5CDTXPEP7=pesta%C3%B1a-roles creating-a-user=crear-un-usuario h_01HEN51924C56PAKQYTQM05DMV=crear-un-usuario h_01HEN519241VD35W7AYQ08NMHJ=importante becoming-an-active-user=convertirse-en-un-usuario-activo h_01HEN51924F0G8287RP08EB464=convertirse-en-un-usuario-activo editing-users=edici%C3%B3n-de-usuarios 01HEPXYXV78HEXK5SD4QBDGEGH=edici%C3%B3n-de-usuarios individual-editing=edici%C3%B3n-individual h_01HEN51924AP4TT97C2X5CRB35=edici%C3%B3n-individual multiuser-editing=edici%C3%B3n-multiusuario h_01HEN519246HC2M4BB35GR29SQ=edici%C3%B3n-multiusuario h_01HEN51925ZWQ8V3XJNAD4F4V9=nota deleting-users=eliminar-usuarios h_01HEN51925Q9P2GFJWWWW9MMQ2=eliminar-usuarios special-situations-and-additional-procedures=situaciones-especiales-y-procedimientos-adicionales h_01HEN51925JBC3R887CVFNFA27=situaciones-especiales-y-procedimientos-adicionales h_01HEN519258745RNY4RNT4MWK6=managing-temp-roles temp-role-limitations=limitaciones-de-los-roles-temporales h_01HEN51925REZEKBA501T0RMME=limitaciones-de-los-roles-temporales h_01HEN51925FMKJ5D7BE93GVN2G=ejemplo-1 h_01HEN51925J3NKAJSKYEF9AMMJ=changing-the-account-owner h_01HEN51925FR6AGT1M2YHJJB6A=importante-1 1%E2%80%93send-an-email-request=1--env%C3%ADa-tu-solicitud-a-trav%C3%A9s-del-widget-de-chat h_01HEN51925GQGFAZYRTHPBBXA2=1--env%C3%ADa-tu-solicitud-a-trav%C3%A9s-del-widget-de-chat 2%E2%80%93next-steps=2--pr%C3%B3ximos-pasos h_01HEN51925SPRA034581N8BWYK=2--pr%C3%B3ximos-pasos troubleshooting-can%E2%80%99t-create-this-user=troubleshooting-can-t-create-this-user h_01HEN51925YAY0E37S799S7S1J=troubleshooting-can-t-create-this-user h_01HEN519253VMNBPNW61M10QZW=resending-a-user-invitation h_01HEN51925C7X1AEM2FJ6152Z1=resetting-twofactor-authentication-2fa" />
+<div data-zendesk-anchors="background=antecedentes h_01HEN51924E23493MKXPEKHS03=antecedentes more-about-roles=aprende-m%C3%A1s-sobre-roles h_01HEN51924R007XNM3N45CA73A=aprende-m%C3%A1s-sobre-roles h_01HEN51924WBY63ASRGH7ZQFP4=ejemplo temp-roles%E2%80%94an-exception-to-the-rule=roles-temporales-excepci%C3%B3n-a-la-regla h_01HEN51924DT5GVPMJBQD3ZY9R=roles-temporales-excepci%C3%B3n-a-la-regla admin%E2%80%94a-special-role=administrador--un-rol-especial h_01HEN51924G6GXVH8HH5DAWZ26=administrador--un-rol-especial user-management-page=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios h_01HEN51924PQEM4R974HMWPH98=p%C3%A1gina-de-administraci%C3%B3n-de-usuarios users-tab=pesta%C3%B1a-de-usuarios h_01HEN51924RDZFSJN0KN0YJFND=pesta%C3%B1a-de-usuarios roles-tab=pesta%C3%B1a-roles h_01HEN519249AHVKGM5CDTXPEP7=pesta%C3%B1a-roles creating-a-user=crear-un-usuario h_01HEN51924C56PAKQYTQM05DMV=crear-un-usuario h_01HEN519241VD35W7AYQ08NMHJ=importante becoming-an-active-user=convertirse-en-un-usuario-activo h_01HEN51924F0G8287RP08EB464=convertirse-en-un-usuario-activo editing-users=edici%C3%B3n-de-usuarios 01HEPXYXV78HEXK5SD4QBDGEGH=edici%C3%B3n-de-usuarios individual-editing=edici%C3%B3n-individual h_01HEN51924AP4TT97C2X5CRB35=edici%C3%B3n-individual multiuser-editing=edici%C3%B3n-multiusuario h_01HEN519246HC2M4BB35GR29SQ=edici%C3%B3n-multiusuario h_01HEN51925ZWQ8V3XJNAD4F4V9=nota deleting-users=eliminar-usuarios h_01HEN51925Q9P2GFJWWWW9MMQ2=eliminar-usuarios special-situations-and-additional-procedures=situaciones-especiales-y-procedimientos-adicionales h_01HEN51925JBC3R887CVFNFA27=situaciones-especiales-y-procedimientos-adicionales h_01HEN519258745RNY4RNT4MWK6=managing-temp-roles temp-role-limitations=limitaciones-de-los-roles-temporales h_01HEN51925REZEKBA501T0RMME=limitaciones-de-los-roles-temporales h_01HEN51925FMKJ5D7BE93GVN2G=ejemplo-1 h_01HEN51925J3NKAJSKYEF9AMMJ=changing-the-account-owner h_01HEN51925FR6AGT1M2YHJJB6A=importante-1 1%E2%80%93send-an-email-request=1--env%C3%ADa-tu-solicitud-a-trav%C3%A9s-del-widget-de-chat h_01HEN51925GQGFAZYRTHPBBXA2=1--env%C3%ADa-tu-solicitud-a-trav%C3%A9s-del-widget-de-chat 2%E2%80%93next-steps=2--pr%C3%B3ximos-pasos h_01HEN51925SPRA034581N8BWYK=2--pr%C3%B3ximos-pasos troubleshooting-can%E2%80%99t-create-this-user=troubleshooting-can-t-create-this-user h_01HEN51925YAY0E37S799S7S1J=troubleshooting-can-t-create-this-user h_01HEN519253VMNBPNW61M10QZW=resending-a-user-invitation h_01HEN51925C7X1AEM2FJ6152Z1=resetting-twofactor-authentication-2fa" />

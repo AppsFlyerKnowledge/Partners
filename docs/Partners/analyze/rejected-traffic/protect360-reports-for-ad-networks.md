@@ -13,7 +13,7 @@ x-zendesk:
     - Protect360
     - Ad Networks
   created_at: '2022-02-08T14:53:48Z'
-  edited_at: '2026-08-12T12:27:38Z'
+  edited_at: '2026-12-10T14:29:19Z'
   id: 4420246395793
   locale: es
   section: Rejected traffic
@@ -59,7 +59,7 @@ Este reporte contiene datos de nivel agregado sobre clics e impresiones que se b
 
 #### Estructura del reporte: Campos/Dimensiones
 
-| **Campo** | **Nota** |
+| **Campo** | **Observaciones** |
 | --- | --- |
 | id\_aplicación | ID de aplicación en la plataforma AppsFlyer. |
 | id\_sitio | ID que identifica al publisher que muestra el anuncio. |
@@ -70,7 +70,7 @@ Este reporte contiene datos de nivel agregado sobre clics e impresiones que se b
 
 #### Estructura del reporte: Métricas
 
-| **Campo** | **Nota** |
+| **Campo** | **Observaciones** |
 | --- | --- |
 | numero\_de\_clics\_bloqueados | Cantidad total de clics bloqueados de la red |
 | numero\_de\_impresiones\_bloqueadas | Cantidad total de impresiones bloqueadas de la red |
@@ -89,11 +89,11 @@ Este reporte contiene datos a nivel de usuario sobre firmas de clic fallidas. Es
 
 #### Estructura del reporte: Campos/Dimensiones
 
-| **Campo** | **Nota** |
+| **Campo** | **Observaciones** |
 | --- | --- |
 | event\_time |  |
 | original\_url |  |
-| motivo\_del\_error\_de\_firma | Por ejemplo,<ul><li>Firma inválida</li><li>Ausencia de firma</li><li>Firma caducada</li><li>Clave secreta caducada</li></ul> |
+| motivo\_del\_error\_de\_firma | Por ejemplo:<ul><li>Firma inválida</li><li>Ausencia de firma</li><li>Firma caducada</li><li>Clave secreta caducada</li></ul> |
 | el\_bloqueo\_esta\_habilitado | Hace referencia al modo de configuración de la <Anchor target="_blank" href="/partners/es/docs/click-signing-for-ad-networks">API de firma de clics</Anchor>:<ul><li>TRUE para habilitado.</li><li>FALSE para solo reporte.</li><li>No se incluye en el reporte si está deshabilitado.</li></ul> |
 
 </Accordion>

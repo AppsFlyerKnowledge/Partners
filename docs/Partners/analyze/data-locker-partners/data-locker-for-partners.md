@@ -15,7 +15,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2021-05-28T15:37:04Z'
-  edited_at: '2026-08-12T12:27:22Z'
+  edited_at: '2026-12-10T14:29:02Z'
   id: 360020818517
   locale: es
   section: Data Locker
@@ -36,9 +36,9 @@ Data Locker para partners entrega los datos de la aplicación al almacenamiento 
 
 <Accordion title="Características de Data Locker">
 
-| Característica | Descripción |
+| Función | Descripción |
 | --- | --- |
-| Opciones de almacenamiento (nube) | Almacenamiento (bucket) de tu propiedad en:<ul><li>AWS</li><li>GCS</li><li>Yandex</li><li>BigQuery</li></ul><Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers#storage-options">Sobre las opciones de almacenamiento</Anchor> |
+| Opciones de almacenamiento (cloud) | Almacenamiento (bucket) de tu propiedad en:<ul><li>AWS</li><li>GCS</li><li>Yandex</li><li>BigQuery</li></ul><Anchor target="_blank" href="/marketers/es/docs/data-locker-for-marketers#storage-options">Sobre las opciones de almacenamiento</Anchor> |
 | Soporte de múltiples aplicaciones | Soporta los datos de las aplicaciones que tengas integradas. El anunciante debe dar permiso por cada reporte para que puedas obtener los datos. |
 | Opciones de formato de datos | <ul><li>Para el almacenamiento en un bucket en la nube:<ul><li>CSV</li><li>PARQUET</li><li>Adobe</li></ul></li><li>Almacén de datos</li></ul> |
 | Actualización de los datos | La actualización depende del tipo de reporte:<ul><li>**Por hora:** Datos generados continuamente</li><li>**A diario:** Algunos reportes se preparan diariamente y están listos al día siguiente</li></ul> |
@@ -63,7 +63,7 @@ Los reportes disponibles y los permisos necesarios para obtener los reportes var
 
 <div id="overview" />
 
-<Accordion title="Descripción general">
+<Accordion title="Visión general">
 
 Los datos se escriben en la opción de almacenamiento seleccionada. Puedes alternar entre las opciones en cualquier momento. El cambio entrará en vigor en el transcurso de unas horas.
 
@@ -132,7 +132,7 @@ Los archivos de datos dependen del tipo de segregación.
 
 #### **Aviso a los responsables de seguridad**
 
-Consideración:
+Ten en cuenta:
 
 * El bucket o destino es para uso exclusivo de AppsFlyer. No debe haber ninguna otra entidad que escriba en el bucket.
 * Puedes eliminar datos del bucket 25 horas después de que escribamos los datos.
@@ -200,11 +200,11 @@ Completa uno o más de los siguientes procedimientos de almacenamiento:
 
 | **Caducado** | Observaciones |
 | --- | --- |
-| Zona horaria específica de la aplicación | No corresponde |
-| Moneda específica de la aplicación | No compatible |
+| Zona horaria específica de la aplicación | No aplicable |
+| Moneda específica de la aplicación | No es compatible |
 | Limitaciones de tamaño | No aplicable |
 | Actualización de los datos | Los datos se actualizan de acuerdo con la actualización específica de los datos del reporte que se detalla en este artículo. |
-| Datos históricos | No compatible |
+| Datos históricos | No es compatible |
 | Acceso de miembros del equipo | Los miembros del equipo no pueden configurar Data Locker. |
 
 </Accordion>

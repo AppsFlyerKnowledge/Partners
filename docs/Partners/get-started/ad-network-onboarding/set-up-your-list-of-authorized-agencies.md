@@ -13,7 +13,7 @@ x-zendesk:
     - Marketers
     - Mobile Attribution
   created_at: '2024-06-09T19:29:56Z'
-  edited_at: '2026-08-12T12:29:27Z'
+  edited_at: '2026-12-10T14:31:03Z'
   id: 25774607860113
   locale: es
   section: Ad network onboarding
@@ -32,7 +32,7 @@ A partir del 31 de julio de 2024, solo el tráfico de las agencias autorizadas p
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > * Esto no se aplica a las agencias que trabajan con <Anchor target="_blank" href="/marketers/es/docs/self-reporting-networks-srns">SRN</Anchor>.
 > * Solo los administradores tienen acceso a esta página.
@@ -53,7 +53,7 @@ Desde la página **Agencias autorizadas**, puedes agregar agencias, ver la lista
 
 **Para acceder a la página de agencias autorizadas:**
 
-1. En la barra superior, abre el menú de la cuenta (menú desplegable de direcciones de correo electrónico) > **Centro de seguridad**.
+1. En la barra superior, abre el menú de la cuenta (dropdown del correo electrónico) > **Centro de seguridad**.
 2. En la sección **Agencias autorizadas**, haz clic en **Administrar agencias autorizadas**.
 
 <div id="add-an-agency-to-the-list" />
@@ -67,7 +67,7 @@ Desde la página **Agencias autorizadas**, puedes agregar agencias, ver la lista
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Asegúrate de introducir un ID de agencia válido. Por ejemplo, (af\_prt=) `my_agency_123`
 

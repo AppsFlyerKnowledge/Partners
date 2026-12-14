@@ -18,7 +18,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-01-11T14:41:40Z'
-  edited_at: '2026-08-12T12:28:29Z'
+  edited_at: '2026-12-10T14:30:08Z'
   id: 207273946
   locale: es
   section: Receive data
@@ -44,7 +44,7 @@ Guías relacionadas de postback de partners integrados:
 
 ### Fuentes de datos de postbacks
 
-| Fuente | Descripción |
+| Comentario | Descripción |
 | --- | --- |
 | <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters">Parámetros del enlace de atribución</Anchor> | Los parámetros proporcionados por el partner en las URL de impresiones o clics<br /><br />Ejemplo: parámetro de ID de clic en el enlace de atribución "&click\_id=CLICK\_ID". |
 | ID de partner en AppsFlyer | IDs únicos proporcionados al anunciante por parte del partner<br /><br />Ejemplos: ID de aplicación, ID de cuenta, ID de usuario, ID de red. |
@@ -72,7 +72,7 @@ Las columnas de la tabla a continuación tienen el siguiente significado:
 
 ### Macros: instalaciones, eventos in-app y eventos rechazados
 
-| Macro de postback (nombre) | Fuente | Enviar todo | Descripción | [Base] Macros para todos los postbacks | [Opcional] Eventos rechazados in-app |
+| Macro de postback (nombre) | Comentario | Enviar todo | Descripción | [Base] Macros para todos los postbacks | [Opcional] Eventos rechazados in-app |
 | --- | --- | --- | --- | --- | --- |
 | <span id="advertising_id"></span>advertising\_id | SDK | Sí | ID del dispositivo que puede ser restablecido por el usuario, también conocido como GAID. También disponible como: (sha1-advertiserId) | Sí |  |
 | <span id="af_ad"></span>af\_anuncio | ENLACE | No | Nombre del anuncio (<Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">ver más</Anchor>) proporcionado por el anunciante/publisher | Sí | Sí |
@@ -82,7 +82,7 @@ Las columnas de la tabla a continuación tienen el siguiente significado:
 | <span id="af_adset_id"></span>af\_adset\_id | Enlace | No | Proporcionado por el anunciante/publisher | Sí | Sí |
 | <span id="af_c_id"></span>af\_c\_id | Enlace | No | Proporcionado por el anunciante/publisher | Sí | Sí |
 | <span id="af_siteid"></span>af\_siteid | Enlace | No | <ul><li>ID único que identifica al publisher que muestra el anuncio. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#site-id-parameter">Saber más</Anchor></li></ul> | Sí | Sí |
-| <span id="af_subsite_id"></span>af\_subsite\_id | Enlace | No | <ul><li>ID de subred publicitaria/ID del publisher.</li><li>Si, además del editor principal (ID del sitio), hay un subeditor o deseas incluir información adicional, como tipo de anuncio/ubicación dentro de la aplicación, como banner, intersticial, vídeo, etc., utiliza af\_sub\_siteid. Por ejemplo: af\_sub\_siteid =ABCD\_4567</li></ul> | Sí | Sí |
+| <span id="af_subsite_id"></span>af\_subsite\_id | Enlace | No | <ul><li>ID de subred publicitaria/ID del publisher.</li><li>Si, además del publisher principal (ID del sitio), hay un subeditor o deseas incluir información adicional, como tipo de anuncio/ubicación dentro de la aplicación, como banner, intersticial, vídeo, etc., utiliza af\_sub\_siteid. Por ejemplo: af\_sub\_siteid =ABCD\_4567</li></ul> | Sí | Sí |
 | <span id="af_validated"></span>af\_validated | AF | Sí | Indica si la compra fue validada con éxito. Valores posibles: verdadero o falso. | Sí |  |
 | <span id="af_validation_type"></span>af\_validation\_type | AF | Sí | Indica el tipo de validación realizada. Valores posibles: roi360\_purchase, roi360\_subscription o Básico. | Sí |  |
 | <span id="app_id"></span>id\_aplicación | SDK | Sí | El ID de la aplicación tal como lo reporta la aplicación | Sí |  |
@@ -97,7 +97,7 @@ Las columnas de la tabla a continuación tienen el siguiente significado:
 | <span id="blocked_sub_reason"></span>submotivo\_bloqueado | AF | No | Submotivo de las reglas de validación/fraude | No | Rechazado |
 | <span id="bundle_id"></span>id\_paquete | SDK | Sí | iOS: Identificación para hacer coincidir una sola aplicación o un grupo de aplicaciones en iOS (consulta el ID del paquete del desarrollador de Apple) Android: Nombre de la aplicación | Sí |  |
 | <span id="c"></span>C | Enlace | No | Proporcionado por el anunciante/publisher. Los nombres de campaña que superan los 100 caracteres de longitud se muestran en el dashboard como “c\_name\_exceeded\_max\_length” | Sí | Sí |
-| <span id="country_code"></span>código\_de\_país | AF | Sí | Código de país con ISO 3166 (alfa-2) Ejemplo: US, CN. | Sí |  |
+| <span id="country_code"></span>código\_de\_país | AF | Sí | Código de país con ISO 3166 (alfa-2) Ejemplo: US, CN | Sí |  |
 | <span id="event_name"></span>nombre\_del\_evento | SDK | Sí | Nombre asignado a un evento | No | Dentro de la aplicación |
 | <span id="event_revenue_currency"></span>ingresos\_evento | SDK | Sí | Valor de evento reportado por SDK usando event\_revenue\_currency o la divisa que has seleccionado. | No | Dentro de la aplicación |
 | {"event_revenue"}  <br />{"_moneda"} | SDK | Sí | El código de divisa del ingreso del evento reportado en el evento o la divisa que has seleccionado. | No | Dentro de la aplicación |
@@ -111,13 +111,13 @@ Las columnas de la tabla a continuación tienen el siguiente significado:
 | <span id="install_unix_ts"></span>install\_unix\_ts | SDK | Sí | Marca de tiempo de instalación en formato unix | Sí |  |
 | <span id="is_attributed"></span>is\_attributed | AF | Sí | Indicador que marca si la instalación o el evento se atribuye a esta fuente de medios | Sí |  |
 | <span id="is_contrib"></span>is\_contrib | AF | Sí | Indica si la ad network estuvo entre los 3 principales contribuyentes a una instalación.<ul><li>Si la ad network no ganó la atribución pero está entre los 3 principales contribuyentes, `is_contrib=1`.</li><li>Si la ad network ganó la atribución, `is_contrib=0`.</li><li>Si la ad network no está entre los 3 principales contribuyentes, `is_contrib=0`.</li></ul> | Sí |  |
-| <span id="is_lat"></span>es\_lat | SDK | Sí | Limit ad tracking (LAT): iOS: Desde iOS 14, Apple retiró LAT. Determina el estado de privacidad del usuario usando ATT. En este caso, ignora is\_lat. Antes de iOS 14, si es verdadero, el IDFA no está disponible y se establece en 0. Android: Cuando es verdadero, el usuario ha optado por no participar en anuncios basados en intereses. Esto no impide que se recopile el ID de publicidad de Google (GAID). | Sí |  |
+| <span id="is_lat"></span>es\_lat | SDK | Sí | Limit ad tracking (LAT): iOS: Desde iOS 14, Apple retiró LAT. Determina el estado de privacidad del usuario utilizando ATT. En este caso, ignora is\_lat. Antes de iOS 14, si es verdadero, el IDFA no está disponible y se establece en 0. Android: Cuando es verdadero, el usuario ha optado por no participar en anuncios basados en intereses. Esto no impide que se recopile el ID de publicidad de Google (GAID). | Sí |  |
 | <span id="is_organic"></span>es\_orgánico | AF | Sí | Si se envía un postback de instalación para todas las fuentes de medios, incluyendo orgánico, entonces la ad network recibirá una indicación de si una instalación fue orgánica o no orgánica. | Solo instalaciones |  |
 | <span id="is_primary_attribution"></span>es\_atribución\_primaria | AF | Sí | Cuando es falso, consulta is\_retargeting. | No | Dentro de la aplicación |
-| <span id="is-reinstall"></span>es\_reinstalación | AF | Se instala el | Si es verdadero, el evento se reporta como <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls">una reinstalación</Anchor>. |  |  |
+| <span id="is-reinstall"></span>es\_reinstalación | AF | Sí | Si es verdadero, el evento se reporta como <Anchor target="_blank" href="/marketers/es/docs/measure-reinstalls">una reinstalación</Anchor>. |  |  |
 | <span id="is_retargeting"></span>es\_retargeting | Enlace | No | Se debe usar conjuntamente con is\_primary\_attribution. Obtén más información sobre la <Anchor target="_blank" href="/marketers/es/docs/resolve-retargeting-double-attribution">doble atribución de los eventos de retargeting</Anchor>.<br /><br />Si es verdadero (1), el evento se reporta como parte de una campaña de retargeting y la fuente de medios es la fuente de medios de retargeting.<br /><br />Si es falso (0) y is\_primary\_attribution es falso, el evento es parte de una campaña de retargeting, pero la fuente de medios a la que se hace referencia es la fuente de medios de atribución del usuario. | No |  |
 | <span id="language"></span>Indicador de atribución AF | SDK | Sí | Idioma (configuración regional) reportado por el dispositivo y establecido por el sistema operativo del dispositivo. | Sí |  |
-| <span id="oaid"></span>oaid | SDK | Sí | ID que el usuario puede restablecer en algunos dispositivos Android, generalmente como alternativa a GAID | Sí |  |
+| <span id="oaid"></span>oaid | SDK | Sí | Canal | Sí |  |
 | <span id="partner_event_id"></span>partner\_event\_id | AF | Sí | Nombre/ID del evento correspondiente en la plataforma del partner | No | Dentro de la aplicación |
 | <span id="platform"></span>Identificador de origen | SDK | Sí | Plataforma del dispositivo: iOS, Android o Windows Mobile | Sí |  |
 | <span id="retargeting-conversion-type"></span>tipo\_conversion\_retargeting | AF | No | Un indicador que marca si se trata de una reatribución o un re-engagement | Solo retargeting |  |
@@ -153,7 +153,7 @@ Los ejemplos a continuación se relacionan con los postbacks de eventos in-app d
 
 Es posible que los postbacks incluyan caracteres irregulares no alfanuméricos. Para transferir estos valores correctamente a través de postbacks, la URL de AppsFlyer codifica valores no alfanuméricos.
 
-Para decodificar o codificar un postback usa un <Anchor target="_blank" href="https://www.urldecoder.org/">servicio web de codificación.</Anchor>
+Para decodificar o codificar un postback usa un <Anchor target="_blank" href="https://www.urldecoder.org/">servicio web de codificación.</Anchor> .
 
 <div id="sample-postbacks" />
 

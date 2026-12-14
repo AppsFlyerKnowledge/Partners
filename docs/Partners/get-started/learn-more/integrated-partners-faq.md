@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-09-02T09:33:34Z'
-  edited_at: '2026-12-04T01:46:45Z'
+  edited_at: '2026-12-10T14:31:33Z'
   id: 4406549295249
   locale: es
   section: Learn more
@@ -35,7 +35,7 @@ x-zendesk:
 
 Un anunciante debe invitarte a unirte a nosotros.
 
-Comparte <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#invitar-nuevos-partners-a-appsflyer">este procedimiento de invitación</Anchor> con el anunciante. Después de que el anunciante te invite, recibirás un correo electrónico con un formulario para rellenar.  
+Comparte <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#invita-a-nuevos-partners-a-appsflyer">este procedimiento de invitación</Anchor> con el anunciante. Después de que el anunciante te invite, recibirás un correo electrónico con un formulario para rellenar.  
 Una vez rellenado el formulario, te informaremos sobre los siguientes pasos.
 
 Importante: Usa un correo electrónico que nunca antes se haya usado para crear una cuenta en AppsFlyer. Asegúrate de que el anunciante use el mismo correo electrónico en la invitación.
@@ -75,7 +75,7 @@ Si no puedes agregar una aplicación a la pantalla de **Búsqueda de aplicacione
 
 <Accordion title="La integración con la aplicación no está activa en el panel de control cuando debería estarlo">
 
-| Motivo | SOLUCIÓN |
+| Motivo | Solución |
 | --- | --- |
 | La integración la activó una agencia y no el anunciante. La configuración de la red de publicidad es visible para las redes de publicidad solo cuando el anunciante (propietario de la aplicación) lo configura. | No se requiere ninguna acción adicional. Una vez que la agencia activa la integración, la atribución y los postbacks funcionan normalmente. |
 
@@ -148,7 +148,7 @@ Los partners pueden probar la configuración de la campaña cuando tienen permis
 Los permisos son (según la cuenta del anunciante):
 
 * Configuraciones de parámetros de integración
-* Configuración de eventos in-app
+* Configuración de postbacks de eventos in-app
 * Reportes de retención
 * Panel de control de Protect360
 
@@ -160,9 +160,9 @@ Para obtener más información, visita nuestra guía sobre <Anchor target="_blan
 
 <Accordion title="No puedo configurar la integración con el anunciante">
 
-| Motivo | SOLUCIÓN |
+| Motivo | Solución |
 | --- | --- |
-| El anunciante no te concedió permiso para configurar la integración. | Pide al anunciante que se asegure de que se te conceden los siguientes permisos:<ul><li>Permisos de red de publicidad (el botón principal)</li><li>Configurar la integración</li><li>Configuración de postbacks de eventos in-app</li></ul> |
+| El anunciante no te concedió permiso para configurar la integración. | Pide al anunciante que se asegure de que se te conceden los siguientes permisos:<ul><li>Permisos de red de publicidad (el botón principal)</li><li>Configurar integración</li><li>Configuración de postbacks de eventos in-app</li></ul> |
 
 </Accordion>
 
@@ -202,7 +202,7 @@ Los datos de instalación e in-app aparecen en los reportes en un plazo de 15 mi
 
 <Accordion title="Faltan parámetros del panel de control en el postback">
 
-| Motivo | SOLUCIÓN |
+| Motivo | Solución |
 | --- | --- |
 | El anunciante no definió ningún valor para los parámetros del panel de control. | <ul><li>Si tienes acceso a la configuración de la aplicación,<ol><li>En el panel de control de AppsFlyer, ve a **Integraciones activas** y haz clic en tu logotipo.</li><li>En la pestaña **Integración**, busca el parámetro correspondiente y comprueba su valor.</li><li>Si no está definido, ponte en contacto con el anunciante y pídele rellenar el valor.</li></ol></li><li>Si no tienes acceso a la configuración de la aplicación, pídele al anunciante que <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#permisos-de-ad-network">habilite los permisos de red de publicidad</Anchor>.</li></ul> |
 
@@ -212,7 +212,7 @@ Los datos de instalación e in-app aparecen en los reportes en un plazo de 15 mi
 
 <Accordion title="Faltan datos del evento de servidor a servidor del anunciante o son incorrectos">
 
-| Motivo | SOLUCIÓN |
+| Motivo | Solución |
 | --- | --- |
 | El anunciante no configuró correctamente el envío de datos S2S a AppsFlyer. | Ponte en contacto con el anunciante y pídele verificar la configuración. |
 
@@ -222,7 +222,7 @@ Los datos de instalación e in-app aparecen en los reportes en un plazo de 15 mi
 
 <Accordion title="No recibo los postbacks de re-engagement">
 
-| Motivo | SOLUCIÓN |
+| Motivo | Solución |
 | --- | --- |
 | El postback de re-engagement está deshabilitado en el backend de AppsFlyer | Utiliza el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente de partners</Anchor> y pide verificar que el postback de re-engagement está habilitado en el backend de AppsFlyer. |
 | Tu plantilla de postback no tiene un indicador de identificador de re-engagement. | Utiliza el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor> y pide que se añada el identificador si falta. |
@@ -234,7 +234,7 @@ Los datos de instalación e in-app aparecen en los reportes en un plazo de 15 mi
 
 <Accordion title="No recibo los postbacks de reatribución">
 
-| Motivo | SOLUCIÓN |
+| Motivo | Solución |
 | --- | --- |
 | Tu plantilla de postback no tiene un indicador de identificador de reatribución. | Utiliza el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor> y solicita que se añada el identificador de reatribución. |
 | El parámetro de retargeting no se incluye en una URL de atribución de clic y, por lo tanto, la reatribución no se puede registrar en AppsFlyer. | Asegúrate de que el parámetro `is_retargeting=true` se agregue a la URL de atribución de clic. |
@@ -245,7 +245,7 @@ Los datos de instalación e in-app aparecen en los reportes en un plazo de 15 mi
 
 <Accordion title="No recibo los identificadores de eventos correctos en los postbacks de eventos">
 
-| Motivo | SOLUCIÓN |
+| Motivo | Solución |
 | --- | --- |
 | La macro `(mapped-iae)` no está integrada en el postback del evento in-app. | Usa el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor> y solicita integrar la macro. Incluye la siguiente información:<ul><li>id del anunciante (PID) o el correo electrónico de la red de publicidad</li><li>parámetro de recepción del identificador de evento del partner</li></ul><Anchor target="_blank" href="/partners/es/docs/postback-macros-for-ad-networks#macros-de-postbacks">Más información sobre macros de postback</Anchor>. |
 | El anunciante o la agencia no configuraron el identificador de eventos de partners correctamente o no lo configuraron en absoluto. | Si la URL de atribución de clic contiene `af_prt`<br /><br />Pídele a la agencia que verifique si el identificador de eventos del partner está configurado correctamente en su panel de control.<br /><br />De lo contrario,<br /><br />Pídele al anunciante que verifique si el identificador de eventos del partner está configurado correctamente en su panel de control. |
@@ -264,7 +264,7 @@ Incluso si el anunciante te permite enviar postbacks para el tráfico atribuido 
 
 <Accordion title="No puedo exportar reportes">
 
-| Motivo | SOLUCIÓN |
+| Motivo | Solución |
 | --- | --- |
 | Cuanto mayor sea el intervalo de fechas especificado, mayor será el archivo generado. Los archivos grandes pueden requerir más tiempo para descargarse. | Especifica un intervalo de tiempo más corto para el reporte. |
 | Demasiada memoria caché del navegador puede evitar que se envíe la solicitud. | Borra la memoria caché del navegador e inténtalo de nuevo, o exporta el reporte desde otro navegador. |
@@ -278,7 +278,7 @@ Incluso si el anunciante te permite enviar postbacks para el tráfico atribuido 
 Para realizar correctamente pruebas de integración con aplicaciones de prueba, sigue la guía correspondiente de la plataforma:
 
 * <Anchor target="_blank" href="/partners/es/docs/android-integration-testing-for-ad-networks">Pruebas de integración de Android para ad networks</Anchor>
-* <Anchor target="_blank" href="/partners/es/docs/ios-integration-testing-for-ad-networks">Pruebas de integración de iOS para redes publicitarias</Anchor>
+* <Anchor target="_blank" href="/partners/es/docs/ios-integration-testing-for-ad-networks">iOS integration testing for ad networks</Anchor>
 
 Asegúrate de que el anunciante haya incluido en la lista de permitidos los dispositivos que estás utilizando para la prueba.
 

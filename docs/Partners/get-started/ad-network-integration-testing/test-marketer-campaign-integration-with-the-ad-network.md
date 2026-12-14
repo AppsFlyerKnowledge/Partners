@@ -13,7 +13,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-12-08T04:41:04Z'
-  edited_at: '2026-08-12T12:28:59Z'
+  edited_at: '2026-12-10T14:30:37Z'
   id: 4413093220113
   locale: es
   section: Ad network integration testing
@@ -24,7 +24,7 @@ x-zendesk:
 
 <div id="prerequisites" />
 
-## Prerrequisitos
+## Requisitos previos
 
 Antes de que puedas empezar a probar la integración de marketing con tu ad network, hay algunos requisitos:
 
@@ -180,7 +180,7 @@ Cuando instales y abras la aplicación, podrás ver los resultados en tu dashboa
 
 > 🚧 **Dos puntos (:)**
 >
-> Para generar varias instalaciones, [el dispositivo debe estar en la lista de permitidos](/docs/test-marketer-campaign-integration-with-the-ad-network#prerrequisitos).
+> Para generar varias instalaciones, [el dispositivo debe estar en la lista de permitidos](/docs/test-marketer-campaign-integration-with-the-ad-network#requisitos-previos).
 
 Accede a tu dashboard de AppsFlyer y, en el menú lateral, selecciona **Análisis** >  **General**.
 
@@ -196,18 +196,18 @@ Cada instalación que se atribuye a tu ad network genera un postback de instalac
 
 Abre la <Anchor target="_blank" href="/marketers/es/docs/raw-data-export-page">página de exportación de raw data</Anchor> y genera 2 reportes de postback:
 
-1. **Instalaciones asistidas**
-2. **Eventos dentro de la aplicación**
+1. **Instalaciones**
+2. **Eventos in-app**
 
 Ambos reportes contienen una columna titulada **URL de Postback**. Esta columna enumera las URL de postback de instalaciones o eventos in-app (según el tipo de reporte).
 
 Revisa los datos de esa columna para verificar lo siguiente:
 
-* El endpoint de la URL es el correcto
+* El extremo de la URL es el correcto
 * Los parámetros añadidos a la URL se corresponden con los añadidos al enlace de atribución de AppsFlyer
 * En los postbacks de eventos in-app, los eventos están correctamente asignados; por ejemplo:  
   `sdk_event=af_purchase&mapped-event=purchase`  
   `sdk_event=af_login&mapped-event=login`
 * La columna **Mensaje de error de postback** está vacía
 
-<div data-zendesk-anchors="prerequisites=prerrequisitos h_01HKA1DE8VKXM92D7S5BANFZJ4=prerrequisitos getting-started=primeros-pasos h_01HKA1DE8V9A9AJWYQR9VJQ0H8=primeros-pasos h_01HKA1DE8VA7HAM8BT3KZ8HYGP=ejemplo testing-live-apps=prueba-de-aplicaciones-en-producci%C3%B3n h_01HKA1DE8V0J2Y8DQ60J9S5DAK=prueba-de-aplicaciones-en-producci%C3%B3n h_01HKA1DE8VDQGKYSYFDF5K2HSX=dos-puntos- h_01HKA1DE8VEEH8YE1QT28QVFZQ=installing-the-app-through-the-attribution-link h_01HKA1DE8VV0K8J2AG7W0FDDWY=consejo h_01HKA1DE8VEH7S0JAJTJ91KE7X=testing-install-attribution testing-apps-in-development=prueba-de-aplicaciones-en-desarrollo h_01HKA1DE8VK9RQGQ8BCG157H1Y=prueba-de-aplicaciones-en-desarrollo h_01HKA1DE8VSPE0FFM65AFQRJ8S=generate-an-attribution-link h_01HKA1DE8V68Z5CM4EF7YBPHPS=installing-the-app testing-inapp-events=probando-eventos-in-app h_01HKA1DE8VVJXK11BM77D3YWA5=probando-eventos-in-app h_01HKA1DE8W2VT648E022BHJP0K=advertencia h_01HKA1DE8WQVGPSTG2SQCM2BQW=mapping-events h_01HKA1DE8WRZPCX3GGV01ZK10K=triggering-inapp-events h_01HKA1DE8W8XXM4BK7843TAEJQ=advertencia-1 viewing-installs-in-the-dashboard=ver-instalaciones-en-el-dashboard h_01HKA1DE8WY7VCST4XDN1HWGC7=ver-instalaciones-en-el-dashboard h_01HKA1DE8WYRTTNC2Q0VGKMM82=dos-puntos--1 verifying-postback-data=verificar-datos-de-postback h_01HKA1DE8WEQY58XAPS9MBNGKE=verificar-datos-de-postback" />
+<div data-zendesk-anchors="prerequisites=requisitos-previos h_01HKA1DE8VKXM92D7S5BANFZJ4=requisitos-previos getting-started=primeros-pasos h_01HKA1DE8V9A9AJWYQR9VJQ0H8=primeros-pasos h_01HKA1DE8VA7HAM8BT3KZ8HYGP=ejemplo testing-live-apps=prueba-de-aplicaciones-en-producci%C3%B3n h_01HKA1DE8V0J2Y8DQ60J9S5DAK=prueba-de-aplicaciones-en-producci%C3%B3n h_01HKA1DE8VDQGKYSYFDF5K2HSX=dos-puntos- h_01HKA1DE8VEEH8YE1QT28QVFZQ=installing-the-app-through-the-attribution-link h_01HKA1DE8VV0K8J2AG7W0FDDWY=consejo h_01HKA1DE8VEH7S0JAJTJ91KE7X=testing-install-attribution testing-apps-in-development=prueba-de-aplicaciones-en-desarrollo h_01HKA1DE8VK9RQGQ8BCG157H1Y=prueba-de-aplicaciones-en-desarrollo h_01HKA1DE8VSPE0FFM65AFQRJ8S=generate-an-attribution-link h_01HKA1DE8V68Z5CM4EF7YBPHPS=installing-the-app testing-inapp-events=probando-eventos-in-app h_01HKA1DE8VVJXK11BM77D3YWA5=probando-eventos-in-app h_01HKA1DE8W2VT648E022BHJP0K=advertencia h_01HKA1DE8WQVGPSTG2SQCM2BQW=mapping-events h_01HKA1DE8WRZPCX3GGV01ZK10K=triggering-inapp-events h_01HKA1DE8W8XXM4BK7843TAEJQ=advertencia-1 viewing-installs-in-the-dashboard=ver-instalaciones-en-el-dashboard h_01HKA1DE8WY7VCST4XDN1HWGC7=ver-instalaciones-en-el-dashboard h_01HKA1DE8WYRTTNC2Q0VGKMM82=dos-puntos--1 verifying-postback-data=verificar-datos-de-postback h_01HKA1DE8WEQY58XAPS9MBNGKE=verificar-datos-de-postback" />

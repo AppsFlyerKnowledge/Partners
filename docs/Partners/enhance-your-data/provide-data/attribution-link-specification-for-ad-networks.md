@@ -13,7 +13,7 @@ x-zendesk:
     - Ad Networks
     - Data Management
   created_at: '2021-12-06T10:31:00Z'
-  edited_at: '2026-08-12T12:28:17Z'
+  edited_at: '2026-12-10T14:29:57Z'
   id: 4412938154513
   locale: es
   section: Provide data
@@ -45,7 +45,7 @@ Qué sucede en la trayectoria desde un primer clic o impresión hasta la atribuc
      Este método de atribución es exclusivo de los dispositivos Android. Cuando un usuario hace clic en un enlace y es redirigido a Google Play, Google Play le otorga un ID de referente único. Cuando se realiza la instalación, recopilamos este ID del dispositivo. Luego lo emparejamos con los registros de Google Play.
    * **Coincidencia de ID de dispositivo**  
      Emparejamos el ID del dispositivo (IDFA para dispositivos iOS o GAID para dispositivos Android) recopilado al hacer clic con el ID del dispositivo que realiza la instalación.
-   * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#probabilistic-modeling">**Modelado probabilístico**</Anchor>
+   * <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model#probabilistic-modeling">**El modelado probabilístico click-through siempre está activado.**</Anchor>
 
    Más información sobre los <Anchor target="_blank" href="/marketers/es/docs/appsflyer-attribution-model">métodos de atribución</Anchor>.
 
@@ -56,7 +56,7 @@ Como se desprende de este flujo, utilizamos enlaces de atribución para obtener 
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > Si utilizas herramientas de marketing de rendimiento de terceros, como TUNE, CAKE o Affise, consulta las <Anchor target="_blank" href="/partners/es/docs/platforms-for-ad-networks">instrucciones específicas de la plataforma</Anchor>.
 
@@ -93,7 +93,7 @@ Considera los parámetros enumerados en la tabla siguiente como el mínimo recom
 | `&c={campaign}` | El nombre de la campaña, tal como lo define el anunciante. |
 | `&af_siteid={publisher_id}` | ID del publisher o afiliado que realizó el clic. |
 | `&af_ad_type={search_text}` | Tipo de anuncio. Puedes utilizar una de las siguientes convenciones de nombres:  <br />search\_text  <br />banner  <br />interstitial  <br />video  <br />rewarded\_video  <br />playable  <br />sponsored\_content  <br />audio |
-| `&af_adset={adsetid}` | Nombre del anuncio: proporcionado por el anunciante/publisher. El conjunto de anuncios representa un nivel intermedio en la jerarquía entre campaña y anuncio. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">Ver más</Anchor> |
+| `&af_adset={adsetid}` | Nombre del anuncio: proporcionado por el anunciante/publisher. El conjunto de anuncios es un nivel intermedio en la jerarquía entre Campaña y Anuncio. <Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">Ver más</Anchor> |
 | `&af_ad={ad_id}` | Nombre de anuncio (<Anchor target="_blank" href="/marketers/es/docs/about-link-structure-and-parameters#niveles-de-granularidad-de-datos">ver más</Anchor>): provisto por el anunciante/publisher. |
 | `&is_incentivized={true}` | Campañas incentivadas o no incentivadas (pueden ser true/false) |
 | `&af_cost_value={cost_value}` | Valor de costo de conversión: admite hasta 4 dígitos después del punto decimal.  <br />Asegúrate de utilizar ÚNICAMENTE dígitos numéricos (utiliza el punto decimal si es necesario), por ejemplo, "56", "2.85", etc. |
@@ -101,4 +101,4 @@ Considera los parámetros enumerados en la tabla siguiente como el mínimo recom
 | `&expires={timestamp}` | Marca de tiempo de Unix después de la cual la red de publicidad no reclama el clic. Se utiliza para firmar los clics para evitar el fraude de clics. <Anchor target="_blank" href="/partners/es/docs/click-signing-for-ad-networks">Saber más</Anchor> |
 | `&signature={signature}` | Firma HMAC-SHA256 utilizada para validar el clic y evitar fraudes. <Anchor target="_blank" href="/partners/es/docs/click-signing-for-ad-networks">Saber más</Anchor> |
 
-<div data-zendesk-anchors="attribution-links-for-ad-networks=enlaces-de-atribuci%C3%B3n-para-redes-de-publicidad 01H8GPNM9XTR602BWRBQ5JV8DT=enlaces-de-atribuci%C3%B3n-para-redes-de-publicidad attribution-model=modelo-de-atribuci%C3%B3n 01H8GPNM9XSKS66F02GZQKK8E8=modelo-de-atribuci%C3%B3n 01H8GPNM9XBCVVXZ5HFKQZQ79D=nota attribution-link-template=plantilla-de-enlace-de-atribuci%C3%B3n 01H8GPNM9XS4JE8B1F6TJGKSBR=plantilla-de-enlace-de-atribuci%C3%B3n recommended-minimum-attribution-link-parameters=par%C3%A1metros-m%C3%ADnimos-recomendados-del-enlace-de-atribuci%C3%B3n 01H8GPNM9XD0GASJ93PNDGMDE8=par%C3%A1metros-m%C3%ADnimos-recomendados-del-enlace-de-atribuci%C3%B3n" />
+<div data-zendesk-anchors="attribution-links-for-ad-networks=enlaces-de-atribuci%C3%B3n-para-redes-de-publicidad 01H8GPNM9XTR602BWRBQ5JV8DT=enlaces-de-atribuci%C3%B3n-para-redes-de-publicidad attribution-model=modelo-de-atribuci%C3%B3n 01H8GPNM9XSKS66F02GZQKK8E8=modelo-de-atribuci%C3%B3n 01H8GPNM9XBCVVXZ5HFKQZQ79D=advertencia attribution-link-template=plantilla-de-enlace-de-atribuci%C3%B3n 01H8GPNM9XS4JE8B1F6TJGKSBR=plantilla-de-enlace-de-atribuci%C3%B3n recommended-minimum-attribution-link-parameters=par%C3%A1metros-m%C3%ADnimos-recomendados-del-enlace-de-atribuci%C3%B3n 01H8GPNM9XD0GASJ93PNDGMDE8=par%C3%A1metros-m%C3%ADnimos-recomendados-del-enlace-de-atribuci%C3%B3n" />

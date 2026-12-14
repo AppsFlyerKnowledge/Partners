@@ -16,7 +16,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2020-04-24T21:20:47Z'
-  edited_at: '2026-09-11T00:38:21Z'
+  edited_at: '2026-12-10T14:32:16Z'
   id: 360007705617
   locale: es
   section: Platforms for ad networks
@@ -29,8 +29,8 @@ x-zendesk:
 
 ## configuración de la integración de venedash
 
-* Si tienes una integración con AppsFlyer, ponte en contacto con nosotros utilizando el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor>.
-* Si no tienes una integración con AppsFlyer, completa la solicitud de registro de anuncio Partners <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">aquí</Anchor>.
+* Si tienes una integración con AppsFlyer, ponte en contacto con nosotros usando el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente para partners</Anchor>.
+* Si no tienes una integración con AppsFlyer, completa la solicitud de registro de ad Partners <Anchor target="_blank" href="https://www.appsflyer.com/partners-registration/">aquí</Anchor>.
 
 **Para habilitar la integración con AppsFlyer:**
 
@@ -40,7 +40,7 @@ x-zendesk:
 
    
 
-| Parámetro de AppsFlyer | parámetro de Venedash | Description |
+| Parámetro de AppsFlyer | parámetro de Venedash | Descripción |
 | --- | --- | --- |
 | &clickid= | `{#ydrid#}` | ID de solicitud de cada sesión de usuario |
 | &af\_siteid= | `{#ydr_pid#}` | ID del afiliado que promociona la oferta |

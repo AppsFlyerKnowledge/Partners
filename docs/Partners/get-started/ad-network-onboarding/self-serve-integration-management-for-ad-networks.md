@@ -14,7 +14,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2021-03-15T10:03:41Z'
-  edited_at: '2026-12-04T01:46:29Z'
+  edited_at: '2026-12-10T14:31:01Z'
   id: 360018512658
   locale: es
   section: Ad network onboarding
@@ -27,7 +27,7 @@ x-zendesk:
 
 <div id="prerequisites" />
 
-## **Pré-requisitos:**
+## **Requisitos previos:**
 
 * Debes disponer de credenciales de inicio de sesión (nombre de usuario y contraseña) para AppsFlyer antes de poder administrar enlaces de atribución y postbacks. Para <Anchor target="_blank" href="/partners/es/docs/getting-started-onboarding-guide-for-ad-networks">crear una cuenta de partner</Anchor>, pídele a un cliente de AppsFlyer (anunciante) que <Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#invita-a-nuevos-partners-a-appsflyer">te invite</Anchor>.
 * La gestión de enlaces de atribución y postbacks predeterminadas está disponible solo para los partners que se unieron después del 1 de febrero de 2022.
@@ -49,12 +49,12 @@ x-zendesk:
 
 ## Detalles del socio
 
-Utiliza la pestaña **Detalles del partner** para gestionar el perfil de empresa que ven los anunciantes en <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#descubrir-partners">Partner Marketplace</Anchor>. Los anunciantes utilizan el marketplace para descubrir y evaluar partners. Un perfil completo resulta más atractivo para los anunciantes que lo consultan.
+Usa la pestaña **Detalles del partner** para gestionar el perfil de empresa que ven los anunciantes en <Anchor target="_blank" href="/marketers/es/docs/partner-integrations#descubrir-partners">Partner Marketplace</Anchor>. Los anunciantes usan el marketplace para descubrir y evaluar partners. Un perfil completo resulta más atractivo para los anunciantes que lo consultan.
 
 **Para configurar los detalles del partner:**
 
 1. En la sección **Información del partner**, completa estos campos:
-   * **Nombre del partner** (obligatorio): Introduce el nombre de tu empresa o del partner. Introduce hasta 100 caracteres.
+   * **Nombre del partner** (obligatorio): Introduce el nombre de tu empresa o de tu partner. Introduce hasta 100 caracteres.
    * **Sube el logotipo de tu empresa** como imagen PNG o JPEG de hasta 2 MB y 2.048 × 2.048 px.
    * **Descripción breve**: Resume a qué se dedica tu empresa en un máximo de 140 caracteres. Un contador muestra cuántos caracteres has utilizado.
    * **Descripción de la empresa**: Describe tu empresa en un máximo de 1.000 caracteres. Un contador muestra cuántos caracteres has utilizado.
@@ -62,19 +62,19 @@ Utiliza la pestaña **Detalles del partner** para gestionar el perfil de empresa
    * **Sitio web de la empresa**
    * **URL de Linkedin**
    * **Enlace de video**
-3. En la sección **Normas de cumplimiento**, selecciona **CCPA**, **GDPR** o ambas.
-4. En la sección **Contactos**, activa el interruptor. Después, selecciona un método para que los especialistas en marketing puedan contactar contigo desde Partner Marketplace:
+3. En la sección **Normas de cumplimiento**, selecciona **CCPA**, **GDPR** o ambas opciones.
+4. En la sección **Contactos**, activa el interruptor. A continuación, selecciona un método que los marketers puedan usar para contactar contigo desde Partner Marketplace:
 
-   * **Contacto de ventas**: Introduce tu dirección de correo electrónico (obligatorio). Cuando un anunciante hace clic en **Preséntame** en tu ficha, AppsFlyer envía un correo electrónico de presentación en tu nombre.
+   * **Contacto de ventas**: Introduce tu dirección de correo electrónico (obligatorio). Cuando un anunciante hace clic en **Preséntame** en tu perfil, AppsFlyer envía un correo electrónico de presentación en tu nombre.
    * **Enlace a tu página de destino**: Introduce la URL de tu página de destino (obligatorio). Los anunciantes ven el botón **Contactar con el partner** en lugar de **Preséntame**.
 
    > 📘 **Note**
    >
-   > Cuando se utiliza una página de aterrizaje, AppsFlyer no envía correos electrónicos de presentación, aunque se haya indicado un contacto de ventas.
+   > Si utilizas una página de destino, AppsFlyer no enviará correos electrónicos de presentación, aunque hayas indicado un contacto de ventas.
 
 5. Haz clic en **Guardar**. Para deshacer los cambios que no hayas guardado, haz clic en **Descartar cambios**.
 
-Para consultar la referencia completa de los campos, consulta <Anchor target="_blank" href="/partners/es/docs/appsflyer-partner-marketplace-profile-setup">configuración del perfil de AppsFlyer Partner Marketplace</Anchor>.
+Para consultar la descripción completa de los campos, consulta <Anchor target="_blank" href="/partners/es/docs/appsflyer-partner-marketplace-profile-setup">Configuración del perfil de AppsFlyer Partner Marketplace</Anchor>.
 
 <div id="attribution-link" />
 
@@ -82,7 +82,7 @@ Para consultar la referencia completa de los campos, consulta <Anchor target="_b
 
 El enlace de atribución es la parte más importante de tu integración. Los enlaces de atribución se utilizan para notificar a AppsFlyer sobre el engagement del usuario con un anuncio. Los enlaces de atribución se colocan detrás de los anuncios, de modo que cuando un usuario hace clic en un anuncio, hace clic en un enlace de atribución.
 
-Es obligatorio completar las pestañas **Datos del partner** y **Enlace de atribución**.
+Es obligatorio completar las pestañas **Detalles del partner** y **Enlace de atribución**.
 
 **Para configurar el enlace de atribución:**
 
@@ -94,7 +94,7 @@ Es obligatorio completar las pestañas **Datos del partner** y **Enlace de atrib
 
    <div id="important" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Importante:**
    >
    > * Agrega parámetros relacionados con la campaña y los anuncios para proporcionar datos más sólidos sobre el rendimiento de la campaña.
    > * El **ID del sitio** es un parámetro obligatorio.
@@ -130,7 +130,7 @@ Los postbacks son URL que contienen macros completadas por AppsFlyer y enviadas 
 
    <div id="important-1" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Importante:**
    >
    > * Para poder distinguir entre postbacks de eventos legítimos y postbacks rechazados, configura las <Anchor target="_blank" href="/partners/es/docs/postback-macros-for-ad-networks#macros-instalaciones-eventos-in-app-y-eventos-rechazados">macros de los postbacks rechazados</Anchor>.
    > * Para habilitar los postbacks de eventos de instalación/in-app rechazados, agrega los siguientes parámetros a tu plantilla de postback predeterminada:
@@ -176,7 +176,7 @@ Los postbacks de Privacidad avanzada y SKAN se pueden configurar solo después d
 
    <div id="important-2" />
 
-   > 🚧 **¡Importante!**
+   > 🚧 **Importante:**
    >
    > * Para habilitar los postbacks de eventos de instalación/in-app rechazados, agrega los siguientes parámetros a tu plantilla de postback predeterminada:
    >   * `is-rejected`
@@ -193,4 +193,4 @@ Los postbacks de Privacidad avanzada y SKAN se pueden configurar solo después d
 
 Si tienes algún problema, contáctanos utilizando el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente de partners</Anchor>.
 
-<div data-zendesk-anchors="prerequisites=pr%C3%A9-requisitos h_01KZTVV00EB224GJD5F7VBP071=pr%C3%A9-requisitos accessing-integration-management=acceso-a-la-gesti%C3%B3n-de-integraciones h_01H9FCSTYR157CCJWTYSNE9JQ0=acceso-a-la-gesti%C3%B3n-de-integraciones partner-details=detalles-del-socio h_01M8XX31P46JMTSBHJT1XQ05R1=detalles-del-socio attribution-link=enlace-de-atribuci%C3%B3n h_01H9FCSTYR6HRSF9F8KCR4B3X7=enlace-de-atribuci%C3%B3n h_01H9FCSTYR4Q1985DTHNE1M1CC=importante default-postback=postback-predeterminado h_01H9FCSTYR2WX0M0ZW3B22EKBM=postback-predeterminado h_01H9FCSTYSEP367WAAKCFHZT58=importante-1 advanced-privacy-and-skan-postbacks=postbacks-de-privacidad-avanzada-y-skan h_01H9FCSTYSRKBMYR2BYNQJJKVM=postbacks-de-privacidad-avanzada-y-skan h_01H9FCSTYSEJD59AWCFNXDZMYW=importante-2" />
+<div data-zendesk-anchors="prerequisites=requisitos-previos h_01KZTVV00EB224GJD5F7VBP071=requisitos-previos accessing-integration-management=acceso-a-la-gesti%C3%B3n-de-integraciones h_01H9FCSTYR157CCJWTYSNE9JQ0=acceso-a-la-gesti%C3%B3n-de-integraciones partner-details=detalles-del-socio h_01M8XX31P46JMTSBHJT1XQ05R1=detalles-del-socio attribution-link=enlace-de-atribuci%C3%B3n h_01H9FCSTYR6HRSF9F8KCR4B3X7=enlace-de-atribuci%C3%B3n h_01H9FCSTYR4Q1985DTHNE1M1CC=importante default-postback=postback-predeterminado h_01H9FCSTYR2WX0M0ZW3B22EKBM=postback-predeterminado h_01H9FCSTYSEP367WAAKCFHZT58=importante-1 advanced-privacy-and-skan-postbacks=postbacks-de-privacidad-avanzada-y-skan h_01H9FCSTYSRKBMYR2BYNQJJKVM=postbacks-de-privacidad-avanzada-y-skan h_01H9FCSTYSEJD59AWCFNXDZMYW=importante-2" />

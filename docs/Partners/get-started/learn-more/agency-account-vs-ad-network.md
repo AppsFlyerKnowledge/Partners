@@ -19,7 +19,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2013-12-30T09:46:12Z'
-  edited_at: '2026-08-12T12:29:49Z'
+  edited_at: '2026-12-10T14:31:25Z'
   id: 207034116
   locale: es
   section: Learn more
@@ -50,7 +50,7 @@ Como partner integrado de AppsFlyer, tu nombre y logotipo se presentan en el sit
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Nota:**
 >
 > Como red publicitaria integrada, no tienes acceso a ninguna información de eventos in-app a menos que el anunciante la apruebe (se requiere una integración secundaria). Sin embargo, puedes exportar los datos relacionados con eventos in-app desde el <Anchor target="_blank" href="/partners/es/docs/test-marketer-campaign-integration-with-the-ad-network#verificar-datos-de-postback">reporte de postback de eventos in-app</Anchor>.
 

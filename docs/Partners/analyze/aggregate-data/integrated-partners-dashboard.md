@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2016-08-08T08:11:38Z'
-  edited_at: '2026-08-12T12:27:13Z'
+  edited_at: '2026-12-10T14:28:54Z'
   id: 212955423
   locale: es
   section: Aggregate data
@@ -37,7 +37,7 @@ x-zendesk:
 
 <div id="overview-dashboard" />
 
-## Panel de vista general
+## Dashboard general
 
 Las métricas y los gráficos de rendimiento de la campaña están disponibles en el Panel de control general. Este panel de control contiene diferentes tipos de vistas para las campañas UA y de retargeting.
 
@@ -54,7 +54,7 @@ Para ver los datos del reporte:
 
 <div id="note" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Los datos que se muestran en los reportes de raw data se limitan a los raw data en los postbacks atribuidos solo al partner.
 > * Para los suscriptores de Protect360, cuando el anunciante concede el permiso de **<Anchor target="_blank" href="/marketers/es/docs/set-up-an-integrated-partner#access-protect360-dashboard-raw-data">dashboard & raw data de Protect360</Anchor>**, los partners también tienen acceso a los reportes de raw data de Protect360.
@@ -118,11 +118,11 @@ Si quieres que un miembro de tu equipo también vea el dashboard de la app, tu c
 Tu cliente puede conceder permisos adicionales para que la ad network y los miembros de su equipo vean lo siguiente:
 
 * Configuración de parámetros de integración
-* Configuración de eventos in-app
-* Informe de retención
+* Configuración de postbacks de eventos in-app
+* Reporte de retención
 * Usuarios leales
-* Eventos dentro de la aplicación
-* Ingresos totales
+* Eventos in-app
+* Ingresos
 * Protect360 dashboard - available only to Protect360 customers
 
 To allow this, contact your client to select you from the Integrated Partners list and grant you access to the relevant section within the Permissions tab.
@@ -131,7 +131,7 @@ Cuando el anunciante concede permiso a la ad network para configurar su enlace d
 
 <div id="note-1" />
 
-> 📘 **Nota**
+> 📘 **Advertencia**
 >
 > * Any changes made to the configuration overwrites the current configuration irrespective of whether it is set by the advertiser or the ad network.
 > * Las agencias pueden añadir miembros del equipo de la ad network a la configuración, pero solo los propietarios de la aplicación pueden conceder permisos a las ad networks.
@@ -140,4 +140,4 @@ Once your client has granted you permission to the integration parameter configu
 
 Si tu cliente te ha concedido permiso para los reportes de retención, puedes acceder a ellos desde el lado izquierdo del dashboard principal y seleccionar **Retention.**
 
-<div data-zendesk-anchors="using-the-appsflyer-dashboard=uso-del-panel-de-control-de-appsflyer h_01HCF5VPHN5RRQFXVJJFPFQBSW=uso-del-panel-de-control-de-appsflyer overview-dashboard=panel-de-vista-general h_01HCF5VPHNXBQZNF9MNEVCQ243=panel-de-vista-general report-access=acceso-a-reportes h_01HCF5VPHN08CV555KDHB7QP1Z=acceso-a-reportes h_01HCF5VPHN3REJ2FPD8386Z92S=nota using-postback-reports=uso-de-reportes-de-postback h_01HCF5VPHN8RV3GBX1NNFX10P0=uso-de-reportes-de-postback viewing-configuration-settings-and-data=ver-la-configuraci%C3%B3n-y-los-datos h_01HCF5VPHNSW9X7SNQPC17Q45A=ver-la-configuraci%C3%B3n-y-los-datos permissions=permisos h_01HCF5VPHN6AJ7SE6MGW57BPW8=permisos enabling-permissions=habilitar-permisos h_01HCF5VPHNRCQ5P3MZF9S5RWZW=habilitar-permisos granting-permissions-to-ad-network-team-members=concesi%C3%B3n-de-permisos-a-miembros-del-equipo-de-la-ad-network h_01HCF5VPHP2EXY705GW2VM5YMA=concesi%C3%B3n-de-permisos-a-miembros-del-equipo-de-la-ad-network granting-additional-permissions=conceder-permisos-adicionales h_01HCF5VPHPHS8QQBMVTGV7B4VJ=conceder-permisos-adicionales h_01HCF5VPHPCD52R9222AFQH176=nota-1" />
+<div data-zendesk-anchors="using-the-appsflyer-dashboard=uso-del-panel-de-control-de-appsflyer h_01HCF5VPHN5RRQFXVJJFPFQBSW=uso-del-panel-de-control-de-appsflyer overview-dashboard=dashboard-general h_01HCF5VPHNXBQZNF9MNEVCQ243=dashboard-general report-access=acceso-a-reportes h_01HCF5VPHN08CV555KDHB7QP1Z=acceso-a-reportes h_01HCF5VPHN3REJ2FPD8386Z92S=advertencia using-postback-reports=uso-de-reportes-de-postback h_01HCF5VPHN8RV3GBX1NNFX10P0=uso-de-reportes-de-postback viewing-configuration-settings-and-data=ver-la-configuraci%C3%B3n-y-los-datos h_01HCF5VPHNSW9X7SNQPC17Q45A=ver-la-configuraci%C3%B3n-y-los-datos permissions=permisos h_01HCF5VPHN6AJ7SE6MGW57BPW8=permisos enabling-permissions=habilitar-permisos h_01HCF5VPHNRCQ5P3MZF9S5RWZW=habilitar-permisos granting-permissions-to-ad-network-team-members=concesi%C3%B3n-de-permisos-a-miembros-del-equipo-de-la-ad-network h_01HCF5VPHP2EXY705GW2VM5YMA=concesi%C3%B3n-de-permisos-a-miembros-del-equipo-de-la-ad-network granting-additional-permissions=conceder-permisos-adicionales h_01HCF5VPHPHS8QQBMVTGV7B4VJ=conceder-permisos-adicionales h_01HCF5VPHPCD52R9222AFQH176=advertencia-1" />

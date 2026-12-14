@@ -15,7 +15,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2022-07-07T15:16:00Z'
-  edited_at: '2026-08-12T12:28:37Z'
+  edited_at: '2026-12-10T14:30:16Z'
   id: 7466104144145
   locale: es
   section: Receive data
@@ -33,9 +33,9 @@ x-zendesk:
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/marketers/es/docs/postback-troubleshooting-for-advertisers">Resolución de problemas de postbacks para anunciantes</Anchor>
 > * <Anchor target="_blank" href="/marketers/es/docs/in-app-event-postback-configuration">Configuración de postbacks de eventos in-app</Anchor>
 
-<div data-zendesk-anchors="h_01HDP4JFM42RZNBGM9TTD5SRP0=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="h_01HDP4JFM42RZNBGM9TTD5SRP0=ver-tambi%C3%A9n" />

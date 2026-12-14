@@ -18,7 +18,7 @@ x-zendesk:
     - Ad Networks
     - Data Management
   created_at: '2021-02-22T09:33:52Z'
-  edited_at: '2026-08-12T12:28:21Z'
+  edited_at: '2026-12-10T14:30:00Z'
   id: 360017831497
   locale: es
   section: Provide data
@@ -39,8 +39,8 @@ La firma de clics también evita que el tráfico de la red de publicidad se bloq
 
 Las firmas permiten que AppsFlyer valide los clics y asegurarse de que la información de clics no haya sido manipulada por estafadores.
 
-* Los clics validados se registran y se atribuyen a la red de publicidad
-* Los clics invalidados se rechazan y:
+* Los clics validados se registran y se atribuyen a la red publicitaria.
+* Los clics inválidos se rechazan y:
   * Están disponibles en los reportes de Protect360 para las redes de publicidad (no para los anunciantes). <Anchor target="_blank" href="/partners/es/docs/protect360-reports-for-ad-networks#failed-click-signatures">Saber más</Anchor>
   * No afectan la tasa de conversión ni el umbral de bloqueo de clics de la red de publicidad
 
@@ -64,8 +64,7 @@ curl --location --request GET 'https://hq1.appsflyer.com/api/p360-click-signing/
 
 **Para firmar tus clics**:
 
-1. Genera una clave secreta con la API Generar clave secreta.  
-   ¡Práctica recomendada!/span> Genera y utiliza una nueva clave secreta cada 24 horas, con una caducidad de 36 horas.
+1. Genera una clave secreta con la API Generar clave secreta.¡Práctica recomendada!/span> Genera y utiliza una nueva clave secreta cada 24 horas, con una caducidad de 36 horas.
 2. Desarrolla el código en tus servidores que llame a la API Generar clave secreta, tome la clave secreta y genere una firma HMAC-SHA256. Ver ejemplo de código.  
     Ver ejemplo de código.  
    Puedes usar las otras API como se describe en la siguiente tabla.
@@ -598,7 +597,7 @@ POST https://hq1.appsflyer.com/api/p360-click-signing/test
 | **Clave** | **Descripción** |
 | --- | --- |
 | test-status | Aprobado o fallido |
-| mensaje | Motivo del fallo de la prueba. Por ejemplo,<ul><li>Ausencia de firma</li><li>Firma inválida</li><li>Caducado</li></ul> |
+| mensaje | Motivo del fallo de la prueba. Por ejemplo:<ul><li>Ausencia de firma</li><li>Firma inválida</li><li>Caducado</li></ul> |
 
 </Accordion>
 
@@ -906,7 +905,7 @@ GET https://hq1.appsflyer.com/api/p360-click-signing/report
 **Solicitud de curl**
 
 ```json
-Asegúrate de que tienes una clave secreta válida comprobando la configuración de firma de clics mediante el método obtener configuración.
+Asegúrate de que tienes una clave secreta válida comprobando la configuración de firma de clics mediante el método obtener configuración. \
 ```
 
 **Respuesta CSV**
@@ -1113,7 +1112,7 @@ AppsFlyer detiene la validación de firmas de clics y vuelve al modo de sólo re
 
 Esto sirve para proteger a tu empresa de un posible problema técnico y te permite encontrar la causa de la anomalía:
 
-* Las redes de publicidad pueden tener un máximo de dos claves secretas activas simultáneamente.
+* Las redes de publicidad pueden tener un máximo de dos claves secretas activas simultáneamente..
 * Si observas que los clics se bloquean incorrectamente:
   1. Si compruebas que la firma funciona como se espera y los clics se bloquean correctamente, desactiva el [disyuntor mediante el método de configuración del disyuntor.](/docs/click-signing-for-ad-networks#configurar-el-método-del-disyuntor)
   2. Utiliza el [reporte de firma de clics](/docs/click-signing-for-ad-networks#método-de-reporte) para obtener más información sobre los clics bloqueados e investigar las fuentes (agencia/app-iDs) y los motivos de los clics no válidos.

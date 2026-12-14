@@ -17,7 +17,7 @@ x-zendesk:
     - Marketing Analytics
     - Ad Networks
   created_at: '2020-02-17T10:50:10Z'
-  edited_at: '2026-08-22T00:35:57Z'
+  edited_at: '2026-12-10T14:28:49Z'
   id: 360005854857
   locale: es
   section: Aggregate data
@@ -37,12 +37,12 @@ Los anunciantes pueden conceder los siguientes permisos a nivel de App:
 | Tipo de permiso | Herramienta de reportes | Limitaciones |
 | --- | --- | --- |
 | Reportes analíticos agregados | <Anchor target="_blank" href="/marketers/es/docs/cohort-analytics-via-data-locker">Datos de análisis de cohortes a través de DataLocker</Anchor> | Los datos de campañas de X Ads no están disponibles para los partners de API debido a sus restricciones. |
-| Reportes de SKAN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/skan-aggregated-performance-report-api">Reporte de rendimiento de SKAN</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/skan-aggregated-postback-arrival-date-api">Reporte agregado de postbacks de SKAN</Anchor></li></ul> | -- |
+| Reportes SKAN | <ul><li><Anchor target="_blank" href="/marketers/es/docs/skan-aggregated-performance-report-api">Reporte de rendimiento de SKAN</Anchor></li><li><Anchor target="_blank" href="/marketers/es/docs/skan-aggregated-postback-arrival-date-api">Reporte agregado de postbacks de SKAN</Anchor></li></ul> | -- |
 
 
 <div id="considerations" />
 
-### Consideraciones
+### consideraciones
 
 * **Perspectiva del anunciante**
   * Los anunciantes pueden conceder al partner de API los permisos indicados en la tabla anterior.
@@ -62,13 +62,13 @@ Los anunciantes pueden conceder los siguientes permisos a nivel de App:
 
 **Para conceder acceso a la API al partner:**
 
-1. En AppsFlyer, en el menú lateral, selecciona **Collaborate** > **Integrated partners**.
+1. En AppsFlyer, en el menú lateral, selecciona **Collaborate** > **Integrated partners**.Sin embargo, asegúrate de crear plantillas separadas con el subdominio; no agregues manualmente el subdominio al ID de plantilla.
 2. Busque al socio y selecciónelo.
-3. Haz clic en **Set up integration**. Se te dirigirá a la página de configuración de la integración.
+3. Haz clic en **Configurar integración**. Se te dirigirá a la página de configuración de la integración.
 4. En la pestaña **Acceso a la API**, activa uno o varios permisos. Selecciona una opción de:
    * **Reportes analíticos agregados**
    * **Reportes de SKAdNetwork** (para aplicaciones iOS, no relevante para Data Locker)
-5. Haz clic en **Guardar acceso a la API**.
+5. Haz clic en **Save API access**.
 6. Notifica al partner que has habilitado el acceso a la API necesario.
 
 </Accordion>

@@ -13,7 +13,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2020-12-16T11:39:36Z'
-  edited_at: '2026-08-12T12:28:57Z'
+  edited_at: '2026-12-10T14:30:35Z'
   id: 360016588278
   locale: es
   section: Ad network integration testing
@@ -26,14 +26,14 @@ x-zendesk:
 
 Las pruebas constan de los siguientes elementos:
 
-* Usa la versión para iOS de la aplicación AppsFlyer Partner Integrations para generar eventos in-app de instalación y compra de prueba. Estas pruebas, a su vez, activan postbacks que se envían a tus endpoints. También tienes la opción de probar eventos in-app de login y registro.
-* Cuando recibas los postbacks, verifica que puedas ingerirlos.
+* Usa la versión para iOS de la aplicación AppsFlyer Partner Integrations para generar eventos in-app de instalación y compra de prueba. Estas pruebas, a su vez, activan postbacks enviados a tus endpoints. También tienes la opción de probar eventos in-app de login y registro.
+* Al recibir los postbacks, verifica que puedas ingerirlos.
 
 <div id="testing-scope" />
 
 ### Alcance de las pruebas
 
-Los anunciantes controlan los datos que se comparten con ad network mediante la configuración de Advanced Privacy. Esta configuración, junto con la configuración de <Anchor target="_blank" href="/marketers/es/docs/att-implications-ios-14-and-deprecation-of-lat">ATT</Anchor> del usuario de la aplicación, afecta al tipo de postback y a los datos compartidos con ad network, tal como se describe en la <Anchor target="_blank" href="/partners/es/docs/advanced-privacy-guide-postback-macros-for-ad-networks">guía de postback de Advanced Privacy</Anchor>. La siguiente tabla enumera los escenarios de prueba según las combinaciones de configuración disponibles.
+Los anunciantes controlan los datos que se comparten con ad network mediante la configuración de Advanced Privacy. Esta configuración, junto con la configuración de <Anchor target="_blank" href="/marketers/es/docs/att-implications-ios-14-and-deprecation-of-lat">ATT</Anchor> del usuario de la aplicación, afecta al tipo de postback y a los datos compartidos con ad network, tal como se describe en la <Anchor target="_blank" href="/partners/es/docs/advanced-privacy-guide-postback-macros-for-ad-networks">guía de postback de Advanced Privacy</Anchor>. La siguiente tabla enumera escenarios de prueba según las combinaciones de ajustes disponibles.
 
 Para cada escenario, puedes probar instalaciones y eventos in-app. En cuanto a los eventos in-app, puedes usar el <Anchor target="_blank" href="/partners/es/docs/test-marketer-campaign-integration-with-the-ad-network#mapping-events">mapeo de eventos in-app</Anchor> para asignar los eventos del anunciante a tus eventos.
 
@@ -41,30 +41,30 @@ Para cada escenario, puedes probar instalaciones y eventos in-app. En cuanto a l
 
 #### Combinaciones de escenarios de prueba
 
-| Situación | Configuración de privacidad avanzada | Configuración de ATT en la aplicación | Tipo de postback enviado |
+| Escenario | Configuración de privacidad avanzada | Configuración de ATT en la aplicación | Tipo de postback enviado |
 | --- | --- | --- | --- |
 | A | Desactivado | Permitir | Regular |
-| B | en | Pedir a la aplicación que no rastree | Privacidad Avanzada |
+| B | en | Pedir a la aplicación que no rastree | Privacidad avanzada |
 
 <div id="testing" />
 
 ## Pruebas
 
-Completa los requisitos previos y luego realiza los procedimientos de prueba de las secciones siguientes. Cada una de las secciones de prueba contiene una tabla que puedes usar para registrar los resultados de las pruebas.
+Completa los requisitos previos y, a continuación, realiza los procedimientos de prueba de las secciones siguientes. Cada sección de prueba contiene una tabla que puedes usar para registrar los resultados de tus pruebas.
 
 <div id="prerequisites" />
 
-<Accordion title="Prerrequisitos">
+<Accordion title="Requisitos previos">
 
 Completa los requisitos previos antes de empezar a ejecutar el procedimiento de prueba.
 
-| Prerrequisitos |
+| Requisitos previos |
 | --- |
 | <Anchor target="_blank" href="/partners/es/docs/getting-started-onboarding-guide-for-ad-networks#parte-1-integración-y-pruebas">Completa la integración estándar con AppsFlyer.</Anchor> Si es necesario, ponte en contacto con AppsFlyer mediante el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente de partners</Anchor>. |
-| <Anchor target="_blank" href="/partners/es/docs/self-serve-integration-management-for-ad-networks#postbacks-de-privacidad-avanzada-y-skan">Completa la integración de privacidad avanzada con AppsFlyer.</Anchor> Si es necesario, ponte en contacto con AppsFlyer mediante el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente de Partners</Anchor>. |
+| <Anchor target="_blank" href="/partners/es/docs/self-serve-integration-management-for-ad-networks#postbacks-de-privacidad-avanzada-y-skan">Completa la integración de privacidad avanzada con AppsFlyer.</Anchor> Si es necesario, ponte en contacto con AppsFlyer mediante el <Anchor target="_blank" href="https://af-static-content.s3.eu-west-1.amazonaws.com/marketplace/static/logo/Help_GIF_Final-min.gif">widget del asistente de partners</Anchor>. |
 | <Anchor target="_blank" href="/partners/es/docs/turn-on-test-app-integration-for-ad-networks">Integra la aplicación de prueba de iOS en tu cuenta.</Anchor> |
 | [Verifica que la aplicación de prueba esté integrada en tu cuenta](/docs/ios-integration-testing-for-ad-networks#test-app-integrated-in-your-account) |
-| <Anchor target="_blank" href="/partners/es/docs/test-marketer-campaign-integration-with-the-ad-network#mapping-events">Asigna los eventos in-app a tus nombres de evento</Anchor>. Nombres de eventos que se deben asignar: `purchase`, `login`, `registration` |
+| <Anchor target="_blank" href="/partners/es/docs/test-marketer-campaign-integration-with-the-ad-network#mapping-events">Asigna los eventos in-app a los nombres de tus eventos</Anchor>. Nombres de eventos que se deben asignar: `purchase`, `login`, `registration` |
 | [Prepara el enlace de atribución](/docs/ios-integration-testing-for-ad-networks#attribution-link) |
 | Haz la prueba con un dispositivo que ejecute iOS 14.5+ |
 
@@ -74,7 +74,7 @@ Completa los requisitos previos antes de empezar a ejecutar el procedimiento de 
 
 <Accordion title="Prueba: privacidad avanzada desactivada">
 
-**Para activar los postbacks:**
+**Para activar postbacks:**
 
 1. En el Dashboard de AppsFlyer, configura [Enable Advanced Privacy](/docs/ios-integration-testing-for-ad-networks#set-advanced-privacy) en desactivado.
 2. En el dispositivo:
@@ -90,7 +90,7 @@ Completa los requisitos previos antes de empezar a ejecutar el procedimiento de 
 
    <Image align="center" alt="AppDialogue_us-en.png" src="https://files.readme.io/73eb2816ccb3b231646e1cf2d8697e1dfbd4714bf2b0b08532db78d359157da1-360015254318.png" />
 6. Toca **Permitir**.  
-   Se muestra la página **Datos de instalación**.
+   Se muestra la página **Install Data**.
 
    <Image align="center" alt="PartnerIntegrationInstallData.png" src="https://files.readme.io/50c601ba330631ce96abcc7fd5b765b16858216eb503df2b0573f1420b58641d-360015093657.png" width="246px" />
 7. Toca **ATT Status**.  
@@ -98,7 +98,7 @@ Completa los requisitos previos antes de empezar a ejecutar el procedimiento de 
 8. Valida la atribución con los siguientes parámetros. Si la validación falla, consulta [Solución de problemas](/docs/ios-integration-testing-for-ad-networks#troubleshooting).
 
    1. `install_time`: cerca de la hora actual. La hora está en UTC.
-   2. `af_status: Non-organic` Si no es así, la instalación no se atribuyó.
+   2. `af_status: Non-organic` Si no es así, la instalación no se ha atribuido.
    3. `media_source`: tu ad network
 9. Toca **In-App Event Tests.**
 
@@ -116,7 +116,7 @@ Completa los requisitos previos antes de empezar a ejecutar el procedimiento de 
 
 | Postback | Hora a la que activaste el evento | Tipo de postback esperado | Postback real recibido (aprobado/no aprobado) | Validación del postback (aprobado/no aprobado) |
 | --- | --- | --- | --- | --- |
-| Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |  | Regular |  |  |
+| Instalación |  | Regular |  |  |
 | Evento in-app: Purchase |  | Regular |  |  |
 
 </Accordion>
@@ -129,15 +129,15 @@ Completa los requisitos previos antes de empezar a ejecutar el procedimiento de 
 
 1. En el Dashboard de AppsFlyer, configura [Enable Advanced Privacy](/docs/ios-integration-testing-for-ad-networks#set-advanced-privacy) como activado.
 2. En el dispositivo:
-   1. Verifica que la app de prueba no esté instalada. Elimínala si es necesario.
-   2. En los ajustes de privacidad, verifica que **Permitir que las apps soliciten realizar un seguimiento** esté activado.
+   1. Verifica que la aplicación de prueba no esté instalada. Elimínala si es necesario.
+   2. En los ajustes de privacidad, verifica que **Allow Apps to Request to Track** esté activado.
 
       <Image align="center" alt="PartnerIntegrationAllow.png" src="https://files.readme.io/f4ee4fdebd5e5ecda3d07a0605c901a66466b85335b7ec29e53a108fd8f09302-360015109697.png" width="201px" />
 3. Envía el enlace de atribución al dispositivo de prueba.
 4. Abre el enlace de atribución en el navegador del dispositivo.  
    Se te redirige a la tienda de aplicaciones.
 5. Descarga y abre la aplicación.  
-   Aparece el cuadro de diálogo de consentimiento de ATT.
+   Se muestra el cuadro de diálogo de consentimiento de ATT.
 
    <Image align="center" alt="AppDialogue_us-en.png" src="https://files.readme.io/73eb2816ccb3b231646e1cf2d8697e1dfbd4714bf2b0b08532db78d359157da1-360015254318.png" />
 6. Toca **Pedir a la app que no haga track.**  
@@ -150,13 +150,13 @@ Completa los requisitos previos antes de empezar a ejecutar el procedimiento de 
 
    1. `install_time`: cerca de la hora actual. La hora está en UTC.
    2. `af_status: Non-organic` Si no es así, la instalación no se ha atribuido.
-   3. `media_source`: tu Ad network
-9. Toca **Pruebas de eventos in-app.**
+   3. `media_source`: tu ad network
+9. Toca **In-App Event Tests.**
 
    <Image align="center" alt="AppPurchase.png" src="https://files.readme.io/d4458cd562afa693d28827a23152a038a208142360488111bc62ca55a378bc4d-360015251478.png" />
-10. Toca **Evento de compra.**
+10. Toca **Purchase Event.**
 11. Verifica que:
-    1. Has recibido postbacks de instalación y compra.
+    1. Has recibido los postbacks de instalación y compra.
     2. El nombre del evento está asignado correctamente (si has asignado eventos in-app).
     3. Puedes procesar el postback.
 
@@ -164,10 +164,10 @@ Completa los requisitos previos antes de empezar a ejecutar el procedimiento de 
 
 #### Privacidad Avanzada activada: resultados de la prueba
 
-| Postback | Hora a la que activaste el evento | Tipo de postback esperado | Postback real recibido (correcto/incorrecto) | Validación del postback (correcto/incorrecto) |
+| Postback | Hora a la que activaste el evento | Tipo de postback esperado | Postback real recibido (aprobado/no aprobado) | Validación del postback (aprobado/no aprobado) |
 | --- | --- | --- | --- | --- |
-| Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |  | Privacidad Avanzada |  |  |
-| Evento in-app: compra |  | Privacidad Avanzada |  |  |
+| Instalación |  | Privacidad avanzada |  |  |
+| Evento in-app: Purchase |  | Privacidad avanzada |  |  |
 
 </Accordion>
 
@@ -177,9 +177,9 @@ Completa los requisitos previos antes de empezar a ejecutar el procedimiento de 
 
 <div id="about-the-partner-integrations-test-app" />
 
-<Accordion title="Acerca de la aplicación de prueba Partner Integrations">
+<Accordion title="Acerca de la app Partner Integrations de prueba">
 
-La aplicación Partner Integrations está disponible en la tienda de aplicaciones. La aplicación envía instalaciones y eventos in-app a la plataforma AppsFlyer.
+La aplicación Partner Integrations está disponible en la tienda de aplicaciones. La app envía eventos de instalación y eventos in-app a la plataforma AppsFlyer.
 
 Cuando se abre la aplicación por primera vez, se muestra el cuadro de diálogo de iOS **request to track** y, a continuación, aparece la página **Install Data**, que muestra los datos de conversión registrados en la plataforma AppsFlyer. Los eventos in-app de prueba se activan en la interfaz de usuario.
 
@@ -187,8 +187,8 @@ Cuando se abre la aplicación por primera vez, se muestra el cuadro de diálogo 
 
 Las siguientes funciones están disponibles:
 
-* **Pruebas de eventos in-app**  
-  Envía `purchase`, `login` y `registration`, además de eventos in-app. Al asignar los nombres de los eventos in-app de la aplicación a tus nombres de evento, los postbacks se completan con tus nombres de evento.
+* **In-App Event Tests**  
+  Envía `purchase`, `login` y `registration`, y eventos in-app. Al asignar los nombres de los eventos in-app de la app a tus nombres de evento, los postbacks se completan con tus nombres de evento.
 * **Estado de ATT**  
   Devuelve el estado actual de ATT que iOS reporta como **Authorized** o **Denied**. El estado de ATT depende del consentimiento del usuario para el track en el cuadro de diálogo de consentimiento de ATT y del ajuste del dispositivo **Allow Apps to Request to Track**.
 
@@ -198,21 +198,21 @@ Las siguientes funciones están disponibles:
 
 <Accordion title="Enlace de atribución">
 
-Prepara un enlace de atribución en el Dashboard de AppsFlyer mediante uno de los siguientes métodos:
+Prepara un enlace de atribución en el Dashboard de AppsFlyer con uno de los siguientes métodos:
 
-* Genera el enlace en el Dashboard de AppsFlyer.
+* Genera el enlace en el panel de control de AppsFlyer.
 * Edita el enlace de ejemplo que aparece a continuación.
 
-**Para generar un enlace en el Dashboard:**
+**Para generar un enlace en el panel de control:**
 
 1. En AppsFlyer, ve a **My Apps**.
 2. Selecciona **id1543229303**.
 3. En el menú lateral, selecciona **Collaborate** > **Active Integrations** > selecciona tu ad network > pestaña **Attribution link**.
-4. En la pestaña Attribution link, configura los parámetros indicados. Puedes añadir parámetros adicionales si es necesario. 
+4. En la pestaña Enlace de atribución, configura los parámetros que se indican. Puedes añadir parámetros adicionales si es necesario. 
 
-| Parámetro | Valor de ejemplo | Nota |
+| Parámetro | Valor de ejemplo | Observación |
 | --- | --- | --- |
-| Apps asociadas que pertenecen a una plantilla OneLink relacionada para atribución multiplataforma | c-test-2020-12-20 | Establece un valor que puedas identificar en tus postbacks |
+| Campaña | c-test-2020-12-20 | Establece un valor que puedas identificar en tus postbacks |
 
 5. Copia el enlace resultante para usarlo más adelante.
 
@@ -247,13 +247,13 @@ https://app.appsflyer.com/id1543229303?pid=pitestap_int&c=c-test-2020-12-20
 **Para verificar que la aplicación de prueba está disponible en tu cuenta:**
 
 1. En AppsFlyer, ve a **My Apps**.
-2. Verifica que la aplicación **Partner Integrations id1543229303** aparezca en Available Apps. Si no es el caso, ponte en contacto con tu Partner Development Manager.
+2. Verifica que la aplicación **Partner Integrations id1543229303** aparezca en Available Apps. Si no es así, ponte en contacto con tu Partners Development Manager.
 
 </Accordion>
 
 <div id="troubleshooting" />
 
-<Accordion title="Solución de problemas">
+<Accordion title="Resolución de problemas">
 
 | Síntoma | Causa/acción correctiva |
 | --- | --- |

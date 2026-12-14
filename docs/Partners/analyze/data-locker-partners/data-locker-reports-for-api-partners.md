@@ -15,7 +15,7 @@ x-zendesk:
     - Marketers
     - Data Locker
   created_at: '2023-01-08T11:32:00Z'
-  edited_at: '2026-08-12T12:27:27Z'
+  edited_at: '2026-12-10T14:29:08Z'
   id: 12000718524561
   locale: es
   section: Data Locker
@@ -44,17 +44,17 @@ los reportes se transmiten a la carpeta h=23.
 
 <div id="specifications-and-limitations" />
 
-<Accordion title="Especificaciones y limitaciones">
+<Accordion title="Rasgos y limitaciones">
 
-| Espec | Observaciones |
+| Especificaciones | Observaciones |
 | --- | --- |
-| Transparencia de Agencias | No se admite |
+| Transparencia de agencia | No es compatible |
 | Zona horaria específica de la aplicación | Disponible en reportes avanzados agregados (versionados) |
 | Moneda específica de la aplicación | Sí |
-| datos orgánicos | Disponible |
+| Datos orgánicos | Disponible |
 | Datos no orgánicos | Disponible |
 | Datos de costos | No disponible |
-| Actualización de los datos | <ul><li>Para los reportes diarios de cohortes:<ul><li>Estos reportes suelen estar disponibles a las 10:00 UTC en la carpeta h=23 del día anterior. Por ejemplo, el reporte de los datos generados durante el lunes se encuentra en la carpeta h=23 del lunes.</li><li>Excepción: Los eventos de ingresos por publicidad tienen una actualización de datos del Día 0+3. Es decir, los eventos de ingresos por publicidad en el reporte del lunes ocurrieron el sábado.</li></ul></li><li>[Beta] Los reportes versionados suelen estar disponibles antes de las 06:00 UTC.</li></ul> |
+| Actualización de los datos | <ul><li>Para los reportes diarios de cohortes:<ul><li>Estos reportes suelen estar disponibles a las 10:00 UTC en la carpeta h=23 del día anterior. Por ejemplo, el reporte de los datos generados el lunes se encuentra en la carpeta h=23 del lunes.</li><li>Excepción: Los eventos de ingresos por publicidad tienen una actualización de datos del Día 0+3. Es decir, los eventos de ingresos por publicidad en el reporte del lunes ocurrieron el sábado.</li></ul></li><li>[Beta] Los reportes versionados suelen estar disponibles antes de las 06:00 UTC.</li></ul> |
 
 Caducado
 
@@ -62,8 +62,8 @@ Caducado
 
 <div id="see-also" />
 
-> 📄 **Consulta también**
+> 📄 **Ver también**
 >
 > * <Anchor target="_blank" href="/partners/es/docs/access-to-aggregated-analytics-tools-for-api-partners">Herramientas de analíticas agregadas para partners de marketing</Anchor>
 
-<div data-zendesk-anchors="data-locker-reports-for-marketing-partners=reportes-de-data-locker-para-partners-de-marketing h_01HBZZ5BFJC82MW9JQ9MEX991S=reportes-de-data-locker-para-partners-de-marketing h_01HBZZ5BFJYFH54X70RJ63CJCV=specifications-and-limitations h_01HE7RFGCZ65YJRX1VCND691CX=consulta-tambi%C3%A9n" />
+<div data-zendesk-anchors="data-locker-reports-for-marketing-partners=reportes-de-data-locker-para-partners-de-marketing h_01HBZZ5BFJC82MW9JQ9MEX991S=reportes-de-data-locker-para-partners-de-marketing h_01HBZZ5BFJYFH54X70RJ63CJCV=specifications-and-limitations h_01HE7RFGCZ65YJRX1VCND691CX=ver-tambi%C3%A9n" />

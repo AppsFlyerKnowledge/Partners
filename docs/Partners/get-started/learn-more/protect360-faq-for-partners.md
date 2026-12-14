@@ -15,7 +15,7 @@ x-zendesk:
     - Agencies
     - Ad Networks
   created_at: '2023-06-12T12:43:34Z'
-  edited_at: '2026-08-12T12:29:59Z'
+  edited_at: '2026-12-10T14:31:36Z'
   id: 16091549732497
   locale: es
   section: Learn more
@@ -32,9 +32,9 @@ x-zendesk:
 
 <Accordion title="¿Por qué se están limitando las impresiones?">
 
-El sistema Protect360 de AppsFlyer tiene en cuenta varios parámetros a la hora de tomar decisiones sobre la limitación de los engagements en anuncios, incluidos, entre otros, el volumen de impresiones/clics, el CVR, la tasa de anomalías detectadas, las fluctuaciones normales de la actividad, así como los puntos de referencia geográficos y de la industria. El algoritmo es dinámico y se actualiza cada hora, para tener en cuenta las tendencias cambiantes.
+El sistema Protect360 de AppsFlyer tiene en cuenta varios parámetros a la hora de tomar decisiones sobre la limitación de los engagements en anuncios, incluidos, entre otros, el volumen de impresiones/clics, el CVR, la tasa de anomalías detectadas, las fluctuaciones normales de la actividad, así como los puntos de referencia geográficos y de la industria. El algoritmo es dinámico y se actualiza cada hora para considerar las tendencias cambiantes.
 
-Una vez que se activa el mecanismo de limitación, Protect360 bloquea las impresiones o los clics de la red de publicidad para la aplicación relacionada dentro del ciclo actual de 24 horas. Esto significa que AppsFlyer no registra las impresiones/clics que ocurran después del umbral, ni son elegibles para la atribución.
+Una vez que se activa el mecanismo de limitación, Protect360 bloquea las impresiones o los clics de la red de publicidad para la aplicación relacionada dentro del ciclo actual de 24 horas. Esto significa que cualquier impresión o clic que ocurra después de alcanzar el umbral no se registra en AppsFlyer ni es elegible para atribución.
 
 Una red puede evitar superar el umbral deteniendo las campañas y los publishers con volúmenes inusualmente altos de engagements de anuncios que no muestran ningún impacto en los resultados de rendimiento.
 
@@ -62,7 +62,7 @@ Te recomendamos leer: <Anchor target="_blank" href="https://www.appsflyer.com/gl
 
 <div id="why-was-my-test-install-rejected-from-attribution" />
 
-<Accordion title="¿Por qué se rechazó mi instalación de prueba de la atribución?">
+<Accordion title="¿Por qué una instalación de prueba fue a fraude?">
 
 La detección antifraude de AppsFlyer aplica diferentes metodologías en varias capas de protección, como instalaciones individuales y clústeres de instalación. Los clústeres se revisan en varias agregaciones: por publisher, fuente de medios, aplicación, etc. La actividad fraudulenta se examina utilizando varios algoritmos estadísticos y algoritmos de aprendizaje automático que consideran cada clúster como un todo. Por lo tanto, si se determina que un clúster es fraudulento con una alta significación estadística, todas las instalaciones de ese clúster se consideran fraudulentas. Es una táctica bien conocida de los estafadores mezclar algunas instalaciones legítimas con grandes volúmenes de actividad fraudulenta con la esperanza de que el fraude se "diluya" lo suficiente como para evitar desencadenar mecanismos de bloqueo.
 

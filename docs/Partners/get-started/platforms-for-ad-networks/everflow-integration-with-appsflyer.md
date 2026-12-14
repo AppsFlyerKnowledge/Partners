@@ -14,7 +14,7 @@ x-zendesk:
     - Mobile Attribution
     - Ad Networks
   created_at: '2017-11-21T07:36:24Z'
-  edited_at: '2026-08-12T12:30:21Z'
+  edited_at: '2026-12-10T14:31:54Z'
   id: 115005709185
   locale: es
   section: Platforms for ad networks
@@ -61,11 +61,11 @@ El enlace de atribución consta del enlace de atribución base de AppsFlyer y de
 
 A continuación tienes el enlace de atribución base de AppsFlyer con una explicación detallada de cada macro:
 
-| URL base de AppsFlyer | Nota |
+| URL base de AppsFlyer | Descripción |
 | --- | --- |
 | `https://app.appsflyer.com/{app_id}?` | Punto de conexión de AppsFlyer<br /><br />app\_id= ID única de la aplicación: representa el ID de la aplicación que se está promocionando |
 | pid= | Nombre de la fuente de medios concatenado con \_int para identificar redes integradas. Ejemplo: medioName\_int |
-| c= | Solo disponible en <Anchor target="_blank" href="/marketers/es/docs/about-data-locker-advanced-reports">reportes avanzados</Anchor>. |
+| c= | Nombre de la campaña |
 
 A continuación se muestra un enlace de atribución completo una vez que hayas añadido las macros adicionales de Everflow:
 
@@ -108,7 +108,7 @@ https://[everflow_domain_placeholder]/?nid=[everflow_network_placeholder]&transa
 
 <div id="global-in-app-event-postback" />
 
-## Postback de evento in-app global
+## Postback global de evento in-app
 
 ```http
 https://[everflow_domain_placeholder]/?event_id=[everflow_eventid_placeholder]&nid=[everflow_network_placeholder]&transaction_id=$$click(clickid)
@@ -141,4 +141,4 @@ Para obtener más información sobre Dynamic Event Mapping para eventos in-app, 
 6. Pide al anunciante que asigne esos eventos en AppsFlyer. Para obtener más información sobre el mapeo dinámico de eventos para eventos in-app.
 7. Obtén el postback del evento de Everflow y envíalo a AppsFlyer; asegúrate de asignar las macros goalid correctas a los eventos correspondientes en el lado del anunciante.
 
-<div data-zendesk-anchors="initiating-the-integration-with-appsflyer=iniciar-la-integraci%C3%B3n-con-appsflyer h_01KPJWT3XQ0WZRT7PD6GVRR6SH=iniciar-la-integraci%C3%B3n-con-appsflyer attribution-url-template=plantilla-de-url-de-atribuci%C3%B3n h_01KPJWT3XQZKMBEP7S20TNT82Q=plantilla-de-url-de-atribuci%C3%B3n creating-your-attribution-link=crear-tu-enlace-de-atribuci%C3%B3n h_01KPJWT3XQ4M7Z0G1EDD2BNGXP=crear-tu-enlace-de-atribuci%C3%B3n h_01KPJWT3XQEX5TFPKBW14CZPQ3=nota integrating-your-install-and-inapp-event-postbacks=integraci%C3%B3n-de-tus-postbacks-de-instalaci%C3%B3n-y-de-eventos-in-app h_01KPJWT3XQ86V1D429YC6FSP2Z=integraci%C3%B3n-de-tus-postbacks-de-instalaci%C3%B3n-y-de-eventos-in-app h_01KPJWT3XQ8E01ZJAZPXSFH55P=nota-1 global-install-postback=postback-de-instalaci%C3%B3n-global h_01KPJWT3XQW3TKNPR7Z6K2NCQZ=postback-de-instalaci%C3%B3n-global global-inapp-event-postback=postback-de-evento-in-app-global h_01KPJWT3XQCM2BWTJVDXSVSBQP=postback-de-evento-in-app-global event-setup-in-everflow=configuraci%C3%B3n-de-eventos-en-everflow h_01KPJWT3XQ9K4WPVCSGGGC4Z6S=configuraci%C3%B3n-de-eventos-en-everflow" />
+<div data-zendesk-anchors="initiating-the-integration-with-appsflyer=iniciar-la-integraci%C3%B3n-con-appsflyer h_01KPJWT3XQ0WZRT7PD6GVRR6SH=iniciar-la-integraci%C3%B3n-con-appsflyer attribution-url-template=plantilla-de-url-de-atribuci%C3%B3n h_01KPJWT3XQZKMBEP7S20TNT82Q=plantilla-de-url-de-atribuci%C3%B3n creating-your-attribution-link=crear-tu-enlace-de-atribuci%C3%B3n h_01KPJWT3XQ4M7Z0G1EDD2BNGXP=crear-tu-enlace-de-atribuci%C3%B3n h_01KPJWT3XQEX5TFPKBW14CZPQ3=nota integrating-your-install-and-inapp-event-postbacks=integraci%C3%B3n-de-tus-postbacks-de-instalaci%C3%B3n-y-de-eventos-in-app h_01KPJWT3XQ86V1D429YC6FSP2Z=integraci%C3%B3n-de-tus-postbacks-de-instalaci%C3%B3n-y-de-eventos-in-app h_01KPJWT3XQ8E01ZJAZPXSFH55P=nota-1 global-install-postback=postback-de-instalaci%C3%B3n-global h_01KPJWT3XQW3TKNPR7Z6K2NCQZ=postback-de-instalaci%C3%B3n-global global-inapp-event-postback=postback-global-de-evento-in-app h_01KPJWT3XQCM2BWTJVDXSVSBQP=postback-global-de-evento-in-app event-setup-in-everflow=configuraci%C3%B3n-de-eventos-en-everflow h_01KPJWT3XQ9K4WPVCSGGGC4Z6S=configuraci%C3%B3n-de-eventos-en-everflow" />
