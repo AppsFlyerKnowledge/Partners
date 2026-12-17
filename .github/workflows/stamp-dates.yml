@@ -1,0 +1,72 @@
+# Save as .github/workflows/stamp-dates.yml in the docs repo.
+# Save stamp_dates.py as scripts/stamp_dates.py.
+#
+# Loop protection, in layers:
+#   1. Pushes made with the built-in GITHUB_TOKEN do not start new workflow runs.
+#   2. The job is skipped for the bot's own commits (actor and commit message).
+#   3. stamp_dates.py skips any file whose real content (ignoring the `edited_at:`
+#      line and formatting) did not change in this push, so a ReadMe echo commit
+#      cannot cause a new stamp.
+#   4. Runs are serialized, and pushes touching more than MAX_FILES files are
+#      skipped (a bulk migration or sync should not stamp hundreds of files).
+name: Stamp updated dates
+
+on:
+  push:
+    branches: ["v1.0"]
+    paths: ["docs/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stamp-dates
+  cancel-in-progress: false
+
+jobs:
+  stamp:
+    if: >-
+      ${{ github.actor != 'github-actions[bot]'
+          && !contains(github.event.head_commit.message, 'date-stamp-bot') }}
+    runs-on: ubuntu-latest
+    env:
+      MAX_FILES: "50"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0     # full history, needed to find each file's last commit
+
+      - name: Stamp files changed in this push
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            # first push of a branch: no base to compare with
+            BASE_ARGS=()
+            git diff-tree -z --root --no-commit-id --name-only -r --diff-filter=AMR HEAD -- 'docs/*.md' > changed.bin
+          else
+            BASE_ARGS=(--base "$BEFORE")
+            git diff -z --name-only --diff-filter=AMR "$BEFORE" HEAD -- 'docs/*.md' > changed.bin
+          fi
+
+          COUNT=$(tr -cd '\0' < changed.bin | wc -c)
+          echo "$COUNT markdown file(s) changed in this push"
+          if [ "$COUNT" -eq 0 ]; then exit 0; fi
+          if [ "$COUNT" -gt "$MAX_FILES" ]; then
+            echo "::warning::$COUNT files changed (limit $MAX_FILES); skipping date stamping for this push"
+            exit 0
+          fi
+
+          xargs -0 -r -a changed.bin python3 scripts/stamp_dates.py "${BASE_ARGS[@]}"
+          rm -f changed.bin
+
+      - name: Commit and push
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "chore: stamp updated dates (date-stamp-bot)"
+            git pull --rebase
+            git push
+          fi
