@@ -16,4 +16,5 @@ navigation:
     icon: far fa-bullhorn
   - kind: discuss
     name: Discusiones
+    hidden: true
     icon: far fa-comments
