@@ -22,8 +22,7 @@ x-zendesk:
   locale: en-us
   section: Platforms for ad networks
   section_id: 6551055575185
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/213374546-FOCUUS-integration-with-AppsFlyer
+  url: https://support.appsflyer.com/hc/en-us/articles/213374546-FOCUUS-integration-with-AppsFlyer
 ---
 > **At a glance:** Ad networks that use FOCUUS can utilize the AppsFlyer Probabilistic modeling solution to receive attribution data about installs and in-app events.
 
@@ -31,7 +30,7 @@ x-zendesk:
 
 ## Creating your attribution link
 
-The attribution link consists of the below AppsFlyer base attribution link and additional macros added by the ad network.
+The attribution link consists of the below AppsFlyer base attribution link and additional macros added by the ad network.&#x20;
 
 See below AppsFlyers base attribution link with a detailed explanation per macro:
 
