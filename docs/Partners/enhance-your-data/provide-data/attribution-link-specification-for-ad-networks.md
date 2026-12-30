@@ -13,12 +13,12 @@ x-zendesk:
     - Ad Networks
     - Data Management
   created_at: '2021-12-06T10:31:00Z'
-  edited_at: '2024-09-22T11:01:40Z'
   id: 4412938154513
   locale: en-us
   section: Provide data
   section_id: 6551209900817
   url: https://support.appsflyer.com/hc/en-us/articles/4412938154513-Attribution-link-specification-for-ad-networks
+edited_at: "2026-12-30T16:27:48Z"
 ---
 > **At a glance:** Ad networks integrating with AppsFlyer specify their attribution link according to this article.
 
