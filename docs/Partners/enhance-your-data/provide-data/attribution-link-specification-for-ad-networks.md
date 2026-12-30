@@ -18,8 +18,7 @@ x-zendesk:
   locale: en-us
   section: Provide data
   section_id: 6551209900817
-  url: >-
-    https://support.appsflyer.com/hc/en-us/articles/4412938154513-Attribution-link-specification-for-ad-networks
+  url: https://support.appsflyer.com/hc/en-us/articles/4412938154513-Attribution-link-specification-for-ad-networks
 ---
 > **At a glance:** Ad networks integrating with AppsFlyer specify their attribution link according to this article.
 
@@ -90,7 +89,7 @@ Regard the parameters listed in the table that follows as the recommended minimu
 | Parameter | Description |
 | --- | --- |
 | `&clickid={clickid}` | Click ID is a unique click identifier for each click that happens on your ad network. |
-| `&advertising_id={gaid}` or  <br />`&idfa={IDFA}` | The device ID of the device on which the click takes place (GAID for Android and IDFA for Apple). |
+| `&advertising_id={gaid}` or  <br />`&idfa={IDFA}` | The device ID of the device on which the click takes place (GAID for Android and IDFA for Apple).<br />GAID matching is case-insensitive. For IDFA, uppercase is recommended but not required.<br />Send the ID in the standard hyphenated format. Don't remove the hyphens. |
 | `&c={campaign}` | The campaign name, as defined by the advertiser. |
 | `&af_siteid={publisher_id}` | Publisher or affiliate ID of the publisher or affiliate that drove the click. If IDFV is used to identify the event (IDFV can be used<br />for this purpose only in cross-promotion campaigns) use the app store<br />ID as the parameter value (without hashing). Failing to do so, will<br />cause the event not to be attributed. |
 | `&af_ad_type={search_text}` | Ad Type. You can use one of the following name conventions:  <br />search\_text  <br />banner  <br />interstitial  <br />video  <br />rewarded\_video  <br />playable  <br />sponsored\_content  <br />audio |
